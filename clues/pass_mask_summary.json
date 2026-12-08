@@ -1,0 +1,13 @@
+{
+  "phase": "per-pair-single-char",
+  "stats": {
+    "windows": 22586,
+    "cksum": 0,
+    "csvalid": 0,
+    "ec": 0,
+    "streams": 176
+  },
+  "token_dual_anchors": [],
+  "csvalid": [],
+  "hits": []
+}

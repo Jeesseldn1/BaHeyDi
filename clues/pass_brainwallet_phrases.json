@@ -1,0 +1,48 @@
+{
+  "candidate_phrases_unique": 50052,
+  "hash_algos": [
+    "sha256",
+    "dsha",
+    "sha512a",
+    "sha512b",
+    "sha3-256",
+    "blake2b",
+    "hmac-sha256(9vw04|GemFinder|Brian) for top~100"
+  ],
+  "digests_checked": 200000,
+  "ec_checks": 200000,
+  "hits": 0,
+  "solution_written": false,
+  "elapsed_sec": 256.3,
+  "family_counts_approx": {
+    "post_ngrams": 0,
+    "hint_quotes": 0,
+    "key_phrases": 738,
+    "mirrors": 43245,
+    "token_wrap": 5566,
+    "salt": 249,
+    "other": 254
+  },
+  "author_hint_lines_extracted": 112,
+  "cap": {
+    "digests": 200000,
+    "ec": 400000
+  },
+  "deliberately_not_swept": [
+    "PBKDF2 / scrypt / Argon2",
+    "BIP39 mnemonic derivation",
+    "full cartesian product of all phrases \u00d7 all salts",
+    "grid digit streams as passphrases (prior passes)",
+    "invented long essays not in author text"
+  ],
+  "top_phrase_families_covered": [
+    "full post + sentences + 1-6 word n-grams (exact misspellings)",
+    "archived author hint transcripts (blockquote text)",
+    "Brian/brain/brainwallet/mirror/Shanks/rainbow/face-value/9vw04 cores",
+    "2-3 word concatenations of cores",
+    "mirror: full reverse / reverse words / reverse each word",
+    "9vw04/9vwo4 prepend/append/sandwich on ~200 strong phrases",
+    "light salts Bitcoin/WIF/private key/2024-2026 on ~50 shortlist",
+    "HMAC-SHA256 with keys 9vw04/GemFinder/Brian on top ~100"
+  ]
+}

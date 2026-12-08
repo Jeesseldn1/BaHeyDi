@@ -1,0 +1,22 @@
+{
+  "latest_pass": "2026-12-07c",
+  "solution_found": false,
+  "passes": ["pass_mask_summary.json","pass_mask2_summary.json","pass_mask3_summary.json","pass_perletter_summary.json","pass_perletter2_summary.json"],
+  "hypotheses_this_round": {
+    "mask_geometry_#1": {"per_pair_windows": 22586, "csvalid": 0, "token_occurrences": 0,
+      "anchor_9vwo4_consecutive_pairs": 0, "note": "token not constructible from consecutive cells; only unconstrained order"},
+    "colour_keep_drop": {"windows": 77104, "csvalid": 0, "token_occurrences": 0},
+    "mirror_glyph_#2": {"windows": 2248, "csvalid": 0},
+    "hue_sort_#3": {"windows": 1514, "csvalid": 0},
+    "digit_as_index_#4": {"windows": 3942, "csvalid": 0},
+    "col_reindex_#5": {"windows": 1944, "csvalid": 0},
+    "per_letter_grouping_claude": {"ec_checked": 10426, "b58encode_trials": 26122, "csvalid": 0, "hits": 0,
+      "file": "clues/per_letter_digit_strings.txt", "letter_eq_ORDER_i_mod_26": true},
+    "fine_hue_image_check": {"pink_digits_sampled": 445, "hue_deg_mean": 296.1, "hue_std": 0.8,
+      "conclusion": "no per-cell colour payload; rainbow hint is metaphorical"}
+  },
+  "cumulative_key_negative": "No base58check-valid WIF has EVER emerged from the grid across millions of windows (all passes); 9vwo4 not constructible from consecutive cells; colour carries no payload.",
+  "top_remaining_angle": "The POST text's deliberate misspellings as the actual cipher layer (grid likely secondary).",
+  "claude_brief": "/workspace/gemfinder/CLAUDE_BRIEF.md",
+  "budget": {"cap_checksum_trials": 200000000, "used_this_round_approx": 160000}
+}

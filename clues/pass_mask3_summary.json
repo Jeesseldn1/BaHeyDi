@@ -1,0 +1,29 @@
+{
+  "phase": "hyp2-5",
+  "stats": {
+    "windows": 9648,
+    "cksum": 0,
+    "csvalid": 0
+  },
+  "notes": {
+    "mirror_glyph": {
+      "windows": 2248,
+      "csvalid": 0,
+      "t": 0.0
+    },
+    "hue_sort": {
+      "windows": 1514,
+      "csvalid": 0
+    },
+    "digit_index": {
+      "windows": 3942,
+      "csvalid": 0
+    },
+    "col_reindex": {
+      "windows": 1944,
+      "csvalid": 0
+    }
+  },
+  "csvalid": [],
+  "hits": []
+}

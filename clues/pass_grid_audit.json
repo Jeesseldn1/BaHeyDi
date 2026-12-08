@@ -1,0 +1,61 @@
+{
+  "task": "Cell-by-cell transcription audit of grid_chars.txt + colour maps + grey-O helix against puzzle.jpg (offline; not a hash construction; no key/pubkey checks)",
+  "date": "2026-12-08 Asia/Singapore",
+  "inputs": {
+    "image": "clues/puzzle.jpg (md5 890a0c58... = puzzle_orig.jpg = tweet_media_fresh.jpg, identical)",
+    "transcription": "clues/grid_chars.txt (21x50)",
+    "colour_maps": ["clues/grid_meta.json:colours", "clues/grid_colours.json:rows"]
+  },
+  "geometry": {
+    "rows_detected": 21,
+    "glyph_slots_per_row": 50,
+    "column_pitch_px": 22.24,
+    "row_pitch_px": 57.96,
+    "note": "Bottom row band (y 1184-1212) has one faint stray background pixel (x~200) that breaks a naive global gap scan; does not affect cell crops."
+  },
+  "file_consistency": {
+    "grid_meta.chars == grid_chars.txt": true
+  },
+  "glyph_check": {
+    "method": "All 1050 glyph slots cropped on fitted lattice, colour-normalised to grayscale, resized 20x24; leave-one-out nearest mean-template over 36 classes (0-9, A-Z, Oletter = grey O letter slot).",
+    "cells_tested": 1050,
+    "nearest_template_disagreements": 0,
+    "negative_margins": 0,
+    "smallest_margins": [
+      {"cell_row_slot": [19, 2], "label": "B", "runner_up": "8", "margin": 0.006},
+      {"cell_row_slot": [10, 6], "label": "C", "runner_up": "Oletter", "margin": 0.014},
+      {"cell_row_slot": [20, 2], "label": "Oletter", "runner_up": "Q", "margin": 0.017},
+      {"cell_row_slot": [10, 36], "label": "B", "runner_up": "8", "margin": 0.024}
+    ],
+    "visual_spot_checks": "clues/audit_spotcheck_cells.png: r19j2 B, r10j36 B, r10j6 C, r20j2 grey O (unslashed oval), r10j29 5, r15j27 1, r0j14 grey O, r0j15 grey 1, r19j0 grey O, r19j1 grey 1, r20j0 R, r18j0 B, r0j18 M - all match transcription. Template montage: clues/audit_glyph_templates.png.",
+    "prior_audit": "clues/glyph_audit.json: 0 glyph disagreements; rows 0,1,2,19,20 visually verified - consistent."
+  },
+  "mismatch_list": [],
+  "cayley": {
+    "rule": "letter(r,c) = ORDER[(c-r) mod 26], ORDER=TUVWYZROBMJKHLXQNPACDEFGIS",
+    "o_normalisation": "Letter slot of each grey O-pair is stored as char '0' in grid_chars.txt; glyph is an unslashed grey oval (capital O). Normalised '0'->'O' for these 20 slots only.",
+    "cayley_mismatches_after_O_normalisation": 0,
+    "digit_slots_all_digits": true
+  },
+  "helix_check": {
+    "o_letter_slots_row_pair": [[0,7],[1,8],[2,9],[3,10],[4,11],[5,12],[6,13],[7,14],[8,15],[9,16],[10,17],[11,18],[12,19],[13,20],[14,21],[15,22],[16,23],[17,24],[19,0],[20,1]],
+    "helix_digits_row_order": "10219675314392290314",
+    "expected": "10219675314392290314",
+    "helix_ok": true,
+    "gap_row": 18,
+    "omitted_column_letter_per_row": "SIGFEDCAPNQXLHKJMBORZ",
+    "rows_where_omitted_letter_is_O": [18],
+    "gap_at_omitted_O_row": true,
+    "grid_meta_grey_sequence": "0100020109060705030104030902020900030104 (40 chars = letter-slot '0' + paired digit for 20 O-pairs; dropping the leading 0 of each pair reproduces the 20-digit helix). Not wrong, just a different encoding."
+  },
+  "colour_check": {
+    "method": "Per glyph slot: median RGB of the brightest 40% of ink pixels; classified into white(~249,249,249) / pink(~222,136,228) / blue(~172,199,235) / lavender(~201,198,237) / grey(~126,126,126).",
+    "observed_counts": {"white": 445, "pink": 445, "blue": 80, "grey": 40, "lavender": 40},
+    "observed_vs_grid_meta_colours_mismatches": 0,
+    "colour_rule_violations": 0,
+    "colour_rule": "O-pair grey/grey; M,G-pair blue/blue; N-pair lavender/lavender; else white letter + pink digit",
+    "colour_label_note": "grid_meta calls the digit-slot pink 'pink' and the N-pair lavender 'purple'. grid_colours.json labels the 445 digit-slot pinks 'purple' (pure alias, same cells). BUT grid_colours.json also has 43 real label deviations vs image: all 20 N-pairs (40 slots, lavender in image) are labelled grey (18) or white (22), plus 3 white letters on row 20 (j8 J, j36 I, j40 T) labelled grey. So grid_colours.json is unreliable for N-pairs; use grid_meta.json:colours, which matches the image 1050/1050."
+  },
+  "verdict": "PASS",
+  "corrected_transcription_written": false
+}

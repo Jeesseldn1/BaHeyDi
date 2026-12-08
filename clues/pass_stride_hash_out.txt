@@ -1,0 +1,15 @@
+=== PASS 1: non-rainbow / inverse streams ===
+  nonrain: len=485 rowrev=485 colmaj=485 preview='TUVWYZR01BJKHLXQPACDEFISTUVWYZR00BJKHLXQ'
+  rainbow: len=565 rowrev=565 colmaj=565 preview='93820549M6270315N8749362G87045936274M813'
+  white: len=445 rowrev=445 colmaj=445 preview='TUVWYZRBJKHLXQPACDEFISTUVWYZRBJKHLXQPACD'
+  grey: len=40 rowrev=40 colmaj=40 preview='0100020109060705030104030902020900030104'
+  blue: len=80 rowrev=80 colmaj=80 preview='M6G8M8G3M7G2M3G4M1G3M0G7M6G5M7G8M8G4M0G2'
+  purple: len=40 rowrev=40 colmaj=40 preview='N8N9N3N4N8N8N9N5N9N4N1N5N3N4N2N8N6N8N9N5'
+  pink: len=445 rowrev=445 colmaj=445 preview='9382054927031574936270459362741362041578'
+  wg_blue: len=565 rowrev=565 colmaj=565 preview='TUVWYZR01BM6JKHLXQPACDEFG8ISTUVWYZR00BM8'
+pass1 done hit=False streams=58746 checksum_ok=0 scanned_extra=43046 t=9.2s
+=== PASS 2: hash route ===
+pass2 done hit=False hash_cands=1674 t=9.4s
+=== PASS 2b: post-text cell selection ===
+{'wordlen_idx': (56, '8WR0B0NADE7TV6R08HL2495D2GTU45BHXQPA4ET2'), 'cap_pos': (9, 'TWD409I06'), 'alnum_mix': (267, 'T6Q0SMI3B3A32PV14U9K1T5J74M7D2Y2WL57H6FH'), 'special_pos': (14, 'FFXMMUGGGXVVVI'), 'punct_skip_nr': (53, 'BCWHFRQTBCWHFRQTBCWHFRQTBCWHFRQTBCWHFRQT'), 'wordlens_digits': (57, '5162297442734533452142433362347084242330'), 'word_count': (2, '57')}
+SUMMARY {'elapsed_s': 9.4, 'streams': 58774, 'wif_windows': 917695, 'wif_checksum_ok': 0, 'hash_candidates': 1899, 'addr_hits': 0, 'solution_exists': False}

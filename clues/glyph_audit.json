@@ -1,0 +1,23 @@
+{
+  "method": "detect_geometry crops @3x, 5 rows read directly (0,1,2,19,20); letters vs ORDER all cells; colour family stats",
+  "rows_visually_verified": [
+    0,
+    1,
+    2,
+    19,
+    20
+  ],
+  "rows_verified_match_transcription": true,
+  "letter_ORDER_mismatches": 0,
+  "colour_families": {
+    "white": "val73-87 sat0-1",
+    "pink": "hue294-298 sat39-44 val67-76",
+    "grey": "val41-45 sat0-1",
+    "blue": "hue212-217 sat25-31",
+    "purple": "hue241-246 sat15-19"
+  },
+  "marked_or_bold_or_shaded_cells": 0,
+  "lowercase_letters_in_grid": 0,
+  "glyph_disagreements": [],
+  "conclusion": "Transcription is CORRECT. No glyph errors, no marked cells, no hidden case. Grid is all-uppercase letters + digits + deterministic colours."
+}

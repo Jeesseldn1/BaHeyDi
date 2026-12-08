@@ -1,0 +1,583 @@
+{
+  "o_pair_count": 20,
+  "rows_with_O": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    19,
+    20
+  ],
+  "rows_without_O": [
+    18
+  ],
+  "cells": [
+    {
+      "r": 0,
+      "c_pair": 7,
+      "flat_cols": [
+        14,
+        15
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "1",
+      "pair_as_transcribed": "01",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        107,
+        106,
+        107
+      ],
+      "rgb_digit": [
+        103,
+        103,
+        103
+      ]
+    },
+    {
+      "r": 1,
+      "c_pair": 8,
+      "flat_cols": [
+        16,
+        17
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "0",
+      "pair_as_transcribed": "00",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        108,
+        108,
+        108
+      ],
+      "rgb_digit": [
+        107,
+        107,
+        107
+      ]
+    },
+    {
+      "r": 2,
+      "c_pair": 9,
+      "flat_cols": [
+        18,
+        19
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "2",
+      "pair_as_transcribed": "02",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        107,
+        109,
+        107
+      ],
+      "rgb_digit": [
+        109,
+        109,
+        109
+      ]
+    },
+    {
+      "r": 3,
+      "c_pair": 10,
+      "flat_cols": [
+        20,
+        21
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "1",
+      "pair_as_transcribed": "01",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        110,
+        110,
+        110
+      ],
+      "rgb_digit": [
+        104,
+        104,
+        104
+      ]
+    },
+    {
+      "r": 4,
+      "c_pair": 11,
+      "flat_cols": [
+        22,
+        23
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "9",
+      "pair_as_transcribed": "09",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        109,
+        109,
+        109
+      ],
+      "rgb_digit": [
+        107,
+        107,
+        107
+      ]
+    },
+    {
+      "r": 5,
+      "c_pair": 12,
+      "flat_cols": [
+        24,
+        25
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "6",
+      "pair_as_transcribed": "06",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        110,
+        110,
+        110
+      ],
+      "rgb_digit": [
+        105,
+        105,
+        105
+      ]
+    },
+    {
+      "r": 6,
+      "c_pair": 13,
+      "flat_cols": [
+        26,
+        27
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "7",
+      "pair_as_transcribed": "07",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        108,
+        108,
+        108
+      ],
+      "rgb_digit": [
+        100,
+        100,
+        100
+      ]
+    },
+    {
+      "r": 7,
+      "c_pair": 14,
+      "flat_cols": [
+        28,
+        29
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "5",
+      "pair_as_transcribed": "05",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        108,
+        108,
+        108
+      ],
+      "rgb_digit": [
+        99,
+        99,
+        99
+      ]
+    },
+    {
+      "r": 8,
+      "c_pair": 15,
+      "flat_cols": [
+        30,
+        31
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "3",
+      "pair_as_transcribed": "03",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        108,
+        108,
+        108
+      ],
+      "rgb_digit": [
+        104,
+        104,
+        104
+      ]
+    },
+    {
+      "r": 9,
+      "c_pair": 16,
+      "flat_cols": [
+        32,
+        33
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "1",
+      "pair_as_transcribed": "01",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        109,
+        109,
+        110
+      ],
+      "rgb_digit": [
+        104,
+        104,
+        104
+      ]
+    },
+    {
+      "r": 10,
+      "c_pair": 17,
+      "flat_cols": [
+        34,
+        35
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "4",
+      "pair_as_transcribed": "04",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        110,
+        109,
+        110
+      ],
+      "rgb_digit": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "r": 11,
+      "c_pair": 18,
+      "flat_cols": [
+        36,
+        37
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "3",
+      "pair_as_transcribed": "03",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        108,
+        109,
+        109
+      ],
+      "rgb_digit": [
+        103,
+        103,
+        103
+      ]
+    },
+    {
+      "r": 12,
+      "c_pair": 19,
+      "flat_cols": [
+        38,
+        39
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "9",
+      "pair_as_transcribed": "09",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        109,
+        109,
+        109
+      ],
+      "rgb_digit": [
+        107,
+        107,
+        107
+      ]
+    },
+    {
+      "r": 13,
+      "c_pair": 20,
+      "flat_cols": [
+        40,
+        41
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "2",
+      "pair_as_transcribed": "02",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        109,
+        109,
+        109
+      ],
+      "rgb_digit": [
+        108,
+        108,
+        108
+      ]
+    },
+    {
+      "r": 14,
+      "c_pair": 21,
+      "flat_cols": [
+        42,
+        43
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "2",
+      "pair_as_transcribed": "02",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        109,
+        110,
+        109
+      ],
+      "rgb_digit": [
+        109,
+        109,
+        109
+      ]
+    },
+    {
+      "r": 15,
+      "c_pair": 22,
+      "flat_cols": [
+        44,
+        45
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "9",
+      "pair_as_transcribed": "09",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        110,
+        110,
+        110
+      ],
+      "rgb_digit": [
+        109,
+        109,
+        109
+      ]
+    },
+    {
+      "r": 16,
+      "c_pair": 23,
+      "flat_cols": [
+        46,
+        47
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "0",
+      "pair_as_transcribed": "00",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        108,
+        108,
+        107
+      ],
+      "rgb_digit": [
+        106,
+        106,
+        106
+      ]
+    },
+    {
+      "r": 17,
+      "c_pair": 24,
+      "flat_cols": [
+        48,
+        49
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "3",
+      "pair_as_transcribed": "03",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        109,
+        109,
+        109
+      ],
+      "rgb_digit": [
+        103,
+        103,
+        103
+      ]
+    },
+    {
+      "r": 19,
+      "c_pair": 0,
+      "flat_cols": [
+        0,
+        1
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "1",
+      "pair_as_transcribed": "01",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        109,
+        109,
+        109
+      ],
+      "rgb_digit": [
+        104,
+        104,
+        104
+      ]
+    },
+    {
+      "r": 20,
+      "c_pair": 1,
+      "flat_cols": [
+        2,
+        3
+      ],
+      "transcribed_letter": "0",
+      "transcribed_digit": "4",
+      "pair_as_transcribed": "04",
+      "letter_glyph_in_txt": "0",
+      "order_says": "O",
+      "colour_letter": "grey",
+      "colour_digit": "grey",
+      "rgb_letter": [
+        105,
+        105,
+        105
+      ],
+      "rgb_digit": [
+        101,
+        101,
+        101
+      ]
+    }
+  ],
+  "extra_grey_non_O": [],
+  "crop_paths": [
+    "clues/human_eye_crops/o_diag_r0_c7.png",
+    "clues/human_eye_crops/o_diag_r1_c8.png",
+    "clues/human_eye_crops/o_diag_r10_c17.png",
+    "clues/human_eye_crops/o_diag_r20_c1.png"
+  ],
+  "rgb_known_grey_family": [
+    107,
+    107,
+    107
+  ],
+  "missing_row_0index": 18,
+  "missing_row_1index": 19,
+  "missing_explanation": "ORDER[O]=index 7. For row r, need (c-r)%26==7 with c in 0..24. For r=18: c=25, which is OUTSIDE 0..24 \u2014 so row 18 has no O cell. The helix wraps from (17,24) to (19,0) (\u0394r=+2, \u0394c=-24), skipping row 18. User's 'missing the 19th' = 1-indexed line 19 = 0-indexed row 18. CONFIRMED.",
+  "rgb_summary": {
+    "letter_mean_rgb": [
+      108.5,
+      108.6,
+      108.6
+    ],
+    "digit_mean_rgb": [
+      105.0,
+      105.0,
+      105.0
+    ],
+    "matches_known_grey_family": true,
+    "known_reference": [
+      107,
+      107,
+      107
+    ]
+  },
+  "glyph_verdict": {
+    "letter_position_of_O_pair": "Plain unslashed tall oval (no diagonal slash). Looks more like capital O to human eye; narrow/stadium proportions also consistent with condensed digit-0. DISTINCT from digit zeros elsewhere in the grid.",
+    "digit_zeros_in_grid": "Pink digit-0s AND grey digit-0 when the O-pair's digit is 0 (e.g. r1 pair '00') are SLASHED zeros (diagonal bar). Confirmed on pink0_r0_c4 and digit0_of_Opair_r1.",
+    "reconciliation_with_NOTES": "NOTES said 'Letter O is rendered as grey digit 0' \u2014 slightly imprecise. More accurate: the O-slot letter is an UNSLASHED grey oval (O-like); digit 0s use a SLASHED glyph. User correctly noticed the letter-slot looks like capital O vs digit zeros. Transcription stores both as char '0' because Base58/OCR treats the letter-slot as digit-shaped; logic layer still treats it as ORDER letter O.",
+    "user_capital_O_claim": "PARTIALLY CORRECT visually (unslashed oval at letter slot) but not a new glyph class beyond the known O-pair rule."
+  },
+  "extra_grey_non_O_count": 0,
+  "new_channel": {
+    "yes_no": false,
+    "reason": "Fully accounted for by (a) ORDER Cayley tableau: letter=ORDER[(c-r)%26] places O on a down-right diagonal/helix (\u0394r=+1,\u0394c=+1), wrapping (17,24)\u2192(19,0) and skipping row 18; (b) colour rule: O-pairs are grey ~[107,107,107]. Count=20 matches 20 O occurrences (21 rows minus the impossible row 18). Zero extra grey cells. Machine audit did not miss the channel; it only under-described the glyph: letter-slot is unslashed oval vs slashed digit-0s \u2014 a rendering detail, not an extra data channel."
+  },
+  "crops": [
+    "clues/human_eye_crops/o_diag_r0_c7.png",
+    "clues/human_eye_crops/o_diag_r1_c8.png",
+    "clues/human_eye_crops/o_diag_r10_c17.png",
+    "clues/human_eye_crops/o_diag_r20_c1.png",
+    "clues/human_eye_crops/letterO_r1_c8.png",
+    "clues/human_eye_crops/digit0_of_Opair_r1.png",
+    "clues/human_eye_crops/pink0_r0_c4.png"
+  ]
+}

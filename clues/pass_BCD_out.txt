@@ -1,0 +1,9 @@
+=== ROUND A notes written separately; starting B ===
+B1 Vigenère / table lookup
+B2 mirror diagonals
+B3 colour roles
+B4 baby/giant matrix strides
+=== ROUND C: pink digits as coords ===
+=== ROUND D: hint-driven extras ===
+D mask-shaped inject into checksum filter (narrow)
+SUMMARY {'elapsed_s': 9.4, 'wif_try': 76278, 'csum': 0, 'hash': 4438, 'hits': 0, 'streams': 29816, 'solution': False}

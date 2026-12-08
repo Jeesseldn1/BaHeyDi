@@ -1,0 +1,1157 @@
+{
+  "row_candidates": [
+    {
+      "r": 0,
+      "forbid": [
+        2,
+        7,
+        8
+      ],
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        2,
+        8,
+        7
+      ],
+      "letter": "S"
+    },
+    {
+      "r": 1,
+      "forbid": [
+        2,
+        3,
+        6
+      ],
+      "allow": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        2,
+        6,
+        3
+      ],
+      "letter": "I"
+    },
+    {
+      "r": 2,
+      "forbid": [
+        5,
+        7,
+        9
+      ],
+      "allow": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        7,
+        9,
+        5
+      ],
+      "letter": "G"
+    },
+    {
+      "r": 3,
+      "forbid": [
+        3,
+        5,
+        8
+      ],
+      "allow": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        5,
+        3,
+        8
+      ],
+      "letter": "F"
+    },
+    {
+      "r": 4,
+      "forbid": [
+        2,
+        4,
+        9
+      ],
+      "allow": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        9,
+        4,
+        2
+      ],
+      "letter": "E"
+    },
+    {
+      "r": 5,
+      "forbid": [
+        1,
+        3,
+        6
+      ],
+      "allow": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        6,
+        3,
+        1
+      ],
+      "letter": "D"
+    },
+    {
+      "r": 6,
+      "forbid": [
+        4,
+        7,
+        9
+      ],
+      "allow": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        9,
+        7,
+        4
+      ],
+      "letter": "C"
+    },
+    {
+      "r": 7,
+      "forbid": [
+        1,
+        5,
+        8
+      ],
+      "allow": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        1,
+        5,
+        8
+      ],
+      "letter": "A"
+    },
+    {
+      "r": 8,
+      "forbid": [
+        0,
+        3,
+        9
+      ],
+      "allow": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        0,
+        3,
+        9
+      ],
+      "letter": "P"
+    },
+    {
+      "r": 9,
+      "forbid": [
+        1,
+        5,
+        7
+      ],
+      "allow": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        5,
+        1,
+        7
+      ],
+      "letter": "N"
+    },
+    {
+      "r": 10,
+      "forbid": [
+        2,
+        5,
+        9
+      ],
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        5,
+        2,
+        9
+      ],
+      "letter": "Q"
+    },
+    {
+      "r": 11,
+      "forbid": [
+        1,
+        4,
+        7
+      ],
+      "allow": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        1,
+        4,
+        7
+      ],
+      "letter": "X"
+    },
+    {
+      "r": 12,
+      "forbid": [
+        0,
+        2,
+        6
+      ],
+      "allow": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        0,
+        2,
+        6
+      ],
+      "letter": "L"
+    },
+    {
+      "r": 13,
+      "forbid": [
+        3,
+        7,
+        9
+      ],
+      "allow": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        9,
+        3,
+        7
+      ],
+      "letter": "H"
+    },
+    {
+      "r": 14,
+      "forbid": [
+        1,
+        4,
+        5
+      ],
+      "allow": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        4,
+        1,
+        5
+      ],
+      "letter": "K"
+    },
+    {
+      "r": 15,
+      "forbid": [
+        2,
+        4,
+        9
+      ],
+      "allow": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        9,
+        2,
+        4
+      ],
+      "letter": "J"
+    },
+    {
+      "r": 16,
+      "forbid": [
+        0,
+        3,
+        9
+      ],
+      "allow": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        3,
+        0,
+        9
+      ],
+      "letter": "M"
+    },
+    {
+      "r": 17,
+      "forbid": [
+        3,
+        4,
+        7
+      ],
+      "allow": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        8,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        4,
+        7,
+        3
+      ],
+      "letter": "B"
+    },
+    {
+      "r": 18,
+      "forbid": [
+        3,
+        6,
+        8
+      ],
+      "allow": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        6,
+        3,
+        8
+      ],
+      "letter": "O"
+    },
+    {
+      "r": 19,
+      "forbid": [
+        2,
+        5,
+        9
+      ],
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "n": 7,
+      "last3": [
+        2,
+        5,
+        9
+      ],
+      "letter": "R"
+    },
+    {
+      "r": 20,
+      "forbid": [
+        2,
+        6,
+        8
+      ],
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "n": 7,
+      "last3": [
+        2,
+        8,
+        6
+      ],
+      "letter": "Z"
+    }
+  ],
+  "search_space_product": 558545864083284007,
+  "shift_rates": {
+    "(1,3)": {
+      "eq": 94,
+      "tot": 440,
+      "rate": 0.21363636363636362
+    },
+    "(1,4)": {
+      "eq": 88,
+      "tot": 420,
+      "rate": 0.20952380952380953
+    },
+    "(1,2)": {
+      "eq": 52,
+      "tot": 460,
+      "rate": 0.11304347826086956
+    },
+    "(1,5)": {
+      "eq": 47,
+      "tot": 400,
+      "rate": 0.1175
+    }
+  },
+  "helix_plus1_rate_inbounds": {
+    "hits": 78,
+    "total": 480,
+    "rate": 0.1625
+  },
+  "col25_letters": [
+    {
+      "r": 0,
+      "letter": "S",
+      "prior_r_c": null,
+      "prior_letter_should_eq": "S",
+      "prior_letter_actual": null,
+      "prior_digit": null,
+      "pred_plus1": null
+    },
+    {
+      "r": 1,
+      "letter": "I",
+      "prior_r_c": [
+        0,
+        24
+      ],
+      "prior_letter_should_eq": "I",
+      "prior_letter_actual": "I",
+      "prior_digit": 7,
+      "pred_plus1": 8
+    },
+    {
+      "r": 2,
+      "letter": "G",
+      "prior_r_c": [
+        1,
+        24
+      ],
+      "prior_letter_should_eq": "G",
+      "prior_letter_actual": "G",
+      "prior_digit": 3,
+      "pred_plus1": 4
+    },
+    {
+      "r": 3,
+      "letter": "F",
+      "prior_r_c": [
+        2,
+        24
+      ],
+      "prior_letter_should_eq": "F",
+      "prior_letter_actual": "F",
+      "prior_digit": 5,
+      "pred_plus1": 6
+    },
+    {
+      "r": 4,
+      "letter": "E",
+      "prior_r_c": [
+        3,
+        24
+      ],
+      "prior_letter_should_eq": "E",
+      "prior_letter_actual": "E",
+      "prior_digit": 8,
+      "pred_plus1": 9
+    },
+    {
+      "r": 5,
+      "letter": "D",
+      "prior_r_c": [
+        4,
+        24
+      ],
+      "prior_letter_should_eq": "D",
+      "prior_letter_actual": "D",
+      "prior_digit": 2,
+      "pred_plus1": 3
+    },
+    {
+      "r": 6,
+      "letter": "C",
+      "prior_r_c": [
+        5,
+        24
+      ],
+      "prior_letter_should_eq": "C",
+      "prior_letter_actual": "C",
+      "prior_digit": 1,
+      "pred_plus1": 2
+    },
+    {
+      "r": 7,
+      "letter": "A",
+      "prior_r_c": [
+        6,
+        24
+      ],
+      "prior_letter_should_eq": "A",
+      "prior_letter_actual": "A",
+      "prior_digit": 4,
+      "pred_plus1": 5
+    },
+    {
+      "r": 8,
+      "letter": "P",
+      "prior_r_c": [
+        7,
+        24
+      ],
+      "prior_letter_should_eq": "P",
+      "prior_letter_actual": "P",
+      "prior_digit": 8,
+      "pred_plus1": 9
+    },
+    {
+      "r": 9,
+      "letter": "N",
+      "prior_r_c": [
+        8,
+        24
+      ],
+      "prior_letter_should_eq": "N",
+      "prior_letter_actual": "N",
+      "prior_digit": 9,
+      "pred_plus1": 0
+    },
+    {
+      "r": 10,
+      "letter": "Q",
+      "prior_r_c": [
+        9,
+        24
+      ],
+      "prior_letter_should_eq": "Q",
+      "prior_letter_actual": "Q",
+      "prior_digit": 7,
+      "pred_plus1": 8
+    },
+    {
+      "r": 11,
+      "letter": "X",
+      "prior_r_c": [
+        10,
+        24
+      ],
+      "prior_letter_should_eq": "X",
+      "prior_letter_actual": "X",
+      "prior_digit": 9,
+      "pred_plus1": 0
+    },
+    {
+      "r": 12,
+      "letter": "L",
+      "prior_r_c": [
+        11,
+        24
+      ],
+      "prior_letter_should_eq": "L",
+      "prior_letter_actual": "L",
+      "prior_digit": 7,
+      "pred_plus1": 8
+    },
+    {
+      "r": 13,
+      "letter": "H",
+      "prior_r_c": [
+        12,
+        24
+      ],
+      "prior_letter_should_eq": "H",
+      "prior_letter_actual": "H",
+      "prior_digit": 6,
+      "pred_plus1": 7
+    },
+    {
+      "r": 14,
+      "letter": "K",
+      "prior_r_c": [
+        13,
+        24
+      ],
+      "prior_letter_should_eq": "K",
+      "prior_letter_actual": "K",
+      "prior_digit": 7,
+      "pred_plus1": 8
+    },
+    {
+      "r": 15,
+      "letter": "J",
+      "prior_r_c": [
+        14,
+        24
+      ],
+      "prior_letter_should_eq": "J",
+      "prior_letter_actual": "J",
+      "prior_digit": 5,
+      "pred_plus1": 6
+    },
+    {
+      "r": 16,
+      "letter": "M",
+      "prior_r_c": [
+        15,
+        24
+      ],
+      "prior_letter_should_eq": "M",
+      "prior_letter_actual": "M",
+      "prior_digit": 4,
+      "pred_plus1": 5
+    },
+    {
+      "r": 17,
+      "letter": "B",
+      "prior_r_c": [
+        16,
+        24
+      ],
+      "prior_letter_should_eq": "B",
+      "prior_letter_actual": "B",
+      "prior_digit": 9,
+      "pred_plus1": 0
+    },
+    {
+      "r": 18,
+      "letter": "O",
+      "prior_r_c": [
+        17,
+        24
+      ],
+      "prior_letter_should_eq": "O",
+      "prior_letter_actual": "O",
+      "prior_digit": 3,
+      "pred_plus1": 4
+    },
+    {
+      "r": 19,
+      "letter": "R",
+      "prior_r_c": [
+        18,
+        24
+      ],
+      "prior_letter_should_eq": "R",
+      "prior_letter_actual": "R",
+      "prior_digit": 8,
+      "pred_plus1": 9
+    },
+    {
+      "r": 20,
+      "letter": "Z",
+      "prior_r_c": [
+        19,
+        24
+      ],
+      "prior_letter_should_eq": "Z",
+      "prior_letter_actual": "Z",
+      "prior_digit": 9,
+      "pred_plus1": 0
+    }
+  ],
+  "allow_vs_helix_pred": [
+    {
+      "r": 0,
+      "letter": "S",
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "pred_plus1": null,
+      "pred_in_allow": null,
+      "conflict": false
+    },
+    {
+      "r": 1,
+      "letter": "I",
+      "allow": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "pred_plus1": 8,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 2,
+      "letter": "G",
+      "allow": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        8
+      ],
+      "pred_plus1": 4,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 3,
+      "letter": "F",
+      "allow": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7,
+        9
+      ],
+      "pred_plus1": 6,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 4,
+      "letter": "E",
+      "allow": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pred_plus1": 9,
+      "pred_in_allow": false,
+      "conflict": true
+    },
+    {
+      "r": 5,
+      "letter": "D",
+      "allow": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "pred_plus1": 3,
+      "pred_in_allow": false,
+      "conflict": true
+    },
+    {
+      "r": 6,
+      "letter": "C",
+      "allow": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        8
+      ],
+      "pred_plus1": 2,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 7,
+      "letter": "A",
+      "allow": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "pred_plus1": 5,
+      "pred_in_allow": false,
+      "conflict": true
+    },
+    {
+      "r": 8,
+      "letter": "P",
+      "allow": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pred_plus1": 9,
+      "pred_in_allow": false,
+      "conflict": true
+    },
+    {
+      "r": 9,
+      "letter": "N",
+      "allow": [
+        0,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9
+      ],
+      "pred_plus1": 0,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 10,
+      "letter": "Q",
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "pred_plus1": 8,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 11,
+      "letter": "X",
+      "allow": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9
+      ],
+      "pred_plus1": 0,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 12,
+      "letter": "L",
+      "allow": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "pred_plus1": 8,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 13,
+      "letter": "H",
+      "allow": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        8
+      ],
+      "pred_plus1": 7,
+      "pred_in_allow": false,
+      "conflict": true
+    },
+    {
+      "r": 14,
+      "letter": "K",
+      "allow": [
+        0,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ],
+      "pred_plus1": 8,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 15,
+      "letter": "J",
+      "allow": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pred_plus1": 6,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 16,
+      "letter": "M",
+      "allow": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "pred_plus1": 5,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 17,
+      "letter": "B",
+      "allow": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        8,
+        9
+      ],
+      "pred_plus1": 0,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 18,
+      "letter": "O",
+      "allow": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7,
+        9
+      ],
+      "pred_plus1": 4,
+      "pred_in_allow": true,
+      "conflict": false
+    },
+    {
+      "r": 19,
+      "letter": "R",
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "pred_plus1": 9,
+      "pred_in_allow": false,
+      "conflict": true
+    },
+    {
+      "r": 20,
+      "letter": "Z",
+      "allow": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        7,
+        9
+      ],
+      "pred_plus1": 0,
+      "pred_in_allow": true,
+      "conflict": false
+    }
+  ],
+  "uniquely_determined": false,
+  "degrees_of_freedom": "product of per-row candidate counts = 558545864083284007 (~59.0 bits) under lag-1..3 only; helix +1 is soft (~16% on known) so not a hard force",
+  "predicted_digits_if_helix_plus1_anyway": [
+    null,
+    8,
+    4,
+    6,
+    9,
+    3,
+    2,
+    5,
+    9,
+    0,
+    8,
+    0,
+    8,
+    7,
+    8,
+    6,
+    5,
+    0,
+    4,
+    9,
+    0
+  ],
+  "emerging_patterns": [
+    "Within-row lag-1..3 hard forbid shrinks each d[r] to 7 candidates (never 10); product still huge (~7^21).",
+    "(1,+3)/(1,+4) equality ~0.21 is elevated vs 0.1 chance but far from deterministic \u2014 cannot force column.",
+    "Same-letter helix digit +1 holds only ~fraction of steps (measure reported) \u2014 biased not hard; O helix specifically known.",
+    "Column 25 letters = missing-letter-per-row sequence SIGFEDCAPNQXLHKJMBORZ (already known).",
+    "No uniqueness: column underdetermined by known structure."
+  ]
+}

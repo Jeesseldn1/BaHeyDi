@@ -1,0 +1,105 @@
+{
+  "mask_alignments_templates": 258,
+  "completions_tested": 20000,
+  "checksum_valid": 0,
+  "ec": 49,
+  "hits": 0,
+  "solution_written": false,
+  "fillers": [
+    "ORDER",
+    "ORDER_rev",
+    "grey",
+    "grey_raw",
+    "missing_letters",
+    "missing_rev",
+    "post_b58",
+    "flat0o",
+    "order_repeat",
+    "grey_repeat"
+  ],
+  "zero_mappings": [
+    {
+      "id": "Z1",
+      "desc": "literal ASCII 0 in grey digit string \u2192 SHA/dSHA/SHA512",
+      "hit": false
+    },
+    {
+      "id": "Z2",
+      "desc": "0 as index into ORDER (grey digits\u2192letters)",
+      "hit": 0
+    },
+    {
+      "id": "Z3",
+      "desc": "0 in intermediate int(grey)/token literal \u2192 priv",
+      "hit": false
+    },
+    {
+      "id": "Z4",
+      "desc": "36 as skip/length key; post[:36] alnum; token\u00d72",
+      "hit": false
+    },
+    {
+      "id": "Z5",
+      "desc": "literal 0 in dual-token/mask ASCII \u2192 hash priv; vs 0\u2192o twin",
+      "hit": false
+    }
+  ],
+  "zero_tests": 48,
+  "public_findings": [
+    {
+      "url": "https://puzzles.agntn.dev/collections/9vw04",
+      "note": "Best dossier; unsolved; mask 36 vs WIF 52; Base58 has no 0"
+    },
+    {
+      "url": "https://writteninbitcoin.com/en/puzzles/gem-finder",
+      "note": "Hint timeline; skip cipher Mar 2026; still unsolved Nov 2026"
+    },
+    {
+      "url": "https://privatekeys.pw/puzzles/9vw04",
+      "note": "Tracker; pubkey oracle; unsolved"
+    },
+    {
+      "url": "https://bitcoinpuzzles.io/pt/puzzles/aliancas/7",
+      "note": "Alliance ~69 members; chat locked; KryoTutorias YT + canalqb linked"
+    },
+    {
+      "url": "https://github.com/canalqb/puzzle_bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v",
+      "note": "Non-rainbow colour\u2192demo WIF + C\u00e9sar/BSGS decoder; not a solve"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ZVqCO1ZCHus",
+      "note": "KryoTutorias PT overview (Jan 2025)"
+    }
+  ],
+  "repo_findings": [
+    {
+      "path": "/workspace/open-crypto-puzzles",
+      "note": "No dedicated 9vw04 puzzle folder; only incidental name hits in other puzzles"
+    },
+    {
+      "path": "/workspace/gemfinder_pack",
+      "note": "Research pack mirrors our NOTES; open angle = insight not compute"
+    },
+    {
+      "path": "clues/canalqb_*",
+      "note": "Local copy of canalqb analyzer \u2014 colour/non-rainbow demos already ruled out"
+    }
+  ],
+  "virgin_open_questions": [
+    "Original full-res image human case/marking channel (machine found none)",
+    "Alliance-private chat insight (members-only)",
+    "Exact brainwallet passphrase outside 50k+encoding set",
+    "0-as-is meaning that is neither 0\u2192o nor any of Z1\u2013Z5",
+    "Derivation using pre-puzzle spends / address history as seed (not tried as primary)"
+  ],
+  "exhausted_axes": [
+    "colour\u00d7skip / filter\u00d7stride (0 checksum-valid)",
+    "contiguous/strided WIF windows on grid streams",
+    "per-letter digit grouping / helix / mask consecutive anchors",
+    "brainwallet 50k phrases + alt encodings",
+    "table.jpg OCR beyond #",
+    "post-metadata strides",
+    "Grok Expert match collectors + constructive walks + running-index+b58filter"
+  ],
+  "go_no_go": "NO-GO on further automated colour/skip/mask-fill/brainwallet sweeps of the same space \u2014 0 checksum-valid WIFs across the whole project. GO only on new human insight (exact passphrase, image case channel, or alliance clue)."
+}

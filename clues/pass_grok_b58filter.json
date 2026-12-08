@@ -1,0 +1,40 @@
+{
+  "used_target": 80,
+  "Sf_len": 52,
+  "results": {
+    "control_natural": {
+      "Sf_len": 52,
+      "prefix": "c",
+      "check": {
+        "len": 52,
+        "prefix": "c",
+        "b58check_valid": false,
+        "address_match": false,
+        "error": "not WIF-shaped"
+      },
+      "Sf_preview": "ctur...ffta"
+    },
+    "opt_a_prepend5": {
+      "len": 51,
+      "check": {
+        "len": 51,
+        "prefix": "5",
+        "b58check_valid": false,
+        "address_match": false,
+        "error": "bad checksum"
+      },
+      "preview": "5cturo...ygff"
+    },
+    "opt_b_replace5": {
+      "len": 51,
+      "check": {
+        "len": 51,
+        "prefix": "5",
+        "b58check_valid": false,
+        "address_match": false,
+        "error": "bad checksum"
+      },
+      "preview": "5turoo...gfft"
+    }
+  }
+}

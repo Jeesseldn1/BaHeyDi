@@ -1,0 +1,340 @@
+{
+  "V_index": 2,
+  "W_index": 3,
+  "H1_note": "unique count is 505 not 525: gcd(9,525)=3 so baby stride only hits 1/3 of residues; giant 23 coprime cannot alone fill when combined on 23x23 lattice as specified",
+  "H1_runs": [
+    {
+      "name": "H1_primary",
+      "unique_or_len": 505,
+      "S_len": 1010,
+      "baby": 9,
+      "giant": 23,
+      "offset": 4,
+      "dedupe": true
+    },
+    {
+      "name": "H1_swap_bg",
+      "unique_or_len": 505,
+      "S_len": 1010,
+      "baby": 23,
+      "giant": 9,
+      "offset": 4,
+      "dedupe": true
+    },
+    {
+      "name": "H1_offset0",
+      "unique_or_len": 505,
+      "S_len": 1010,
+      "baby": 9,
+      "giant": 23,
+      "offset": 0,
+      "dedupe": true
+    },
+    {
+      "name": "H1_primary_nodedup",
+      "unique_or_len": 529,
+      "S_len": 1058,
+      "baby": 9,
+      "giant": 23,
+      "offset": 4,
+      "dedupe": false
+    }
+  ],
+  "omitted_letters": "SIGFEDCAPNQXLHKJMBORZ",
+  "digests": 48,
+  "EC_checks": 48,
+  "hits": 0,
+  "solution_written": false,
+  "any_pub_match": false,
+  "any_addr_match": false,
+  "results": [
+    {
+      "tag": "H1_primary:sha256",
+      "digest_prefix": "5169e497ad351f84",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary:dsha256",
+      "digest_prefix": "721021f29fa63dbb",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary:sha256",
+      "digest_prefix": "c3b23d178141bb59",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary:dsha256",
+      "digest_prefix": "333220c79211639b",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary:sha256",
+      "digest_prefix": "ec5cfcaf8e51267f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary:dsha256",
+      "digest_prefix": "97ec6c52378e0475",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_swap_bg:sha256",
+      "digest_prefix": "db6dbb95295b304b",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_swap_bg:dsha256",
+      "digest_prefix": "e6a959eed6027957",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_swap_bg:sha256",
+      "digest_prefix": "6bf0db0712530671",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_swap_bg:dsha256",
+      "digest_prefix": "7417982d79499645",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_swap_bg:sha256",
+      "digest_prefix": "7a1078f68e5d84dd",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_swap_bg:dsha256",
+      "digest_prefix": "65b3f162aa3768e1",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_offset0:sha256",
+      "digest_prefix": "8740b3eada7e36b0",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_offset0:dsha256",
+      "digest_prefix": "d5f4f6e4af71f754",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_offset0:sha256",
+      "digest_prefix": "00cb61740e0b3450",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_offset0:dsha256",
+      "digest_prefix": "46e0c737550e8585",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_offset0:sha256",
+      "digest_prefix": "a7c9078d118a5292",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_offset0:dsha256",
+      "digest_prefix": "369f713edb31892d",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary_nodedup:sha256",
+      "digest_prefix": "d55ba6631eb764e6",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary_nodedup:dsha256",
+      "digest_prefix": "ede4357b32b54ae4",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary_nodedup:sha256",
+      "digest_prefix": "2304a577aae1366f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary_nodedup:dsha256",
+      "digest_prefix": "3a2dae23914741ac",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary_nodedup:sha256",
+      "digest_prefix": "2b20aab6846bccb0",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_primary_nodedup:dsha256",
+      "digest_prefix": "4b5e9bedb9ecaa0c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rowmajor:sha256",
+      "digest_prefix": "6d1965538ddf2a2f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rowmajor:dsha256",
+      "digest_prefix": "112bbfa9bc2b5e78",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rowmajor:sha256",
+      "digest_prefix": "8d9f312090eee555",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rowmajor:dsha256",
+      "digest_prefix": "131661a75aca5fec",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rowmajor:sha256",
+      "digest_prefix": "33d08aa464f2441f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rowmajor:dsha256",
+      "digest_prefix": "5058ecc6a45fff35",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rev_rowmajor:sha256",
+      "digest_prefix": "5805ffe605233408",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rev_rowmajor:dsha256",
+      "digest_prefix": "75c59b7005ee3579",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rev_rowmajor:sha256",
+      "digest_prefix": "199e5d0590f36462",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rev_rowmajor:dsha256",
+      "digest_prefix": "6ded8baaeee03bb7",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rev_rowmajor:sha256",
+      "digest_prefix": "e497bfa939bf151f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H2_rev_rowmajor:dsha256",
+      "digest_prefix": "2bef5f94792fa610",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_asc:sha256",
+      "digest_prefix": "867a8aed9b0f0021",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_asc:dsha256",
+      "digest_prefix": "73e59b65b740b0fe",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_asc:sha256",
+      "digest_prefix": "ca86713e17111ac3",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_asc:dsha256",
+      "digest_prefix": "1b52a97fa6254a36",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_asc:sha256",
+      "digest_prefix": "dd66c438414ea19e",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_asc:dsha256",
+      "digest_prefix": "59c59c3e4fbce96e",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_desc:sha256",
+      "digest_prefix": "0e00e2dbb538a19d",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_desc:dsha256",
+      "digest_prefix": "0bcfa4075976c132",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_desc:sha256",
+      "digest_prefix": "8bb899f6e7abe607",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_desc:dsha256",
+      "digest_prefix": "8787d2dea64d830c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_desc:sha256",
+      "digest_prefix": "fe9ef547db91000c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H3_desc:dsha256",
+      "digest_prefix": "3da24016f265c9e5",
+      "match_pub": false,
+      "match_addr": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+=== 0→o / 0→O / drop0 then WIF scan ===
+grey sequence: 0100020109060705030104030902020900030104
+
+=== skip cipher on flat with 0→o ===
+
+=== digits as indices into ORDER (mod 26) → letters ===
+bsgs letters len 525 MYJZYJJBPQHAHNQDIIFVGUIZZSYRKRJOLOHPKXAQXCSAGTVGVTSBOURKMBHM
+
+=== SHA256 of notable strings ===
+
+=== mirrored flat 0→o WIF ===
+grey pair values: [1, 0, 2, 1, 9, 6, 7, 5, 3, 1, 4, 3, 9, 2, 2, 9, 0, 3, 1, 4]
+
+Total checksum-valid WIFs seen: 0
+Any address match: False

@@ -1,0 +1,125 @@
+{
+  "paragraph_used": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.",
+  "algos": {
+    "A1": {
+      "len": 52,
+      "preview": "4628402498293607358479560243083648539495"
+    },
+    "A1_51": {
+      "len": 51,
+      "preview": "4628402498293607358479560243083648539495"
+    },
+    "A1_pref43": {
+      "len": 52,
+      "preview": "1237595264263202683605160406595851789727"
+    },
+    "A1_nowrap": {
+      "len": 52,
+      "preview": "4620762602541010101010101010101010101010"
+    },
+    "A1_before": {
+      "len": 52,
+      "preview": "7462840249829360735847956024308364853949"
+    },
+    "A1_seed904": {
+      "len": 52,
+      "preview": "6904174953293607358479560243083648539495"
+    },
+    "A1_seedvw": {
+      "len": 52,
+      "preview": "6904174953293607358479560243083648539495"
+    },
+    "A2_h": {
+      "len": 52,
+      "preview": "7107265068541809885716590642438787254436"
+    },
+    "A2_h_last": {
+      "len": 52,
+      "preview": "0908966348607072608620107925527720796045"
+    },
+    "A2_v": {
+      "len": 52,
+      "preview": "0153770016555406970277255297010268062707"
+    },
+    "A2_orig": {
+      "len": 52,
+      "preview": "9320416201573045362747045291036294262671"
+    },
+    "A2_h_letters": {
+      "len": 52,
+      "preview": "TJHLXQCDTVYoVZBJPGSYZBHLQAGUBJHPiVYRKDiS"
+    },
+    "A3:para:gs:add": {
+      "len": 52,
+      "preview": " a t a  et eIaanIwt newaa  IatIa twIe ew"
+    },
+    "A3:para:gs:direct": {
+      "len": 52,
+      "preview": "yIdwyTdyawdaaIT a wy a ITdyaTwaIyw aaya "
+    },
+    "A3:para:a2:add": {
+      "len": 52,
+      "preview": "nyan awaatw ytaettwnyaweaa   Itntn w  Ia"
+    },
+    "A3:para:a2:direct": {
+      "len": 52,
+      "preview": " oT dI TIw yowTaww  oI aTIydyaw w d yyaI"
+    },
+    "A3:para_nospace:gs:add": {
+      "len": 52,
+      "preview": "atIdaaIatdItwtaewndaetntaIawadwtadnwtatn"
+    },
+    "A3:para_nospace:gs:direct": {
+      "len": 52,
+      "preview": "ywdnyTdytndtawTaaInyatIwTdyaTnawynIatytI"
+    },
+    "A3:para_nospace:a2:add": {
+      "len": 52,
+      "preview": "eyaeItnatdnaydatddneytntataIawdedeInaawt"
+    },
+    "A3:para_nospace:a2:direct": {
+      "len": 52,
+      "preview": "aoTadwITwnIyonTtnnIaowItTwydyananadIyyaw"
+    },
+    "A3:para_alnum:gs:add": {
+      "len": 52,
+      "preview": "atIdaaIatdItwtaewndaetntaIawadwtadnwtatn"
+    },
+    "A3:para_alnum:gs:direct": {
+      "len": 52,
+      "preview": "ywdnyTdytndtawTaaInyatIwTdyaTnawynIatytI"
+    },
+    "A3:para_alnum:a2:add": {
+      "len": 52,
+      "preview": "eyaeItnatdnaydatddneytntataIawdedeInaawt"
+    },
+    "A3:para_alnum:a2:direct": {
+      "len": 52,
+      "preview": "aoTadwITwnIyonTtnnIaowItTwydyananadIyyaw"
+    },
+    "A3:para_letters:gs:add": {
+      "len": 52,
+      "preview": "atIdaaIatdItwtaewndaetntaIawadwtadnwtatn"
+    },
+    "A3:para_letters:gs:direct": {
+      "len": 52,
+      "preview": "ywdnyTdytndtawTaaInyatIwTdyaTnawynIatytI"
+    },
+    "A3:para_letters:a2:add": {
+      "len": 52,
+      "preview": "eyaeItnatdnaydatddneytntataIawdedeInaawt"
+    },
+    "A3:para_letters:a2:direct": {
+      "len": 52,
+      "preview": "aoTadwITwnIyonTtnnIaowItTwydyananadIyyaw"
+    }
+  },
+  "stats": {
+    "ec": 158,
+    "cksum": 0,
+    "csvalid": 0,
+    "wifwin": 0
+  },
+  "csvalid": [],
+  "hits": []
+}

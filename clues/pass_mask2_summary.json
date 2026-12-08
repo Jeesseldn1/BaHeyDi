@@ -1,0 +1,13 @@
+{
+  "phase": "colour-keep-drop",
+  "stats": {
+    "windows": 77104,
+    "cksum": 0,
+    "csvalid": 0,
+    "streams": 385
+  },
+  "token_single_total": 0,
+  "token_dual": [],
+  "csvalid": [],
+  "hits": []
+}

@@ -1,0 +1,38 @@
+{
+  "paragraph_first_block": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.",
+  "results": {
+    "primary": {
+      "len": 52,
+      "preview_first8": "cturooit",
+      "preview_last8": "fcorygff",
+      "base58_frac": 0.9615384615384616,
+      "looks_full_wif": false,
+      "seed": 118,
+      "L": 185
+    },
+    "target51": {
+      "len": 51,
+      "preview": "cturooit..cfcorygf"
+    },
+    "pref43": {
+      "len": 52,
+      "preview": "ooetftec..ooyyvygo"
+    },
+    "raw": {
+      "len": 52,
+      "preview": "n\u2248,   oo...nv i ww"
+    },
+    "alnum": {
+      "len": 52,
+      "preview": "segIootn..uwnsadaa"
+    }
+  },
+  "stats": {
+    "ec": 24,
+    "cksum": 0,
+    "csvalid": 0,
+    "wifwin": 0
+  },
+  "csvalid": [],
+  "hits": []
+}

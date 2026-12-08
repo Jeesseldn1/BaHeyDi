@@ -1,0 +1,6 @@
+=== Caesar / ORDER-rotate + WIF scan ===
+after rotate: wif_try=24155 csum=0 hits=0
+=== rotate+skip on keep ===
+wif_try=26233 csum=0
+=== more hashes ===
+SUMMARY {'elapsed': 0.4, 'wif_try': 26233, 'csum': 0, 'hash': 72, 'hits': 0, 'solution': False}

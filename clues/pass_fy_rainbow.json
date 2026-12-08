@@ -1,0 +1,153 @@
+{
+ "framing": "verify digest vs published pubkey (offline)",
+ "pair_encoding": "Cayley letter (O not '0') + digit, same as pass_digit_row_walk",
+ "P1_rules": "desc FY (j=d[19-i]%(i+1), i=19..1), reversed R, ascending FY (j=d[i]%(i+1), i=1..19) + reversed; sha/dsha with 9vw04| prefix; desc also nopipe/bare sha",
+ "P1_S": {
+  "desc": "LHPRJKBQXEMFDACNZGSI",
+  "desc_rev": "ISGZNCADFMEXQBKJRPHL",
+  "asc": "MRKBZADISJEPFGHLCXNQ",
+  "asc_rev": "QNXCLHGFPEJSIDAZBKRM"
+ },
+ "P1_R": {
+  "desc": [
+   12,
+   13,
+   8,
+   19,
+   15,
+   14,
+   17,
+   10,
+   11,
+   4,
+   16,
+   3,
+   5,
+   7,
+   6,
+   9,
+   20,
+   2,
+   0,
+   1
+  ],
+  "desc_rev": [
+   1,
+   0,
+   2,
+   20,
+   9,
+   6,
+   7,
+   5,
+   3,
+   16,
+   4,
+   11,
+   10,
+   17,
+   14,
+   15,
+   19,
+   8,
+   13,
+   12
+  ],
+  "asc": [
+   16,
+   19,
+   14,
+   17,
+   20,
+   7,
+   5,
+   1,
+   0,
+   15,
+   4,
+   8,
+   3,
+   2,
+   13,
+   12,
+   6,
+   11,
+   9,
+   10
+  ],
+  "asc_rev": [
+   10,
+   9,
+   11,
+   6,
+   12,
+   13,
+   2,
+   3,
+   8,
+   4,
+   15,
+   0,
+   1,
+   5,
+   7,
+   20,
+   17,
+   14,
+   19,
+   16
+  ]
+ },
+ "P1_ec": 12,
+ "P2_rules": "X0=9vw04; H=SHA256(X); r=(u32be(H[0:4])+d[t%20])%21; c=(u32be(H[4:8])+ORDER.index(om[t%21]))%25; X=SHA256(H+G[r][c]); X_52 checked, then X_51, X_53; variants LE, letter-only, digit-only, X0='9vw04|'",
+ "P2_runs": [
+  {
+   "variant": "base",
+   "iters_checked": [
+    52,
+    51,
+    53
+   ]
+  },
+  {
+   "variant": "le",
+   "iters_checked": [
+    52,
+    51,
+    53
+   ]
+  },
+  {
+   "variant": "letter_only",
+   "iters_checked": [
+    52,
+    51,
+    53
+   ]
+  },
+  {
+   "variant": "digit_only",
+   "iters_checked": [
+    52,
+    51,
+    53
+   ]
+  },
+  {
+   "variant": "x0_pipe",
+   "iters_checked": [
+    52,
+    51,
+    53
+   ]
+  }
+ ],
+ "stats": {
+  "digests": 27,
+  "ec": 27,
+  "dups": 0
+ },
+ "hit": false,
+ "near_miss": "none (pubkey compare is exact; no partial-match signal exists)",
+ "ts": "2026-12-07 18:51:54 +0630"
+}

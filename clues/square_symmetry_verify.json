@@ -1,0 +1,678 @@
+{
+  "A_diagonals": {
+    "T": {
+      "k": 0,
+      "n_cells": 21,
+      "rows_missing": [],
+      "steps_unique": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "U": {
+      "k": 1,
+      "n_cells": 21,
+      "rows_missing": [],
+      "steps_unique": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "V": {
+      "k": 2,
+      "n_cells": 21,
+      "rows_missing": [],
+      "steps_unique": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "W": {
+      "k": 3,
+      "n_cells": 21,
+      "rows_missing": [],
+      "steps_unique": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "Y": {
+      "k": 4,
+      "n_cells": 21,
+      "rows_missing": [],
+      "steps_unique": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "Z": {
+      "k": 5,
+      "n_cells": 20,
+      "rows_missing": [
+        20
+      ],
+      "steps_unique": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "R": {
+      "k": 6,
+      "n_cells": 20,
+      "rows_missing": [
+        19
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "O": {
+      "k": 7,
+      "n_cells": 20,
+      "rows_missing": [
+        18
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "B": {
+      "k": 8,
+      "n_cells": 20,
+      "rows_missing": [
+        17
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "M": {
+      "k": 9,
+      "n_cells": 20,
+      "rows_missing": [
+        16
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "J": {
+      "k": 10,
+      "n_cells": 20,
+      "rows_missing": [
+        15
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "K": {
+      "k": 11,
+      "n_cells": 20,
+      "rows_missing": [
+        14
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "H": {
+      "k": 12,
+      "n_cells": 20,
+      "rows_missing": [
+        13
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "L": {
+      "k": 13,
+      "n_cells": 20,
+      "rows_missing": [
+        12
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "X": {
+      "k": 14,
+      "n_cells": 20,
+      "rows_missing": [
+        11
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "Q": {
+      "k": 15,
+      "n_cells": 20,
+      "rows_missing": [
+        10
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "N": {
+      "k": 16,
+      "n_cells": 20,
+      "rows_missing": [
+        9
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "P": {
+      "k": 17,
+      "n_cells": 20,
+      "rows_missing": [
+        8
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "A": {
+      "k": 18,
+      "n_cells": 20,
+      "rows_missing": [
+        7
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "C": {
+      "k": 19,
+      "n_cells": 20,
+      "rows_missing": [
+        6
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "D": {
+      "k": 20,
+      "n_cells": 20,
+      "rows_missing": [
+        5
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "E": {
+      "k": 21,
+      "n_cells": 20,
+      "rows_missing": [
+        4
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "F": {
+      "k": 22,
+      "n_cells": 20,
+      "rows_missing": [
+        3
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "G": {
+      "k": 23,
+      "n_cells": 20,
+      "rows_missing": [
+        2
+      ],
+      "steps_unique": [
+        [
+          2,
+          -24
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "I": {
+      "k": 24,
+      "n_cells": 20,
+      "rows_missing": [
+        1
+      ],
+      "steps_unique": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -24
+        ]
+      ]
+    },
+    "S": {
+      "k": 25,
+      "n_cells": 20,
+      "rows_missing": [
+        0
+      ],
+      "steps_unique": [
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "A_missing_count_distribution": {
+    "0": 5,
+    "1": 21
+  },
+  "A_letters_miss_0": [
+    "T",
+    "U",
+    "V",
+    "W",
+    "Y"
+  ],
+  "A_letters_miss_1": [
+    "Z",
+    "R",
+    "O",
+    "B",
+    "M",
+    "J",
+    "K",
+    "H",
+    "L",
+    "X",
+    "Q",
+    "N",
+    "P",
+    "A",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "I",
+    "S"
+  ],
+  "A_letters_miss_more": [],
+  "A_extra_grey_non_O": [],
+  "B_missing_letter_per_row": [
+    {
+      "r": 0,
+      "start": "T",
+      "missing": [
+        "S"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 1,
+      "start": "S",
+      "missing": [
+        "I"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 2,
+      "start": "I",
+      "missing": [
+        "G"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 3,
+      "start": "G",
+      "missing": [
+        "F"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 4,
+      "start": "F",
+      "missing": [
+        "E"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 5,
+      "start": "E",
+      "missing": [
+        "D"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 6,
+      "start": "D",
+      "missing": [
+        "C"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 7,
+      "start": "C",
+      "missing": [
+        "A"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 8,
+      "start": "A",
+      "missing": [
+        "P"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 9,
+      "start": "P",
+      "missing": [
+        "N"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 10,
+      "start": "N",
+      "missing": [
+        "Q"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 11,
+      "start": "Q",
+      "missing": [
+        "X"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 12,
+      "start": "X",
+      "missing": [
+        "L"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 13,
+      "start": "L",
+      "missing": [
+        "H"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 14,
+      "start": "H",
+      "missing": [
+        "K"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 15,
+      "start": "K",
+      "missing": [
+        "J"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 16,
+      "start": "J",
+      "missing": [
+        "M"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 17,
+      "start": "M",
+      "missing": [
+        "B"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 18,
+      "start": "B",
+      "missing": [
+        "O"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 19,
+      "start": "O",
+      "missing": [
+        "R"
+      ],
+      "n_missing": 1
+    },
+    {
+      "r": 20,
+      "start": "R",
+      "missing": [
+        "Z"
+      ],
+      "n_missing": 1
+    }
+  ],
+  "B_missing_letter_sequence": "SIGFEDCAPNQXLHKJMBORZ",
+  "B_modular_reason": "Each row has 25 consecutive ORDER letters (window width 25) on a 26-cycle, so exactly ONE letter of the alphabet is missing each row. The missing letter for row r is ORDER[(25-r)%26] = ORDER[(-1-r)%26] \u2014 i.e. the letter that would sit at c=25. Also: letters whose required c falls outside 0..24 on some rows miss those entire rows (same geometry as O missing r=18). O is NOT unique.",
+  "C_blocks": {
+    "colour_uniform_2x2": [
+      282,
+      480
+    ],
+    "colour_uniform_4x4": [
+      54,
+      396
+    ],
+    "letter_uniform_2x2": [
+      0,
+      480
+    ],
+    "letter_uniform_4x4": [
+      0,
+      396
+    ],
+    "digit_equal_2x2": [
+      0,
+      480
+    ],
+    "digit_equal_4x4": [
+      0,
+      396
+    ],
+    "digit_equal_corners_2x2": [
+      1,
+      480
+    ],
+    "colour_uniform_2x2_by_family": {
+      "white": 282
+    },
+    "note": "Almost all uniform colour 2x2 are white (ordinary pairs). Expected because white dominates and adjacent non-special letters are all white. Not a designed 2x2 tiling. Letter/digit uniform 2x2 = 0."
+  },
+  "C_perspective": {
+    "row_yspacing_mean": 57.975,
+    "row_yspacing_std": 0.24874685927665496,
+    "left_x_first_mid_last": [
+      22,
+      22,
+      0
+    ],
+    "right_x_first_mid_last": [
+      1129,
+      1129,
+      1154
+    ],
+    "row_width_first_mid_last": [
+      1107,
+      1107,
+      1154
+    ],
+    "left_drift_px": -22,
+    "right_drift_px": 25,
+    "trapezoid_like": true
+  },
+  "overlay": "clues/human_eye_crops/diag_overlay.png",
+  "schematic": "clues/human_eye_crops/o_schematic.txt",
+  "verdict": {
+    "new_feature": false,
+    "paragraph": "Restates known structure, not a new channel. (i) 25-wide window on 26-cycle \u21d2 exactly one missing letter per row; sequence r0..20 = SIGFEDCAPNQXLHKJMBORZ. (ii) O is NOT unique in missing a row: 21 of 26 letters each miss exactly one row for the same modular reason (required c out of 0..24); only T,U,V,W,Y appear on all 21 rows. No second grey twin (0 extra grey cells). (iii) Diagonal straps are perfectly regular (\u0394r=+1,\u0394c=+1) by ORDER construction; first-to-last asymmetry is the missing-letter-per-row / 25-vs-26 effect (col0\u2192col24 spans 24 ORDER steps, skipping the missing letter). (iv) No 2\u00d72/4\u00d74 letter or digit tiling (0 uniform); colour 2\u00d72 'hits' are almost all white adjacency, not a square pattern. (v) Image geometry: row spacing extremely regular (std\u22480.25px); mild left/right edge drift (~20\u201325px over the height) \u2014 slight perspective/crop that can make lining col0 to col24 feel crooked by eye even though the data grid is rectangular. No 2\u00d72/4\u00d74 square structure required."
+  }
+}

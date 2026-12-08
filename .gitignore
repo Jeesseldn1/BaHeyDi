@@ -1,0 +1,13 @@
+# environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+node_modules/
+
+# secrets / solutions (never publish)
+.env
+.env.*
+SOLUTION.txt
+*.wif

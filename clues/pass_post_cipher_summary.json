@@ -1,0 +1,23 @@
+{
+  "phase": "A_post_cipher",
+  "stats": {
+    "ec": 1201,
+    "cksum": 0,
+    "csvalid": 0,
+    "wifwin": 156,
+    "decwin": 0,
+    "hash": 117
+  },
+  "csvalid": [],
+  "hits": [],
+  "phase_BCD": {
+    "stats": {
+      "ec": 1774,
+      "cksum": 0,
+      "csvalid": 0,
+      "wifwin": 3432
+    },
+    "csvalid": [],
+    "hits": []
+  }
+}

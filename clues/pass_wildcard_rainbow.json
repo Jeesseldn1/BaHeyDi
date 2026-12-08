@@ -1,0 +1,282 @@
+{
+ "purpose": "research verification vs published compressed pubkey/HASH160 of bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v; not wallet recovery",
+ "policy": "Author 2026-11-21 admitted some statements may be technically not correct; stop hunting literal ASCII 0 inside Base58Check-valid WIF; 0/O/I/l are wildcards",
+ "stream_lens": {
+  "flat": 1050,
+  "flat_rev": 1050,
+  "colmaj": 1050,
+  "colmaj_rev": 1050,
+  "letters": 505,
+  "letters_rev": 505,
+  "digits": 545,
+  "digits_rev": 545,
+  "white": 445,
+  "white_rev": 445,
+  "pink": 445,
+  "pink_rev": 445,
+  "blue": 80,
+  "blue_rev": 80,
+  "grey": 40,
+  "grey_rev": 40,
+  "purple": 40,
+  "purple_rev": 40,
+  "nonpink": 605,
+  "nonpink_rev": 605,
+  "ORDER": 26,
+  "omitted": 21,
+  "helix": 20,
+  "mask_nostars": 10,
+  "post_alnum": 267,
+  "post_alnum_rev": 267,
+  "nonpink_letters": 505,
+  "nonpink_letters_rev": 505
+ },
+ "construction1_wildcard": {
+  "stats": {
+   "streams_scanned": 20,
+   "windows_total": 19968,
+   "windows_w1_3": 7596,
+   "windows_wif_shaped": 605,
+   "fills_tried": 17197528,
+   "checksum_valid": 0,
+   "checksum_valid_soft_token": 0,
+   "ec": 0,
+   "payload_not_wif": 0,
+   "dups": 6311215,
+   "by_stream": {
+    "flat": {
+     "windows": 1999,
+     "w1_3": 48,
+     "wif_shaped": 2,
+     "fills": 390224,
+     "cksum": 0,
+     "ec": 0
+    },
+    "flat_rev": {
+     "windows": 1999,
+     "w1_3": 48,
+     "wif_shaped": 5,
+     "fills": 975560,
+     "cksum": 0,
+     "ec": 0
+    },
+    "colmaj": {
+     "windows": 1999,
+     "w1_3": 490,
+     "wif_shaped": 38,
+     "fills": 2842580,
+     "cksum": 0,
+     "ec": 0
+    },
+    "colmaj_rev": {
+     "windows": 1999,
+     "w1_3": 490,
+     "wif_shaped": 48,
+     "fills": 3834960,
+     "cksum": 0,
+     "ec": 0
+    },
+    "letters": {
+     "windows": 909,
+     "w1_3": 909,
+     "wif_shaped": 72,
+     "fills": 302760,
+     "cksum": 0,
+     "ec": 0
+    },
+    "letters_rev": {
+     "windows": 909,
+     "w1_3": 909,
+     "wif_shaped": 72,
+     "fills": 302760,
+     "cksum": 0,
+     "ec": 0
+    },
+    "digits": {
+     "windows": 989,
+     "w1_3": 0,
+     "wif_shaped": 0,
+     "fills": 0,
+     "cksum": 0,
+     "ec": 0
+    },
+    "digits_rev": {
+     "windows": 989,
+     "w1_3": 0,
+     "wif_shaped": 0,
+     "fills": 0,
+     "cksum": 0,
+     "ec": 0
+    },
+    "white": {
+     "windows": 789,
+     "w1_3": 789,
+     "wif_shaped": 71,
+     "fills": 296032,
+     "cksum": 0,
+     "ec": 0
+    },
+    "white_rev": {
+     "windows": 789,
+     "w1_3": 789,
+     "wif_shaped": 72,
+     "fills": 302760,
+     "cksum": 0,
+     "ec": 0
+    },
+    "pink": {
+     "windows": 789,
+     "w1_3": 0,
+     "wif_shaped": 0,
+     "fills": 0,
+     "cksum": 0,
+     "ec": 0
+    },
+    "pink_rev": {
+     "windows": 789,
+     "w1_3": 0,
+     "wif_shaped": 0,
+     "fills": 0,
+     "cksum": 0,
+     "ec": 0
+    },
+    "blue": {
+     "windows": 59,
+     "w1_3": 59,
+     "wif_shaped": 3,
+     "fills": 232,
+     "cksum": 0,
+     "ec": 0
+    },
+    "blue_rev": {
+     "windows": 59,
+     "w1_3": 59,
+     "wif_shaped": 4,
+     "fills": 10150,
+     "cksum": 0,
+     "ec": 0
+    },
+    "nonpink": {
+     "windows": 1109,
+     "w1_3": 418,
+     "wif_shaped": 43,
+     "fills": 6280588,
+     "cksum": 0,
+     "ec": 0
+    },
+    "nonpink_rev": {
+     "windows": 1109,
+     "w1_3": 418,
+     "wif_shaped": 16,
+     "fills": 1012564,
+     "cksum": 0,
+     "ec": 0
+    },
+    "post_alnum": {
+     "windows": 433,
+     "w1_3": 176,
+     "wif_shaped": 8,
+     "fills": 20361,
+     "cksum": 0,
+     "ec": 0
+    },
+    "post_alnum_rev": {
+     "windows": 433,
+     "w1_3": 176,
+     "wif_shaped": 7,
+     "fills": 10327,
+     "cksum": 0,
+     "ec": 0
+    },
+    "nonpink_letters": {
+     "windows": 909,
+     "w1_3": 909,
+     "wif_shaped": 72,
+     "fills": 302760,
+     "cksum": 0,
+     "ec": 0
+    },
+    "nonpink_letters_rev": {
+     "windows": 909,
+     "w1_3": 909,
+     "wif_shaped": 72,
+     "fills": 302760,
+     "cksum": 0,
+     "ec": 0
+    }
+   },
+   "zero_only_fills": 4568663,
+   "zero_only_cksum": 0,
+   "zero_only_ec": 0,
+   "elapsed_s": 136.22
+  },
+  "hits": [],
+  "checksum_samples": [],
+  "unique_wifs_seen": 15454976,
+  "unique_privs_ec": 0
+ },
+ "construction2_rainbow": {
+  "convention": "A: x is 32-byte; h=SHA256(x); x_{i+1}=((int(h)+offset) mod n) as 32-byte BE; test every x_i including x0. offset=i or colour_id[i] from row-major grid (white=0,pink=1,blue=2,grey=3,purple=4). Distinct from item 12 (hash\u2192grid cell reduction via helix modulators).",
+  "starts_raw": {
+   "token": "9vw04",
+   "mask": "******9vw04********************9vw04",
+   "address": "bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v",
+   "helix": "10219675314392290314",
+   "omitted": "SIGFEDCAPNQXLHKJMBORZ",
+   "mask_nostars": "9vw049vw04",
+   "post_para": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now.\u2026"
+  },
+  "lengths": [
+   20,
+   21,
+   25,
+   26,
+   36,
+   52,
+   525
+  ],
+  "stats": {
+   "starts": 13,
+   "chains": 204,
+   "digests": 10113,
+   "ec": 10113,
+   "dups": 5121,
+   "by_start": {
+    "token": {
+     "x0_variants": 2,
+     "ec": 1152
+    },
+    "mask": {
+     "x0_variants": 2,
+     "ec": 1152
+    },
+    "address": {
+     "x0_variants": 2,
+     "ec": 1152
+    },
+    "helix": {
+     "x0_variants": 2,
+     "ec": 1152
+    },
+    "omitted": {
+     "x0_variants": 2,
+     "ec": 1152
+    },
+    "mask_nostars": {
+     "x0_variants": 2,
+     "ec": 1152
+    },
+    "post_para": {
+     "x0_variants": 1,
+     "ec": 576
+    }
+   },
+   "colour_variant_ec": 650,
+   "elapsed_s": 0.41,
+   "unique_scalars": 10113
+  },
+  "hits": []
+ },
+ "note_item12": "Exhausted item 12 was hash\u2192grid-cell reduction (helix modulators, pair/letter/digit reduce). This rainbow uses R_i(h)=(int(h)+i) mod n on secp256k1 order \u2014 different family.",
+ "SOLUTION": false
+}

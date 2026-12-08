@@ -1,0 +1,174 @@
+{
+ "purpose": "research verification vs published witness for bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v; not wallet recovery",
+ "step0": {
+  "omitted_eq_ORDER[(25-r)%26]": {
+   "true": true,
+   "mismatches": []
+  },
+  "grid_cayley_mismatches_raw": 20,
+  "grid_cayley_mismatches_normalised_greyO": 0,
+  "note": "raw grid mismatches are exactly the 20 grey letter-O positions drawn as '0' (row 18 has O in the omitted column)",
+  "letters_never_omitted": {
+   "letters": "TUVWY",
+   "equals_TUVWY": true,
+   "equals_ORDER[0..4]": true
+  },
+  "mask": {
+   "len": 36,
+   "wildcards": 26,
+   "wildcards_eq_26": true,
+   "gap": 20,
+   "block_offset": 25,
+   "lead": 6
+  },
+  "helix_len": 20,
+  "O_row": 18,
+  "omitted_col_is_ORDER_25_minus_r_descent_idx": [
+   25,
+   24,
+   23,
+   22,
+   21,
+   20,
+   19,
+   18,
+   17,
+   16,
+   15,
+   14,
+   13,
+   12,
+   11,
+   10,
+   9,
+   8,
+   7,
+   6,
+   5
+  ]
+ },
+ "step5_map": {
+  "map": {
+   "S": "1",
+   "I": "0",
+   "G": "2",
+   "F": "1",
+   "E": "9",
+   "D": "6",
+   "C": "7",
+   "A": "5",
+   "P": "3",
+   "N": "1",
+   "Q": "4",
+   "X": "3",
+   "L": "9",
+   "H": "2",
+   "K": "2",
+   "J": "9",
+   "M": "0",
+   "B": "3",
+   "R": "1",
+   "Z": "4"
+  },
+  "collisions": []
+ },
+ "per_construction": {
+  "C1": {
+   "digests": 2400,
+   "ec": 2400,
+   "dups": 0
+  },
+  "C2": {
+   "digests": 72,
+   "ec": 72,
+   "dups": 8
+  },
+  "C3": {
+   "digests": 30,
+   "ec": 30,
+   "dups": 0
+  },
+  "C4": {
+   "digests": 138,
+   "ec": 138,
+   "dups": 19
+  },
+  "C5": {
+   "digests": 208,
+   "ec": 208,
+   "dups": 32
+  }
+ },
+ "total_ec": 2848,
+ "total_unique_digests": 2848,
+ "samples": {
+  "C1": [
+   "ZROBMJKHLXQNPACDEFGISTUVW9YZROBMJKHLXQNPACDEFGISTUVvWYZROBMJKHLXQNPACDEFGISTUwVWYZROBMJKHLXQNPACDEFGIST0UVWYZROBMJKHLXQNPACDEFGIS4",
+   "YZROBMJKHLXQNPACDEFGISTUVvWYZROBMJKHLXQNPACDEFGISTUwVWYZROBMJKHLXQNPACDEFGIST0UVWYZROBMJKHLXQNPACDEFGIS4ZROBMJKHLXQNPACDEFGISTUVW9"
+  ],
+  "C2": [
+   "pi=SIGFEDCAPNQXLHKJMBORZTUVWY",
+   "inverse=EFGISDCAPNQXLHKJMBORZYWVUT",
+   "cycles_full=(TSYE)(UIWF)(VG)(ZD)(RC)(OA)(BP)(MN)(JQ)(KX)(HL)",
+   "cycles_no_fixed=(TSYE)(UIWF)(VG)(ZD)(RC)(OA)(BP)(MN)(JQ)(KX)(HL)",
+   "cycles_inv=(TEYS)(UFWI)(VG)(ZD)(RC)(OA)(BP)(MN)(JQ)(KX)(HL)",
+   "cyclens_concat=22222222244"
+  ],
+  "C3": [
+   "SIGFED9vw04102196753143922903149vw04",
+   "fwd b36 bits=186",
+   "DEFGIS9vw04102196753143922903149vw04",
+   "rev b36 bits=185"
+  ],
+  "C4": [
+   "mod21=13/row_full=L4X8Q1N3P7A5C2D9E6F0G4I7S1T3U8",
+   "mod21=13/row_letters=LXQNPACDEFGISTUVWYZR0BMJK",
+   "mod21=13/row_digits=4813752960471385260426937",
+   "mod21=13/row_idx_dec=13",
+   "mod21=13/row_omitted=H",
+   "mod21=13/row0col(n%25)=C2"
+  ],
+  "C5": [
+   "first_sentence/keep0/up1=6505196610920121397059",
+   "first_sentence/keep0/up0=0",
+   "first_sentence/keep1/up1=To65y 0 w51t96 to 6o 1o09t2012 1397059.",
+   "first_sentence/keep1/up0=Today 0 wanted to do something special.",
+   "chance_clause/keep0/up1=051259599297251790130701",
+   "chance_clause/keep0/up0=0"
+  ]
+ },
+ "hit": false,
+ "hit_tag": null,
+ "C1_hidden_rows": [
+  "ZROBMJKHLXQNPACDEFGISTUVW",
+  "YZROBMJKHLXQNPACDEFGISTUV",
+  "WYZROBMJKHLXQNPACDEFGISTU",
+  "VWYZROBMJKHLXQNPACDEFGIST",
+  "UVWYZROBMJKHLXQNPACDEFGIS"
+ ],
+ "C2": {
+  "pi": "SIGFEDCAPNQXLHKJMBORZTUVWY",
+  "pi_inverse": "EFGISDCAPNQXLHKJMBORZYWVUT",
+  "cycles": "(TSYE)(UIWF)(VG)(ZD)(RC)(OA)(BP)(MN)(JQ)(KX)(HL)",
+  "cycle_lengths": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   4,
+   4
+  ]
+ },
+ "C4_n": 16604356,
+ "C4_mods": {
+  "21": 13,
+  "25": 6,
+  "26": 2,
+  "525": 181
+ }
+}

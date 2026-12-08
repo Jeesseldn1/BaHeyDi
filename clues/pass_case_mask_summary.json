@@ -1,0 +1,11 @@
+{
+  "elapsed_s": 473.7,
+  "case_map_streams": 46,
+  "case_brute_windows": 60,
+  "case_brute_tried": 52428800,
+  "motif_cands": 16424,
+  "mask_tried": 1859980,
+  "checksum_ok": 0,
+  "hits": 0,
+  "solution": false
+}

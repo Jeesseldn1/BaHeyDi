@@ -1,0 +1,96 @@
+=== 1a deterministic case maps ===
+  map pink_even_lower len=1029
+  map row_parity len=1029
+  map mirror_case len=1035
+  map post_cap len=1026
+  map bingo_case len=1028
+  map flat0o len=1030
+  map flat0o_vw len=1030
+  map flat0o_lowerVowels len=1030
+  map nr0o len=465
+  map nr0o_vw len=465
+  map nr0o_lowerVowels len=465
+  map keep0o len=465
+  map keep0o_vw len=465
+  map keep0o_lowerVowels len=465
+  map flat0o_rev len=1030
+  map flat0o_rev_vw len=1030
+  map flat0o_rev_lowerVowels len=1030
+  map nr0o_rev len=465
+  map nr0o_rev_vw len=465
+  map nr0o_rev_lowerVowels len=465
+  map keep_rev len=465
+  map keep_rev_vw len=465
+  map keep_rev_lowerVowels len=465
+=== 1b case-brute on strong windows (max_free=20, budget ~25min) ===
+  windows queued: 326
+  brute nr0o@11 score=15 free~45 mf=18
+  brute keep0o@11 score=15 free~45 mf=18
+  brute nr0o@13 score=15 free~45 mf=18
+  brute keep0o@13 score=15 free~45 mf=18
+  brute nr0o@34 score=15 free~45 mf=18
+  brute keep0o@34 score=15 free~45 mf=18
+  brute nr0o@36 score=15 free~45 mf=18
+  brute keep0o@36 score=15 free~45 mf=18
+  brute nr0o@57 score=15 free~45 mf=18
+  brute keep0o@57 score=15 free~45 mf=18
+  brute nr0o@59 score=15 free~45 mf=18
+  brute keep0o@59 score=15 free~45 mf=18
+  brute nr0o@80 score=15 free~45 mf=18
+  brute keep0o@80 score=15 free~45 mf=18
+  brute nr0o@82 score=15 free~45 mf=18
+  brute keep0o@82 score=15 free~45 mf=18
+  brute nr0o@103 score=15 free~45 mf=18
+  brute keep0o@103 score=15 free~45 mf=18
+  brute nr0o@105 score=15 free~45 mf=18
+  brute keep0o@105 score=15 free~45 mf=18
+  brute nr0o@126 score=15 free~45 mf=18
+  brute keep0o@126 score=15 free~45 mf=18
+  brute nr0o@128 score=15 free~45 mf=18
+  brute keep0o@128 score=15 free~45 mf=18
+  brute nr0o@149 score=15 free~45 mf=18
+  brute keep0o@149 score=15 free~45 mf=18
+  brute nr0o@151 score=15 free~45 mf=18
+  brute keep0o@151 score=15 free~45 mf=18
+  brute nr0o@169 score=15 free~44 mf=18
+  brute keep0o@169 score=15 free~44 mf=18
+  brute nr0o@172 score=15 free~45 mf=18
+  brute keep0o@172 score=15 free~45 mf=18
+  brute nr0o@174 score=15 free~45 mf=18
+  brute keep0o@174 score=15 free~45 mf=18
+  brute nr0o@195 score=15 free~45 mf=18
+  brute keep0o@195 score=15 free~45 mf=18
+  brute nr0o@197 score=15 free~45 mf=18
+  brute keep0o@197 score=15 free~45 mf=18
+  brute nr0o@218 score=15 free~45 mf=18
+  brute keep0o@218 score=15 free~45 mf=18
+=== 2 Ramorin 8-char WIF motifs ===
+  motifs in flat0o…
+  motifs in nr0o…
+  motifs in keep0o…
+  motifs in flat0o_rev…
+  motifs in nr0o_rev…
+  motifs in keep_rev…
+=== 3 step-3 mask search ===
+=== 1c extended case brute top windows mf=22 ===
+  … ext/nr0o/11 1048576/2097152 rate=107538/s
+  … ext/keep0o/11 1048576/2097152 rate=119281/s
+  … ext/nr0o/13 1048576/2097152 rate=119140/s
+  … ext/keep0o/13 1048576/2097152 rate=119696/s
+  … ext/nr0o/34 1048576/2097152 rate=121165/s
+  … ext/keep0o/34 1048576/2097152 rate=119972/s
+  … ext/nr0o/36 1048576/2097152 rate=122722/s
+  … ext/keep0o/36 1048576/2097152 rate=120897/s
+  … ext/nr0o/57 1048576/2097152 rate=109739/s
+  … ext/keep0o/57 1048576/2097152 rate=113681/s
+  … ext/nr0o/59 1048576/2097152 rate=121036/s
+  … ext/keep0o/59 1048576/2097152 rate=121012/s
+  … ext/nr0o/80 1048576/2097152 rate=117322/s
+  … ext/keep0o/80 1048576/2097152 rate=96541/s
+  … ext/nr0o/82 1048576/2097152 rate=118163/s
+  … ext/keep0o/82 1048576/2097152 rate=109807/s
+  … ext/nr0o/103 1048576/2097152 rate=114808/s
+  … ext/keep0o/103 1048576/2097152 rate=114105/s
+  … ext/nr0o/105 1048576/2097152 rate=116681/s
+  … ext/keep0o/105 1048576/2097152 rate=106846/s
+SUMMARY {'elapsed_s': 473.7, 'case_map_streams': 46, 'case_brute_windows': 60, 'case_brute_tried': 52428800, 'motif_cands': 16424, 'mask_tried': 1859980, 'checksum_ok': 0, 'hits': 0, 'solution': False}

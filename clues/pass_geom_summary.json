@@ -1,0 +1,16 @@
+{
+  "phase": "geom",
+  "geom_ok": true,
+  "stats": {
+    "ec": 6504,
+    "cksum": 0,
+    "csvalid": 0,
+    "wifwin": 1224,
+    "decwin": 0
+  },
+  "motifs_25": 0,
+  "motifs_26": 0,
+  "motifs_52": 0,
+  "csvalid": [],
+  "hits": []
+}

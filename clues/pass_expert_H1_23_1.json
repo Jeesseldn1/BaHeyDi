@@ -1,0 +1,465 @@
+{
+  "coverage_offset4": 525,
+  "coverage_offset0": 525,
+  "raw_529_dups": 4,
+  "V_index": 2,
+  "W_index": 3,
+  "reading_payload_count": 36,
+  "readings_per_enum": [
+    "pairs",
+    "letters",
+    "digits",
+    "pairs_rev",
+    "letters_rev",
+    "digits_rev"
+  ],
+  "payloads": [
+    "9vw04|S",
+    "9vw04S",
+    "S"
+  ],
+  "hashes": [
+    "sha256",
+    "dsha256"
+  ],
+  "digests": 72,
+  "EC_checks": 72,
+  "hits": 0,
+  "solution_written": false,
+  "any_pub_match": false,
+  "any_addr_match": false,
+  "results": [
+    {
+      "tag": "H1_23_1_off4:pairs:9vw04|S:sha256",
+      "digest_prefix": "2e8737f88e98691a",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs:9vw04|S:dsha256",
+      "digest_prefix": "7c6d057ebb7c48b4",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs:9vw04S:sha256",
+      "digest_prefix": "d14653206bc78873",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs:9vw04S:dsha256",
+      "digest_prefix": "7b974050df6c7cc1",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs:S:sha256",
+      "digest_prefix": "5d4db4ca027c6846",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs:S:dsha256",
+      "digest_prefix": "2f84bb94cd91e2bc",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters:9vw04|S:sha256",
+      "digest_prefix": "fe6d2023248d04df",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters:9vw04|S:dsha256",
+      "digest_prefix": "22de0925b06d512f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters:9vw04S:sha256",
+      "digest_prefix": "94378a0fe1b61c57",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters:9vw04S:dsha256",
+      "digest_prefix": "3154b508e3a57815",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters:S:sha256",
+      "digest_prefix": "27a3d66a365627fd",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters:S:dsha256",
+      "digest_prefix": "b4117a1b6a03bf81",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits:9vw04|S:sha256",
+      "digest_prefix": "520837b73448aac1",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits:9vw04|S:dsha256",
+      "digest_prefix": "c89274ef07d32cb5",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits:9vw04S:sha256",
+      "digest_prefix": "4304abe98e824026",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits:9vw04S:dsha256",
+      "digest_prefix": "90287638efdc2e41",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits:S:sha256",
+      "digest_prefix": "aff43fb67ccb7bab",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits:S:dsha256",
+      "digest_prefix": "a599f7a7e490493e",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs_rev:9vw04|S:sha256",
+      "digest_prefix": "4d60f242be5312f1",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs_rev:9vw04|S:dsha256",
+      "digest_prefix": "60c0483a529da959",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs_rev:9vw04S:sha256",
+      "digest_prefix": "87cd7cb8b1495946",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs_rev:9vw04S:dsha256",
+      "digest_prefix": "57bacb0ac970a8e5",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs_rev:S:sha256",
+      "digest_prefix": "a92217f6b210d1a6",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:pairs_rev:S:dsha256",
+      "digest_prefix": "3f71d706591888c1",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters_rev:9vw04|S:sha256",
+      "digest_prefix": "6c9b4782de021ccb",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters_rev:9vw04|S:dsha256",
+      "digest_prefix": "3b3026a7f844df43",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters_rev:9vw04S:sha256",
+      "digest_prefix": "ea5efd39f11b69c5",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters_rev:9vw04S:dsha256",
+      "digest_prefix": "aeec27ea51d4b2f1",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters_rev:S:sha256",
+      "digest_prefix": "a3a71cc59e20753f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:letters_rev:S:dsha256",
+      "digest_prefix": "bcee9e6fa065e4d8",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits_rev:9vw04|S:sha256",
+      "digest_prefix": "bbedd7d28f20cad2",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits_rev:9vw04|S:dsha256",
+      "digest_prefix": "a757b2e3bee7c320",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits_rev:9vw04S:sha256",
+      "digest_prefix": "577f8f4e93c6e5f0",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits_rev:9vw04S:dsha256",
+      "digest_prefix": "627e54e1f60d06cd",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits_rev:S:sha256",
+      "digest_prefix": "567b4afaa22eb1ab",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off4:digits_rev:S:dsha256",
+      "digest_prefix": "bfe8fbe8cd801feb",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs:9vw04|S:sha256",
+      "digest_prefix": "0e00e2dbb538a19d",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs:9vw04|S:dsha256",
+      "digest_prefix": "0bcfa4075976c132",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs:9vw04S:sha256",
+      "digest_prefix": "8bb899f6e7abe607",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs:9vw04S:dsha256",
+      "digest_prefix": "8787d2dea64d830c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs:S:sha256",
+      "digest_prefix": "fe9ef547db91000c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs:S:dsha256",
+      "digest_prefix": "3da24016f265c9e5",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters:9vw04|S:sha256",
+      "digest_prefix": "575f23fa44147bfd",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters:9vw04|S:dsha256",
+      "digest_prefix": "da1b99291a0ba95c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters:9vw04S:sha256",
+      "digest_prefix": "d4901147878fd7c5",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters:9vw04S:dsha256",
+      "digest_prefix": "5faff43e5b0f5aeb",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters:S:sha256",
+      "digest_prefix": "a87a59bcac7ac96c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters:S:dsha256",
+      "digest_prefix": "21231e1773432b5a",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits:9vw04|S:sha256",
+      "digest_prefix": "b6e2e404b608fe25",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits:9vw04|S:dsha256",
+      "digest_prefix": "e99d0b8566ca325d",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits:9vw04S:sha256",
+      "digest_prefix": "da9779235d23cd2b",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits:9vw04S:dsha256",
+      "digest_prefix": "959978d60bde445a",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits:S:sha256",
+      "digest_prefix": "0c79cd6b7caeb206",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits:S:dsha256",
+      "digest_prefix": "c910272090c0fe38",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs_rev:9vw04|S:sha256",
+      "digest_prefix": "80a08215a1bf1454",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs_rev:9vw04|S:dsha256",
+      "digest_prefix": "a1f5a85500a644e5",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs_rev:9vw04S:sha256",
+      "digest_prefix": "dd3a6a8772020d46",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs_rev:9vw04S:dsha256",
+      "digest_prefix": "8d7489e7c19fbb4f",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs_rev:S:sha256",
+      "digest_prefix": "92e26073fd715b8c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:pairs_rev:S:dsha256",
+      "digest_prefix": "0fb2814e9135b4b5",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters_rev:9vw04|S:sha256",
+      "digest_prefix": "ea5d2ad98997e94b",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters_rev:9vw04|S:dsha256",
+      "digest_prefix": "e6b14147be84e056",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters_rev:9vw04S:sha256",
+      "digest_prefix": "bd39f907f246fca8",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters_rev:9vw04S:dsha256",
+      "digest_prefix": "3ab43c5d76a42dc7",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters_rev:S:sha256",
+      "digest_prefix": "850338f7d00075ab",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:letters_rev:S:dsha256",
+      "digest_prefix": "88fa42535dc92c95",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits_rev:9vw04|S:sha256",
+      "digest_prefix": "9082c76c9403733c",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits_rev:9vw04|S:dsha256",
+      "digest_prefix": "94f2bd3cc42362ab",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits_rev:9vw04S:sha256",
+      "digest_prefix": "aa1bf4ea8051897b",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits_rev:9vw04S:dsha256",
+      "digest_prefix": "70a7c230ed39ddce",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits_rev:S:sha256",
+      "digest_prefix": "c14d634d9ca44a81",
+      "match_pub": false,
+      "match_addr": false
+    },
+    {
+      "tag": "H1_23_1_off0:digits_rev:S:dsha256",
+      "digest_prefix": "ac26041ee5bedaf1",
+      "match_pub": false,
+      "match_addr": false
+    }
+  ]
+}

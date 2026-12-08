@@ -1,0 +1,1633 @@
+{
+ "ts": "2026-12-08 08:03:12 +0630",
+ "targets": {
+  "pub": "039d7ce87733444acfde33960964344d8201d2d92ccdad0f5045e40fdcf963475b"
+ },
+ "files": {
+  "shanks.jpg": {
+   "present": true,
+   "size": [
+    500,
+    542
+   ],
+   "sha256": "11a3662a732c212bc12b9f96f77291ceda9628a9cf8c65eec9a2e08999bc3bdc",
+   "file_magic": "......JFIF..",
+   "xmp_marker": false,
+   "iptc_marker": false,
+   "strings_ge12": [
+    "                                                  ",
+    "#3A246$%&0@B"
+   ],
+   "jpeg": {
+    "markers": [
+     "FFE0",
+     "FFDB",
+     "FFDB",
+     "FFC2",
+     "FFC4",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA"
+    ],
+    "comments": [],
+    "app": [
+     {
+      "marker": "FFE0",
+      "len": 16,
+      "head": "JFIF.....H.H.."
+     }
+    ],
+    "eoi_end": 45880,
+    "size": 45880,
+    "trailing_len": 0,
+    "trailing_nonpad": 0
+   },
+   "format": "JPEG",
+   "mode": "RGB",
+   "exif": {},
+   "info_keys": {
+    "jfif": "257",
+    "jfif_version": "(1, 1)",
+    "jfif_unit": "0",
+    "jfif_density": "(72, 72)",
+    "progressive": "1",
+    "progression": "1"
+   },
+   "has_icc": false,
+   "xmp_in_bytes": false,
+   "unique_colours": 269,
+   "lsb": {
+    "R0": {
+     "ones_frac": 0.5218,
+     "entropy_bytes": 7.957,
+     "ascii_runs>=8": 10,
+     "first_run": "e<<u74>hp",
+     "signatures": [],
+     "header_head": "b82711fc7b8abf069a86f25b0938fa35"
+    },
+    "R1": {
+     "ones_frac": 0.5298,
+     "entropy_bytes": 7.909,
+     "ascii_runs>=8": 3,
+     "first_run": "!J?**{\"Z3",
+     "signatures": [],
+     "header_head": "85f203a6534b4d5b267864d315858e96"
+    },
+    "G0": {
+     "ones_frac": 0.5218,
+     "entropy_bytes": 7.957,
+     "ascii_runs>=8": 10,
+     "first_run": "e<<u74>hp",
+     "signatures": [],
+     "header_head": "b82711fc7b8abf069a86f25b0938fa35"
+    },
+    "G1": {
+     "ones_frac": 0.5298,
+     "entropy_bytes": 7.909,
+     "ascii_runs>=8": 3,
+     "first_run": "!J?**{\"Z3",
+     "signatures": [],
+     "header_head": "85f203a6534b4d5b267864d315858e96"
+    },
+    "B0": {
+     "ones_frac": 0.5218,
+     "entropy_bytes": 7.957,
+     "ascii_runs>=8": 10,
+     "first_run": "e<<u74>hp",
+     "signatures": [],
+     "header_head": "b82711fc7b8abf069a86f25b0938fa35"
+    },
+    "B1": {
+     "ones_frac": 0.5298,
+     "entropy_bytes": 7.909,
+     "ascii_runs>=8": 3,
+     "first_run": "!J?**{\"Z3",
+     "signatures": [],
+     "header_head": "85f203a6534b4d5b267864d315858e96"
+    }
+   },
+   "lsb_readable_hits": [],
+   "lsb_signature_hits": {},
+   "candidate_checks": 0
+  },
+  "table.jpg": {
+   "present": true,
+   "size": [
+    1402,
+    1122
+   ],
+   "sha256": "318cbca20201ec9385a4e5eb436e528db1fd81875a4bfd7484dececbfd9543e7",
+   "file_magic": "......JFIF..",
+   "xmp_marker": false,
+   "iptc_marker": false,
+   "strings_ge12": [
+    "                                                  ",
+    "!12345@P\"p$`#%ACB",
+    "4e4f4f4f4f4f4f4f4f4f4f4f4f4",
+    "\"Cccf&&&&&&&&&&&&&\"bbbbbbbf\"f&&\"\"D",
+    "ppppppppppppppp",
+    " HHHHHHHHHHHHH"
+   ],
+   "jpeg": {
+    "markers": [
+     "FFE0",
+     "FFDB",
+     "FFDB",
+     "FFC2",
+     "FFC4",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA"
+    ],
+    "comments": [],
+    "app": [
+     {
+      "marker": "FFE0",
+      "len": 16,
+      "head": "JFIF.....H.H.."
+     }
+    ],
+    "eoi_end": 75172,
+    "size": 75172,
+    "trailing_len": 0,
+    "trailing_nonpad": 0
+   },
+   "format": "JPEG",
+   "mode": "RGB",
+   "exif": {},
+   "info_keys": {
+    "jfif": "257",
+    "jfif_version": "(1, 1)",
+    "jfif_unit": "0",
+    "jfif_density": "(72, 72)",
+    "progressive": "1",
+    "progression": "1"
+   },
+   "has_icc": false,
+   "xmp_in_bytes": false,
+   "unique_colours": 116985,
+   "lsb": {
+    "R0": {
+     "ones_frac": 0.3296,
+     "entropy_bytes": 5.012,
+     "ascii_runs>=8": 12,
+     "first_run": "|9396669",
+     "signatures": [],
+     "header_head": "00000000000f00c30000c30000000000"
+    },
+    "R1": {
+     "ones_frac": 0.7043,
+     "entropy_bytes": 4.51,
+     "ascii_runs>=8": 3,
+     "first_run": "<O3?lMip|",
+     "signatures": [
+      "JFIF"
+     ],
+     "header_head": "fffffffffff0fffcffff3fffffffffff"
+    },
+    "G0": {
+     "ones_frac": 0.3274,
+     "entropy_bytes": 5.159,
+     "ascii_runs>=8": 5,
+     "first_run": ",()[RqC=",
+     "signatures": [],
+     "header_head": "00000000000f00c30000c30000000000"
+    },
+    "G1": {
+     "ones_frac": 0.6775,
+     "entropy_bytes": 4.62,
+     "ascii_runs>=8": 2,
+     "first_run": "8<<? |?0<",
+     "signatures": [],
+     "header_head": "fffffffffff0fffcffff3fffffffffff"
+    },
+    "B0": {
+     "ones_frac": 0.3101,
+     "entropy_bytes": 4.698,
+     "ascii_runs>=8": 8,
+     "first_run": "qbK3)b~}",
+     "signatures": [],
+     "header_head": "00000000000f00c30000c30000000000"
+    },
+    "B1": {
+     "ones_frac": 0.7067,
+     "entropy_bytes": 4.489,
+     "ascii_runs>=8": 3,
+     "first_run": "1P`:z=;a",
+     "signatures": [],
+     "header_head": "fffffffffff0fffcffff3fffffffffff"
+    }
+   },
+   "lsb_readable_hits": [],
+   "lsb_signature_hits": {
+    "R1": [
+     "JFIF"
+    ]
+   },
+   "candidate_checks": 0
+  },
+  "puzzle.jpg": {
+   "present": true,
+   "size": [
+    1155,
+    1224
+   ],
+   "sha256": "bbcc87598a9a01227b0168ff59ee78544b0481d96805c518c84cc04098adadb4",
+   "file_magic": "......JFIF..",
+   "xmp_marker": false,
+   "iptc_marker": false,
+   "strings_ge12": [
+    "(ICC_PROFILE",
+    "mntrRGB XYZ ",
+    "                                                  ",
+    " !#%1346\"$2F",
+    "Fi{E6{^Y4Xj,",
+    "HJ.Jhi!5fTko",
+    "0}8=P4F\"wrg:"
+   ],
+   "jpeg": {
+    "markers": [
+     "FFE0",
+     "FFE2",
+     "FFDB",
+     "FFDB",
+     "FFC2",
+     "FFC4",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA"
+    ],
+    "comments": [],
+    "app": [
+     {
+      "marker": "FFE0",
+      "len": 16,
+      "head": "JFIF.....H.H.."
+     },
+     {
+      "marker": "FFE2",
+      "len": 552,
+      "head": "ICC_PROFILE.......appl....mntrRGB XYZ .."
+     }
+    ],
+    "eoi_end": 337346,
+    "size": 337346,
+    "trailing_len": 0,
+    "trailing_nonpad": 0
+   },
+   "format": "JPEG",
+   "mode": "RGB",
+   "exif": {},
+   "info_keys": {
+    "jfif": "257",
+    "jfif_version": "(1, 1)",
+    "jfif_unit": "0",
+    "jfif_density": "(72, 72)",
+    "progressive": "1",
+    "progression": "1"
+   },
+   "has_icc": true,
+   "xmp_in_bytes": false,
+   "unique_colours": 73031,
+   "lsb": {
+    "R0": {
+     "ones_frac": 0.6412,
+     "entropy_bytes": 6.126,
+     "ascii_runs>=8": 19,
+     "first_run": "lCim'P9O",
+     "signatures": [],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "R1": {
+     "ones_frac": 0.2628,
+     "entropy_bytes": 5.838,
+     "ascii_runs>=8": 20,
+     "first_run": "x7I@(I%d",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    },
+    "G0": {
+     "ones_frac": 0.6461,
+     "entropy_bytes": 6.158,
+     "ascii_runs>=8": 19,
+     "first_run": "9{2orq!/",
+     "signatures": [],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "G1": {
+     "ones_frac": 0.2695,
+     "entropy_bytes": 5.876,
+     "ascii_runs>=8": 16,
+     "first_run": "5MXC>d:0",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    },
+    "B0": {
+     "ones_frac": 0.6886,
+     "entropy_bytes": 5.687,
+     "ascii_runs>=8": 18,
+     "first_run": "0s,<u&rOp",
+     "signatures": [
+      "JFIF"
+     ],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "B1": {
+     "ones_frac": 0.2811,
+     "entropy_bytes": 6.023,
+     "ascii_runs>=8": 15,
+     "first_run": "Py3,, l2",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    }
+   },
+   "lsb_readable_hits": [],
+   "lsb_signature_hits": {
+    "B0": [
+     "JFIF"
+    ]
+   },
+   "candidate_checks": 0
+  },
+  "puzzle_orig.jpg": {
+   "present": true,
+   "size": [
+    1155,
+    1224
+   ],
+   "sha256": "bbcc87598a9a01227b0168ff59ee78544b0481d96805c518c84cc04098adadb4",
+   "file_magic": "......JFIF..",
+   "xmp_marker": false,
+   "iptc_marker": false,
+   "strings_ge12": [
+    "(ICC_PROFILE",
+    "mntrRGB XYZ ",
+    "                                                  ",
+    " !#%1346\"$2F",
+    "Fi{E6{^Y4Xj,",
+    "HJ.Jhi!5fTko",
+    "0}8=P4F\"wrg:"
+   ],
+   "jpeg": {
+    "markers": [
+     "FFE0",
+     "FFE2",
+     "FFDB",
+     "FFDB",
+     "FFC2",
+     "FFC4",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA"
+    ],
+    "comments": [],
+    "app": [
+     {
+      "marker": "FFE0",
+      "len": 16,
+      "head": "JFIF.....H.H.."
+     },
+     {
+      "marker": "FFE2",
+      "len": 552,
+      "head": "ICC_PROFILE.......appl....mntrRGB XYZ .."
+     }
+    ],
+    "eoi_end": 337346,
+    "size": 337346,
+    "trailing_len": 0,
+    "trailing_nonpad": 0
+   },
+   "format": "JPEG",
+   "mode": "RGB",
+   "exif": {},
+   "info_keys": {
+    "jfif": "257",
+    "jfif_version": "(1, 1)",
+    "jfif_unit": "0",
+    "jfif_density": "(72, 72)",
+    "progressive": "1",
+    "progression": "1"
+   },
+   "has_icc": true,
+   "xmp_in_bytes": false,
+   "unique_colours": 73031,
+   "lsb": {
+    "R0": {
+     "ones_frac": 0.6412,
+     "entropy_bytes": 6.126,
+     "ascii_runs>=8": 19,
+     "first_run": "lCim'P9O",
+     "signatures": [],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "R1": {
+     "ones_frac": 0.2628,
+     "entropy_bytes": 5.838,
+     "ascii_runs>=8": 20,
+     "first_run": "x7I@(I%d",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    },
+    "G0": {
+     "ones_frac": 0.6461,
+     "entropy_bytes": 6.158,
+     "ascii_runs>=8": 19,
+     "first_run": "9{2orq!/",
+     "signatures": [],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "G1": {
+     "ones_frac": 0.2695,
+     "entropy_bytes": 5.876,
+     "ascii_runs>=8": 16,
+     "first_run": "5MXC>d:0",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    },
+    "B0": {
+     "ones_frac": 0.6886,
+     "entropy_bytes": 5.687,
+     "ascii_runs>=8": 18,
+     "first_run": "0s,<u&rOp",
+     "signatures": [
+      "JFIF"
+     ],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "B1": {
+     "ones_frac": 0.2811,
+     "entropy_bytes": 6.023,
+     "ascii_runs>=8": 15,
+     "first_run": "Py3,, l2",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    }
+   },
+   "lsb_readable_hits": [],
+   "lsb_signature_hits": {
+    "B0": [
+     "JFIF"
+    ]
+   },
+   "candidate_checks": 0
+  },
+  "tweet_media_fresh.jpg": {
+   "present": true,
+   "size": [
+    1155,
+    1224
+   ],
+   "sha256": "bbcc87598a9a01227b0168ff59ee78544b0481d96805c518c84cc04098adadb4",
+   "file_magic": "......JFIF..",
+   "xmp_marker": false,
+   "iptc_marker": false,
+   "strings_ge12": [
+    "(ICC_PROFILE",
+    "mntrRGB XYZ ",
+    "                                                  ",
+    " !#%1346\"$2F",
+    "Fi{E6{^Y4Xj,",
+    "HJ.Jhi!5fTko",
+    "0}8=P4F\"wrg:"
+   ],
+   "jpeg": {
+    "markers": [
+     "FFE0",
+     "FFE2",
+     "FFDB",
+     "FFDB",
+     "FFC2",
+     "FFC4",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA"
+    ],
+    "comments": [],
+    "app": [
+     {
+      "marker": "FFE0",
+      "len": 16,
+      "head": "JFIF.....H.H.."
+     },
+     {
+      "marker": "FFE2",
+      "len": 552,
+      "head": "ICC_PROFILE.......appl....mntrRGB XYZ .."
+     }
+    ],
+    "eoi_end": 337346,
+    "size": 337346,
+    "trailing_len": 0,
+    "trailing_nonpad": 0
+   },
+   "format": "JPEG",
+   "mode": "RGB",
+   "exif": {},
+   "info_keys": {
+    "jfif": "257",
+    "jfif_version": "(1, 1)",
+    "jfif_unit": "0",
+    "jfif_density": "(72, 72)",
+    "progressive": "1",
+    "progression": "1"
+   },
+   "has_icc": true,
+   "xmp_in_bytes": false,
+   "unique_colours": 73031,
+   "lsb": {
+    "R0": {
+     "ones_frac": 0.6412,
+     "entropy_bytes": 6.126,
+     "ascii_runs>=8": 19,
+     "first_run": "lCim'P9O",
+     "signatures": [],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "R1": {
+     "ones_frac": 0.2628,
+     "entropy_bytes": 5.838,
+     "ascii_runs>=8": 20,
+     "first_run": "x7I@(I%d",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    },
+    "G0": {
+     "ones_frac": 0.6461,
+     "entropy_bytes": 6.158,
+     "ascii_runs>=8": 19,
+     "first_run": "9{2orq!/",
+     "signatures": [],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "G1": {
+     "ones_frac": 0.2695,
+     "entropy_bytes": 5.876,
+     "ascii_runs>=8": 16,
+     "first_run": "5MXC>d:0",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    },
+    "B0": {
+     "ones_frac": 0.6886,
+     "entropy_bytes": 5.687,
+     "ascii_runs>=8": 18,
+     "first_run": "0s,<u&rOp",
+     "signatures": [
+      "JFIF"
+     ],
+     "header_head": "ffffffffffffffffffffffffffffffff"
+    },
+    "B1": {
+     "ones_frac": 0.2811,
+     "entropy_bytes": 6.023,
+     "ascii_runs>=8": 15,
+     "first_run": "Py3,, l2",
+     "signatures": [],
+     "header_head": "00000000000000000000000000000000"
+    }
+   },
+   "lsb_readable_hits": [],
+   "lsb_signature_hits": {
+    "B0": [
+     "JFIF"
+    ]
+   },
+   "candidate_checks": 0
+  },
+  "face_value.jpg": {
+   "present": true,
+   "size": [
+    1320,
+    337
+   ],
+   "sha256": "7f2501a7254e560cd216042467ce50ee94c69b695ae8b8737b67c46ab9842c8b",
+   "file_magic": "......JFIF..",
+   "xmp_marker": false,
+   "iptc_marker": false,
+   "strings_ge12": [
+    "(ICC_PROFILE",
+    "mntrRGB XYZ ",
+    "                                                  "
+   ],
+   "jpeg": {
+    "markers": [
+     "FFE0",
+     "FFE2",
+     "FFDB",
+     "FFDB",
+     "FFC2",
+     "FFC4",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA"
+    ],
+    "comments": [],
+    "app": [
+     {
+      "marker": "FFE0",
+      "len": 16,
+      "head": "JFIF.....H.H.."
+     },
+     {
+      "marker": "FFE2",
+      "len": 552,
+      "head": "ICC_PROFILE.......appl....mntrRGB XYZ .."
+     }
+    ],
+    "eoi_end": 40854,
+    "size": 40854,
+    "trailing_len": 0,
+    "trailing_nonpad": 0
+   },
+   "format": "JPEG",
+   "mode": "RGB",
+   "exif": {},
+   "info_keys": {
+    "jfif": "257",
+    "jfif_version": "(1, 1)",
+    "jfif_unit": "0",
+    "jfif_density": "(72, 72)",
+    "progressive": "1",
+    "progression": "1"
+   },
+   "has_icc": true,
+   "xmp_in_bytes": false,
+   "unique_colours": 6621,
+   "lsb": {
+    "R0": {
+     "ones_frac": 0.1148,
+     "entropy_bytes": 2.769,
+     "ascii_runs>=8": 4,
+     "first_run": "\\RM?dCMNX",
+     "signatures": [],
+     "header_head": "00000000000000000000008bc20f0000"
+    },
+    "R1": {
+     "ones_frac": 0.1107,
+     "entropy_bytes": 2.706,
+     "ascii_runs>=8": 3,
+     "first_run": ">;yx7V5@",
+     "signatures": [],
+     "header_head": "00000000000000000000000ad0000000"
+    },
+    "G0": {
+     "ones_frac": 0.1113,
+     "entropy_bytes": 2.743,
+     "ascii_runs>=8": 2,
+     "first_run": "\\RM?dCMNX",
+     "signatures": [],
+     "header_head": "00000000000000000000008b32000000"
+    },
+    "G1": {
+     "ones_frac": 0.1101,
+     "entropy_bytes": 2.699,
+     "ascii_runs>=8": 0,
+     "first_run": "",
+     "signatures": [],
+     "header_head": "00000000000000000000000a10000000"
+    },
+    "B0": {
+     "ones_frac": 0.1119,
+     "entropy_bytes": 2.737,
+     "ascii_runs>=8": 3,
+     "first_run": "0/o5)dm.",
+     "signatures": [],
+     "header_head": "00000000000000000000008b32000000"
+    },
+    "B1": {
+     "ones_frac": 0.126,
+     "entropy_bytes": 2.845,
+     "ascii_runs>=8": 0,
+     "first_run": "",
+     "signatures": [],
+     "header_head": "000000000000000000000005ef000000"
+    }
+   },
+   "lsb_readable_hits": [],
+   "lsb_signature_hits": {},
+   "candidate_checks": 0
+  },
+  "nov27_thumb.jpg": {
+   "present": true,
+   "size": [
+    480,
+    360
+   ],
+   "sha256": "fdf80bac60d2c737eceda414e0efc25715d3f0686ef1d10c4613edf918cd18a4",
+   "file_magic": "......JFIF..",
+   "xmp_marker": false,
+   "iptc_marker": false,
+   "strings_ge12": [
+    "U1qj 94\\Wmq5p"
+   ],
+   "jpeg": {
+    "markers": [
+     "FFE0",
+     "FFDB",
+     "FFDB",
+     "FFC2",
+     "FFC4",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA",
+     "FFC4",
+     "FFDA"
+    ],
+    "comments": [],
+    "app": [
+     {
+      "marker": "FFE0",
+      "len": 16,
+      "head": "JFIF.........."
+     }
+    ],
+    "eoi_end": 22553,
+    "size": 22553,
+    "trailing_len": 0,
+    "trailing_nonpad": 0
+   },
+   "format": "JPEG",
+   "mode": "RGB",
+   "exif": {},
+   "info_keys": {
+    "jfif": "257",
+    "jfif_version": "(1, 1)",
+    "jfif_unit": "0",
+    "jfif_density": "(1, 1)",
+    "progressive": "1",
+    "progression": "1"
+   },
+   "has_icc": false,
+   "xmp_in_bytes": false,
+   "unique_colours": 32416,
+   "lsb": {
+    "R0": {
+     "ones_frac": 0.5301,
+     "entropy_bytes": 7.037,
+     "ascii_runs>=8": 0,
+     "first_run": "",
+     "signatures": [],
+     "header_head": "0d910f30b4c0002d56fffffe3de24698"
+    },
+    "R1": {
+     "ones_frac": 0.4769,
+     "entropy_bytes": 6.818,
+     "ascii_runs>=8": 1,
+     "first_run": "LxmT0x,K",
+     "signatures": [],
+     "header_head": "095a7dc884000e42220000012229781f"
+    },
+    "G0": {
+     "ones_frac": 0.5018,
+     "entropy_bytes": 7.095,
+     "ascii_runs>=8": 4,
+     "first_run": "k:*L<d@BiLz",
+     "signatures": [],
+     "header_head": "0e52cf30b4c00e3855007ffff18cbb94"
+    },
+    "G1": {
+     "ones_frac": 0.467,
+     "entropy_bytes": 6.697,
+     "ascii_runs>=8": 3,
+     "first_run": "Bd~\"r~ia",
+     "signatures": [],
+     "header_head": "0724b2f77bfff1a620ff80011e25fdd5"
+    },
+    "B0": {
+     "ones_frac": 0.5221,
+     "entropy_bytes": 6.788,
+     "ascii_runs>=8": 1,
+     "first_run": "aX^kIhC9",
+     "signatures": [],
+     "header_head": "025103f0b4c0005bd5007fff0e0bb6cc"
+    },
+    "B1": {
+     "ones_frac": 0.477,
+     "entropy_bytes": 6.699,
+     "ascii_runs>=8": 1,
+     "first_run": "K*McH,5x",
+     "signatures": [],
+     "header_head": "f7d9be3484003f03dcc2ffff5d5935e6"
+    }
+   },
+   "lsb_readable_hits": [],
+   "lsb_signature_hits": {},
+   "candidate_checks": 0
+  },
+  "rainbow.mp4": {
+   "present": true,
+   "size": 90838,
+   "sha256": "668c25d21aaf741f2658fed756a85a87494f99ddacb037405df42d4e2f52b67a",
+   "atoms": [
+    [
+     "ftyp",
+     24
+    ],
+    [
+     "moov",
+     1748
+    ],
+    [
+     "  mvhd",
+     108
+    ],
+    [
+     "  trak",
+     1632
+    ],
+    [
+     "    tkhd",
+     92
+    ],
+    [
+     "    edts",
+     36
+    ],
+    [
+     "      elst",
+     28
+    ],
+    [
+     "    mdia",
+     1496
+    ],
+    [
+     "      mdhd",
+     32
+    ],
+    [
+     "      hdlr",
+     51
+    ],
+    [
+     "      minf",
+     1405
+    ],
+    [
+     "        vmhd",
+     20
+    ],
+    [
+     "        dinf",
+     36
+    ],
+    [
+     "          dref",
+     28
+    ],
+    [
+     "        stbl",
+     1341
+    ],
+    [
+     "          stsd",
+     165
+    ],
+    [
+     "          stts",
+     352
+    ],
+    [
+     "          stss",
+     20
+    ],
+    [
+     "          ctts",
+     488
+    ],
+    [
+     "          stsc",
+     28
+    ],
+    [
+     "          stsz",
+     260
+    ],
+    [
+     "          stco",
+     20
+    ],
+    [
+     "mdat",
+     89066
+    ]
+   ],
+   "top_level": [
+    [
+     "ftyp",
+     24
+    ],
+    [
+     "moov",
+     1748
+    ],
+    [
+     "mdat",
+     89066
+    ]
+   ],
+   "parsed_end": 90838,
+   "trailing_after_atoms": 0,
+   "has_udta_or_meta": [],
+   "xmp_marker": false,
+   "comment_atoms": [],
+   "x264_sei": [
+    "x264 - core 164 r3075 66a5bc1 - H.264/MPEG-4 AVC codec - Copyleft 2003-2021 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x1:0x111 me=hex subme=7 psy=1 psy_rd=1.0"
+   ],
+   "strings_ge16": [
+    "Twitter-vork muxer",
+    "x264 - core 164 r3075 66a5bc1 - H.264/MPEG-4 AVC codec - Copyleft 2003-2021 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x1:0x111 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=2 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=30 scenecut=40 intra_refresh=0 rc=crf mbtree=0 crf=27.0 qcomp=0.60 qpmin=26 qpmax=69 qpstep=4 ip_ratio=1.40 pb_ratio=1.30 aq=2:1.00"
+   ],
+   "frame_lsb": {
+    "rainbow_f01.png": {
+     "readable": [],
+     "sig": {
+      "G0": [
+       "JFIF"
+      ],
+      "G1": [
+       "JFIF"
+      ]
+     },
+     "mean_ones": {
+      "R0": 0.5143,
+      "G0": 0.535,
+      "B0": 0.5147
+     }
+    },
+    "rainbow_f02.png": {
+     "readable": [],
+     "sig": {
+      "R0": [
+       "JFIF"
+      ],
+      "G0": [
+       "JFIF"
+      ],
+      "B0": [
+       "JFIF"
+      ],
+      "B1": [
+       "JFIF"
+      ]
+     },
+     "mean_ones": {
+      "R0": 0.5034,
+      "G0": 0.5111,
+      "B0": 0.5077
+     }
+    },
+    "rainbow_f03.png": {
+     "readable": [],
+     "sig": {
+      "R0": [
+       "JFIF"
+      ]
+     },
+     "mean_ones": {
+      "R0": 0.5216,
+      "G0": 0.5075,
+      "B0": 0.5029
+     }
+    },
+    "rainbow_f04.png": {
+     "readable": [],
+     "sig": {
+      "G1": [
+       "JFIF"
+      ]
+     },
+     "mean_ones": {
+      "R0": 0.5046,
+      "G0": 0.506,
+      "B0": 0.4951
+     }
+    },
+    "rainbow_f05.png": {
+     "readable": [],
+     "sig": {
+      "B1": [
+       "JFIF"
+      ]
+     },
+     "mean_ones": {
+      "R0": 0.505,
+      "G0": 0.5013,
+      "B0": 0.4944
+     }
+    }
+   }
+  },
+  "nov27.mp4": {
+   "present": true,
+   "size": 72377,
+   "sha256": "389725f278c766b258f047e3ce32ce185b1ae2a5cdc3728963e4c4c08b3babca",
+   "atoms": [
+    [
+     "ftyp",
+     24
+    ],
+    [
+     "moov",
+     1341
+    ],
+    [
+     "  mvhd",
+     108
+    ],
+    [
+     "  trak",
+     1225
+    ],
+    [
+     "    tkhd",
+     92
+    ],
+    [
+     "    edts",
+     36
+    ],
+    [
+     "      elst",
+     28
+    ],
+    [
+     "    mdia",
+     1089
+    ],
+    [
+     "      mdhd",
+     32
+    ],
+    [
+     "      hdlr",
+     51
+    ],
+    [
+     "      minf",
+     998
+    ],
+    [
+     "        vmhd",
+     20
+    ],
+    [
+     "        dinf",
+     36
+    ],
+    [
+     "          dref",
+     28
+    ],
+    [
+     "        stbl",
+     934
+    ],
+    [
+     "          stsd",
+     166
+    ],
+    [
+     "          stts",
+     224
+    ],
+    [
+     "          stss",
+     20
+    ],
+    [
+     "          ctts",
+     304
+    ],
+    [
+     "          stsc",
+     28
+    ],
+    [
+     "          stsz",
+     164
+    ],
+    [
+     "          stco",
+     20
+    ],
+    [
+     "mdat",
+     71012
+    ]
+   ],
+   "top_level": [
+    [
+     "ftyp",
+     24
+    ],
+    [
+     "moov",
+     1341
+    ],
+    [
+     "mdat",
+     71012
+    ]
+   ],
+   "parsed_end": 72377,
+   "trailing_after_atoms": 0,
+   "has_udta_or_meta": [],
+   "xmp_marker": false,
+   "comment_atoms": [],
+   "x264_sei": [
+    "x264 - core 164 r3075 66a5bc1 - H.264/MPEG-4 AVC codec - Copyleft 2003-2021 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x1:0x111 me=hex subme=7 psy=1 psy_rd=1.0"
+   ],
+   "strings_ge16": [
+    "Twitter-vork muxer",
+    "x264 - core 164 r3075 66a5bc1 - H.264/MPEG-4 AVC codec - Copyleft 2003-2021 - http://www.videolan.org/x264.html - options: cabac=1 ref=3 deblock=1:0:0 analyse=0x1:0x111 me=hex subme=7 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=2 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=6 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=2 keyint=250 keyint_min=30 scenecut=40 intra_refresh=0 rc=crf mbtree=0 crf=27.0 qcomp=0.60 qpmin=26 qpmax=69 qpstep=4 ip_ratio=1.40 pb_ratio=1.30 aq=2:1.00"
+   ],
+   "frame_lsb": {
+    "nov27_f01.png": {
+     "readable": [],
+     "sig": {
+      "G1": [
+       "JFIF"
+      ],
+      "B0": [
+       "JFIF"
+      ]
+     },
+     "mean_ones": {
+      "R0": 0.507,
+      "G0": 0.4907,
+      "B0": 0.4632
+     }
+    },
+    "nov27_f02.png": {
+     "readable": [],
+     "sig": {},
+     "mean_ones": {
+      "R0": 0.495,
+      "G0": 0.5045,
+      "B0": 0.4932
+     }
+    },
+    "nov27_f03.png": {
+     "readable": [],
+     "sig": {},
+     "mean_ones": {
+      "R0": 0.5004,
+      "G0": 0.4964,
+      "B0": 0.4921
+     }
+    },
+    "nov27_f04.png": {
+     "readable": [],
+     "sig": {},
+     "mean_ones": {
+      "R0": 0.4925,
+      "G0": 0.4909,
+      "B0": 0.493
+     }
+    }
+   }
+  },
+  "nov27.gif": {
+   "sha256": "389725f278c766b258f047e3ce32ce185b1ae2a5cdc3728963e4c4c08b3babca",
+   "note": "actually MP4 container; identical bytes to nov27.mp4"
+  }
+ },
+ "puzzle_identity": {
+  "puzzle==puzzle_orig==tweet_media_fresh": true
+ },
+ "table": {
+  "size": [
+   1402,
+   1122
+  ],
+  "scale_vs_1024view": 1.3691,
+  "unique_colours": 116985,
+  "black_px_total": 15187,
+  "hash_bbox_xy": [
+   597,
+   242,
+   806,
+   377
+  ],
+  "hash_black_px": 15066,
+  "plate_nonhash_px": 111001,
+  "plate_nonhash_max_chroma": 255,
+  "plate_nonhash_dark_px(<100)": 4434,
+  "plate_lum_range_nonhash": [
+   150.33333333333334,
+   255.0
+  ],
+  "gradient_top_surface_y150": [
+   {
+    "x1024": 60,
+    "rgb": [
+     254,
+     254,
+     254
+    ],
+    "hue_deg": 0.0
+   },
+   {
+    "x1024": 140,
+    "rgb": [
+     252,
+     4,
+     18
+    ],
+    "hue_deg": 356.6
+   },
+   {
+    "x1024": 220,
+    "rgb": [
+     252,
+     72,
+     9
+    ],
+    "hue_deg": 15.6
+   },
+   {
+    "x1024": 300,
+    "rgb": [
+     253,
+     164,
+     2
+    ],
+    "hue_deg": 38.7
+   },
+   {
+    "x1024": 380,
+    "rgb": [
+     231,
+     226,
+     232
+    ],
+    "hue_deg": 290.0
+   },
+   {
+    "x1024": 460,
+    "rgb": [
+     234,
+     232,
+     233
+    ],
+    "hue_deg": 330.0
+   },
+   {
+    "x1024": 540,
+    "rgb": [
+     238,
+     238,
+     238
+    ],
+    "hue_deg": 0.0
+   },
+   {
+    "x1024": 620,
+    "rgb": [
+     238,
+     238,
+     238
+    ],
+    "hue_deg": 0.0
+   },
+   {
+    "x1024": 700,
+    "rgb": [
+     0,
+     138,
+     249
+    ],
+    "hue_deg": 206.7
+   },
+   {
+    "x1024": 780,
+    "rgb": [
+     33,
+     62,
+     252
+    ],
+    "hue_deg": 232.1
+   },
+   {
+    "x1024": 860,
+    "rgb": [
+     132,
+     26,
+     240
+    ],
+    "hue_deg": 269.7
+   },
+   {
+    "x1024": 940,
+    "rgb": [
+     254,
+     254,
+     254
+    ],
+    "hue_deg": 0.0
+   }
+  ],
+  "gradient_front_apron_y400": [
+   {
+    "x1024": 60,
+    "rgb": [
+     239,
+     3,
+     17
+    ],
+    "hue_deg": 356.4
+   },
+   {
+    "x1024": 140,
+    "rgb": [
+     252,
+     43,
+     4
+    ],
+    "hue_deg": 9.4
+   },
+   {
+    "x1024": 220,
+    "rgb": [
+     252,
+     114,
+     3
+    ],
+    "hue_deg": 26.7
+   },
+   {
+    "x1024": 300,
+    "rgb": [
+     253,
+     188,
+     2
+    ],
+    "hue_deg": 44.5
+   },
+   {
+    "x1024": 380,
+    "rgb": [
+     214,
+     210,
+     1
+    ],
+    "hue_deg": 58.9
+   },
+   {
+    "x1024": 460,
+    "rgb": [
+     87,
+     196,
+     7
+    ],
+    "hue_deg": 94.6
+   },
+   {
+    "x1024": 540,
+    "rgb": [
+     2,
+     180,
+     82
+    ],
+    "hue_deg": 147.0
+   },
+   {
+    "x1024": 620,
+    "rgb": [
+     1,
+     178,
+     170
+    ],
+    "hue_deg": 177.3
+   },
+   {
+    "x1024": 700,
+    "rgb": [
+     0,
+     144,
+     235
+    ],
+    "hue_deg": 203.2
+   },
+   {
+    "x1024": 780,
+    "rgb": [
+     0,
+     76,
+     239
+    ],
+    "hue_deg": 220.9
+   },
+   {
+    "x1024": 860,
+    "rgb": [
+     26,
+     32,
+     242
+    ],
+    "hue_deg": 238.3
+   },
+   {
+    "x1024": 940,
+    "rgb": [
+     110,
+     12,
+     223
+    ],
+    "hue_deg": 267.9
+   }
+  ],
+  "background_unique": 8,
+  "background_mean": [
+   253.91,
+   253.86,
+   253.92
+  ],
+  "tesseract": "not installed; visual inspection of 4x zoom + contrast-stretched plate shows only a black '#' glyph, no hidden text"
+ },
+ "sanity": {
+  "k=2": {
+   "wif_len": 52,
+   "wif_prefix": "K",
+   "check_py_style_match": true
+  },
+  "random": {
+   "wif_len": 52,
+   "wif_prefix": "K",
+   "check_py_style_match": true
+  },
+  "check_py_roundtrip_k2": {
+   "priv_ok": true,
+   "compressed": true,
+   "pub_c": "02c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+   "pub_expected": "02c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+   "pub_equal": true
+  },
+  "wildcard_fill": [
+   {
+    "wildcards": 1,
+    "positions": [
+     40
+    ],
+    "orig_chars": [
+     "v"
+    ],
+    "masked_prefix": "L2Qne9V8mTjR...",
+    "windows_with_wildcards": 52,
+    "recovered_checksum_valid": 1,
+    "planted_recovered": true,
+    "ec_match_planted_pub": true,
+    "secs": 0.0
+   },
+   {
+    "wildcards": 2,
+    "positions": [
+     13,
+     19
+    ],
+    "orig_chars": [
+     "L",
+     "N"
+    ],
+    "masked_prefix": "L2Qne9V8mTjR...",
+    "windows_with_wildcards": 58,
+    "recovered_checksum_valid": 1,
+    "planted_recovered": true,
+    "ec_match_planted_pub": true,
+    "secs": 0.9
+   }
+  ],
+  "PASS": true,
+  "negative_control_target_nomatch": true
+ },
+ "ec_checks": 0,
+ "hits": [],
+ "solution_written": false,
+ "extra_diagnostics": {
+  "lsb_sweep": "all JPEGs + 10 extracted PNG frames; R/G/B \u00d7 bit0/1 \u00d7 row/col \u00d7 msb/lsb-first; only chance 10-char printable runs and 3-byte FFD8FF chance matches; no PNG/PK/PDF/7z/GIF signature; no readable payload (script /tmp/stego.py, inline)",
+  "rainbow_mp4": "60 frames, 3.99s, 480x480 H.264 Main, handler 'Twitter-vork muxer', x264 core164 crf27 SEI only; atoms ftyp/moov/mdat only, no udta/meta/free, 0 trailing bytes; frame-diff mean 1.26 (0.43-2.97), no odd/hidden frame; content = AI-style sky/clouds/rainbow arc + lens flare",
+  "nov27": "nov27.gif is byte-identical to nov27.mp4 (MP4 container, 36 frames, 2.39s, Larry David 'BINGO' meme clip), same Twitter muxer, no metadata",
+  "shanks_jpg": "imgflip.com watermark bottom-left; caption 'THE FACE YOU MAKE / WHEN PPL OVERLOOK THE OBVIOUS'; blackboard fragments 'PAR', 'E. C', 'x+1', '4-12' (stock photo); high-pass enhancement reveals no extra text; 0 trailing bytes, no EXIF/COM",
+  "table_jpg": "AI-style rainbow table; single black '#' on white plate; 15066 of 15187 black px are the '#'; contrast-stretch of plate shows no hidden text; no metadata/trailing bytes",
+  "puzzle_jpg": "puzzle.jpg == puzzle_orig.jpg == tweet_media_fresh.jpg (identical sha256 bbcc8759...); progressive JFIF + 552-byte Apple 'Display P3' ICC profile; 0 trailing bytes; no EXIF/XMP/COM",
+  "ocr": "tesseract not installed; visual reconfirmation only"
+ },
+ "verdict": {
+  "media_derived_candidates": 0,
+  "ec_checks": 0,
+  "hit": false,
+  "sanity_pass": true
+ }
+}

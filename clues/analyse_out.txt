@@ -1,0 +1,45 @@
+=== grid ===
+rows=21 cols=50 flat=1050
+letter_order TUVWYZROBMJKHLXQNPACDEFGIS
+flat len 1050
+9vw04 in flat? False
+9vw0 in flat? False
+9VW04 in flat? False
+
+=== extract lengths (selected) ===
+  flat: len=1050 preview='T9U3V8W2Y0Z5R401B9M6J2K7H0L3X1Q5N8P7A4C9D3E6F2G8I7S0T4U5V9W3'
+  flat_base58: len=958 preview='T9U3V8W2YZ5R41B9M6J2K7HL3X1Q5N8P7A4C9D3E6F2G87ST4U5V9W3Y6Z2R'
+  pinkwhite: len=890 preview='T9U3V8W2Y0Z5R4B9J2K7H0L3X1Q5P7A4C9D3E6F2I7S0T4U5V9W3Y6Z2R7B4'
+  pink: len=445 preview='938205492703157493627045936274136204157826197048536194052861'
+  white: len=445 preview='TUVWYZRBJKHLXQPACDEFISTUVWYZRBJKHLXQPACDEFISTUVWYZRBJKHLXQPA'
+  blue: len=80 preview='M6G8M8G3M7G2M3G4M1G3M0G7M6G5M7G8M8G4M0G2M7G5M6G9M5G4M9G2M1G5'
+  purple: len=40 preview='N8N9N3N4N8N8N9N5N9N4N1N5N3N4N2N8N6N8N9N5'
+  grey: len=40 preview='0100020109060705030104030902020900030104'
+  non_rainbow: len=485 preview='0100020109060705030104030902020900030104TUVWYZRBJKHLXQPACDEF'
+  letters_only: len=505 preview='TUVWYZRBMJKHLXQNPACDEFGISTUVWYZRBMJKHLXQNPACDEFGISTUVWYZRBMJ'
+  digits_only: len=545 preview='938205401962703158749362870459362700481362049157826319704853'
+  col_major: len=1050 preview='TSIGFEDCAPNQXLHKJMB0R901267582646340015216UTSIGFEDCAPNQXLHKJ'
+  rows_reversed: len=1050 preview='7I8G2F6E3D9C4A7P8N5Q1X3L0H7K2J6M9B104R5Z0Y2W8V3U9T3G6F2E8D7C'
+  each_row_rev: len=1050 preview='7I8G2F6E3D9C4A7P8N5Q1X3L0H7K2J6M9B104R5Z0Y2W8V3U9T3G6F2E8D7C'
+  grid_rot180: len=1050 preview='6Y8W2V3U0T4S7I5G2F6E3D9C1A8P5N6Q0X4L7H2K1J3M0B406R9Z5Y2W7V1U'
+  post_alnum: len=225 preview='TodayIwantedtodosomethingspecialIvebeeninBitcoinformanyyears'
+  post_alnum_rev: len=225 preview='40wv9sdnuffofoorpgniwohssserddAegassemsihtnihtiwdnuofebnacye'
+
+=== WIF window scan (checksum-valid only) ===
+  no address match among checksum-valid windows
+
+non-rainbow (white+grey) len=485: TUVWYZR01BJKHLXQPACDEFISTUVWYZR00BJKHLXQPACDEFISTUVWYZR02BJKHLXQPACDEFISTUVWYZR0...
+  checksum WIFs: [] count 0
+rainbow (pink+purple+blue) len=565: 93820549M6270315N8749362G87045936274M8136204N9157826G31970485361M7940528N3614795...
+  checksum WIFs: [] count 0
+
+=== skip on non-rainbow white+grey ===
+
+=== casefold experiments for 9vw04 ===
+  token 9vw04: base58_ok=False
+  token 9vwo4: base58_ok=True
+  token 9vwO4: base58_ok=False
+  token 9VW04: base58_ok=False
+  token 9vwo4: base58_ok=True
+
+Done. Address matches:  0

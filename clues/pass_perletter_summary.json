@@ -1,0 +1,42 @@
+{
+  "phase": "per-letter",
+  "verified_order": true,
+  "group_lens": {
+    "T": 21,
+    "U": 21,
+    "V": 21,
+    "W": 21,
+    "Y": 21,
+    "Z": 20,
+    "R": 20,
+    "O": 20,
+    "B": 20,
+    "M": 20,
+    "J": 20,
+    "K": 20,
+    "H": 20,
+    "L": 20,
+    "X": 20,
+    "Q": 20,
+    "N": 20,
+    "P": 20,
+    "A": 20,
+    "C": 20,
+    "D": 20,
+    "E": 20,
+    "F": 20,
+    "G": 20,
+    "I": 20,
+    "S": 20
+  },
+  "stats": {
+    "ec": 4761,
+    "b58enc": 11924,
+    "cksum": 0,
+    "csvalid": 0,
+    "windows": 4735
+  },
+  "csvalid": [],
+  "hits": [],
+  "per_letter_file": "/workspace/gemfinder/clues/per_letter_digit_strings.txt"
+}
