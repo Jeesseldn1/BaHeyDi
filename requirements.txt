@@ -1,5 +1,6 @@
 # Python libraries used by tools/*.py (Python 3.10+).
 # Install:  python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+base58
 bech32==1.2.0
 coincurve==21.0.0
 numpy==2.5.5
