@@ -39,5 +39,4 @@ and nothing here is a tutorial for claiming funds; it is research documentation 
 
 ## Status
 
-Parked. No solved result; reopened only if new public information appears (a newer author hint,
-a clue correction, or similar).
+Ongoing — open unsolved research; awaiting new author hints, a named near-miss solver, or clue corrections.

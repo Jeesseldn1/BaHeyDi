@@ -913,4 +913,4 @@ Log: `clues/pass_grid_audit.json`; crops `clues/audit_spotcheck_cells.png`, temp
 
 ## Stale grid_colours.json replaced (2026-12-08 Asia/Singapore)
 
-Rewrote `clues/grid_colours.json` from audited `grid_meta.json:colours` (1050/1050 match image). Prior bad file (N-pairs mislabelled grey/white + 3 row-20 whites as grey) saved as `clues/grid_colours.stale_bad_npairs.json.bak`. No sweep had ever loaded the bad file (`load_grid` / META colours only). Puzzle parked: no further compute until new author hint, named near-miss, or clue correction.
+Rewrote `clues/grid_colours.json` from audited `grid_meta.json:colours` (1050/1050 match image). Prior bad file (N-pairs mislabelled grey/white + 3 row-20 whites as grey) saved as `clues/grid_colours.stale_bad_npairs.json.bak`. No sweep had ever loaded the bad file (`load_grid` / META colours only). Puzzle status: ongoing — open unsolved research; awaiting new author hints, a named near-miss solver, or clue corrections.
