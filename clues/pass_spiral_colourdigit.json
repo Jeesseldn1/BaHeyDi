@@ -1,0 +1,73 @@
+{
+  "task": "Family A spiral reading orders (item 27) + Family B colour-code digit/bit streams (item 28)",
+  "date": "2026-12-08 11:24 Asia/Singapore",
+  "input": "clues/grid_meta.json (chars + colours; audited 1050/1050)",
+  "grey_O_letter_slots_normalised": 20,
+  "family_A": {
+    "spirals": "CW/CCW x corners TL/TR/BR/BL x outside-in/inside-out = 16 per lattice",
+    "lattices": [
+      "chars21x50",
+      "pairs21x25 (letter+digit, digit+letter)",
+      "letters21x25",
+      "digits21x25"
+    ],
+    "variants": [
+      "raw",
+      "Oslot->o",
+      "Oslot->O",
+      "b58filter"
+    ],
+    "extra_full_string_reverse_variants": "added; new unique streams contributed by them",
+    "strrev_new_unique": 0,
+    "streams_raw": 832,
+    "streams_unique": 332,
+    "wif_windows_shaped": 5638,
+    "checksum_valid": 0,
+    "ec_checks": 696,
+    "hash_candidates": 664,
+    "intmodn_candidates": 32
+  },
+  "family_B": {
+    "encodings": {
+      "special_ternary": "per pair: grey=0 blue=1 lavender=2, white/pink skipped",
+      "default3_quaternary": "per pair: grey=0 blue=1 lavender=2 white/pink=3",
+      "paircolour5": "per pair: white=0 pink=1 blue=2 grey=3 purple=4",
+      "slotcolour5": "per slot (1050): white=0 pink=1 blue=2 grey=3 purple=4",
+      "binary_special": "per pair: special(grey/blue/lavender)=1 else 0"
+    },
+    "orders": "rowmajor, colmajor, serpentine_rows, serpentine_cols, 16 spirals; each + reverse = 40",
+    "stream_lengths": {
+      "special_ternary": [
+        80
+      ],
+      "default3_quaternary": [
+        525
+      ],
+      "paircolour5": [
+        525
+      ],
+      "binary_special": [
+        525
+      ],
+      "slotcolour5": [
+        1050
+      ]
+    },
+    "streams_raw": 200,
+    "streams_unique": 100,
+    "wif_windows_shaped": 0,
+    "checksum_valid": 0,
+    "ec_checks": 480,
+    "hash_candidates": 200,
+    "intmodn_candidates": 200,
+    "bit_candidates": 80
+  },
+  "checksum_valid_examples": [],
+  "hit": false,
+  "solution_written": false,
+  "example_streams": {
+    "A_chars_TL_cw": "T9U3V8W2Y0Z5R401B9M6J2K7H0L3X1Q5N8P7A4C9D3E6F2G8I735821489797675493896Y8W2V3U0T4S7I5G2F6E3D9C1A8P5N6Q0X4L7H2K1J3M0B406R0BMJKHLXQNPACDEFGIS0T4U5V9W3Y6Z2R700B4M8J1K3H6L2X0Q4N9P1A5C7D8E2F6GFEDCAPNQXLHKJMB0RZ5Y2W7V1U8T3S0I6G4F7E5D2C3A8P9N1Q5X6L0H3K7J2M4B125100436462857621S9T7U0V4W8Y5Z3R602B1M7J9K4H0L5X2Q8N3P6A1C4D7E93437531242312073Z6Y0W2V5U7T4S9I5G1F3E6D2C0A7P8N4Q1X3L5H9K0J6MJKHLXQNPACDEFGI8S3T6U2V7W0Y4Z9R501B0M3J6K8H2L1X7Q9N4P0A2C5DCAPNQXLHKJMB0R4Z1Y8W5V2U0T6S3I7G4F9E5D1C2A8P6N3Q0X7L4H1K27358010176204I0S7T1U9V5W2Y8Z6R309B4M1J7K0H3L6X5Q2N8P1A9691055109493R6Z7Y2W8V4U1T5S0I6G3F7E2D4C9A1P8N6Q5X0L3HLXQNPACDEFG3I6S8T5U3V0W4Y7Z2R106B5M0J2K9H7L3X1Q4N8PNQXLHKJMB05R3Z6Y2W0V8U4T7S1I5G9F2E6D3C0A7P2N8Q4X6215885439G7I4S0T6U8V3W5Y1Z9R207B4M6J3K1H8L0X2Q54420256206R9Z7Y5W3V1U8T4S0I2G7F9E5D6C3A8P4N1QNPACDEF1G5I2S7T0U4V9W6Y3Z1R805B2M7J0K6H3L9XLHKJMB204R0Z6Y2W5V8U3T1S7I4G0F6E9D2C5A7P382380F6G8I3S1T5U2V7W9Y0Z4R603B1M8J5K2H79363B907R4Z1Y6W2V0U5T8S3I9G7F4E2D6C1ACDE2F7G4I9S6T3U0V5W2Y8Z7R401B3M0J6KJM9B300R4Z7Y8W2V5U1T6S0I5G9F3E7D46E5F1G2I7S9T8U4V0W3Y5Z2R604B1M7",
+    "B_special_ternary_rowmajor": "01210121012101210121012101210121012101210121012101210121012101210121012101210121",
+    "B_binary_rowmajor": "000000010100000010000001000000000101000000100000010000000001010000001000000100000000010100000010000001000000000101000000100000010000000001010000001000000100000000010100000010000001000000000101000000100000010000000001010000001000000100000000010100000010000001000000000101000000100000010000000001010000001000000100000000010100000010000001000000000101000000100000010000000001010000001000000100000000010100000010000001000000000101000000100000010000000001010000001000000100000000010100000010000001000000000101000000100000010000000"
+  }
+}

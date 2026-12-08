@@ -914,3 +914,20 @@ Log: `clues/pass_grid_audit.json`; crops `clues/audit_spotcheck_cells.png`, temp
 ## Stale grid_colours.json replaced (2026-12-08 Asia/Singapore)
 
 Rewrote `clues/grid_colours.json` from audited `grid_meta.json:colours` (1050/1050 match image). Prior bad file (N-pairs mislabelled grey/white + 3 row-20 whites as grey) saved as `clues/grid_colours.stale_bad_npairs.json.bak`. No sweep had ever loaded the bad file (`load_grid` / META colours only). Puzzle status: ongoing — open unsolved research; awaiting new author hints, a named near-miss solver, or clue corrections.
+
+## Spiral reading orders + colour-code digit/bit streams (2026-12-08 Asia/Singapore) — both empty
+
+Script `tools/pass_spiral_colourdigit.py`, log `clues/pass_spiral_colourdigit.json`. Input `clues/grid_meta.json` only (audited). Offline research. The two ideas came from a brainmodel that had not read the repo.
+
+**A. Spiral reading orders (exhausted item 27).** 16 spirals per lattice = CW/CCW × start corners TL/TR/BR/BL × outside-in/inside-out. Each spiral visits every cell exactly once, moving only to adjacent cells (checked). Lattices: 21×50 chars; 21×25 pairs (letter+digit and digit+letter); 21×25 letters only; 21×25 digits only. Variants: raw, grey-O letter slots `0`→`o`, grey-O letter slots `0`→`O`, Base58-filtered; plus full string reverse (0 new unique streams, because the inside-out spirals and the digit+letter pair mode already cover it).
+- 832 streams generated, **332 unique**.
+- WIF windows (51 chars starting `5`, 52 chars starting `K`/`L`): 5,638 unique all-Base58 windows (12,962 unique windows with a WIF prefix, counting ones that contain `0`/`O`/`I`/`l`). **Base58Check-valid: 0.**
+- Derived keys: SHA256/dSHA256 of each stream (664) + decimal int mod n for digit-only streams (32) = **696 EC, 0 matches.**
+
+**B. Colour codes as digit/bit stream (exhausted item 28).** Colour per pair = letter-slot colour. Encodings: special-only ternary (grey=0, blue=1, lavender=2; white/pink skipped; 80 symbols); default-kept quaternary (white/pink=3; 525); per-pair 5-colour code (white=0 pink=1 blue=2 grey=3 purple=4; 525); per-slot 5-colour code (1050 slots); binary special=1/default=0 per pair (525). Orders: row-major, column-major, row serpentine, column serpentine, the 16 spirals; each plus reverse = 40.
+- 200 streams generated, **100 unique**.
+- WIF windows: **0** (digit-only streams never start with `5`, `K` or `L`).
+- Derived keys: SHA256/dSHA256 (200); decimal int mod n + native base-2/3/4/5 int mod n (200); bits → 32 bytes (first/last 256 bits, MSB- and LSB-first, whole stream packed high/low 32 bytes, SHA256 of packed bytes) (80) = **480 EC, 0 matches.**
+- Structural note: the special-only ternary stream in row-major order is exactly `0121` repeated 20 times (`0121`×20). The three special-colour diagonals are read in a fixed cyclic order across rows.
+
+**Result:** no hit, no SOLUTION.txt. A planted-WIF positive control through the same window/checksum/EC path was detected (1 checksum-valid, 1 EC match), so the empty result is not a tooling failure. Logged as exhausted items 27–28 in GROK_EXPERT_STEP.md.
