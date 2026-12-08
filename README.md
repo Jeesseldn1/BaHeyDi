@@ -40,3 +40,12 @@ and nothing here is a tutorial for claiming funds; it is research documentation 
 ## Status
 
 Ongoing — open unsolved research; awaiting new author hints, a named near-miss solver, or clue corrections.
+
+## Setup
+
+```
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+```
+
+The OCR library (easyocr) is optional and only needed for `tools/reconstruct_grid.py`.
