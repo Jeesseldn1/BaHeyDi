@@ -943,3 +943,15 @@ Script `tools/pass_five_families.py`, log `clues/pass_five_families.json`. Input
 - **33. Mirror reads.** Horizontal-flip, vertical-flip, 180-rotation of the 21×50 char grid (and 21×25 letter/digit matrices); read row-major, column-major, 16 spirals (4 corners × CW/CCW × out-in/in-out); letters-only, digits-only, interleaved; raw + reversed → **324 streams**; WIF windows **0, 0 checksum-valid; 768 EC, 0 hits**.
 
 **Totals:** 86,920 unique EC scalar checks (hash families) + 3,000,001 capped checksum tests (family 32) + 75 unique WIF-shaped windows, **0 Base58Check-valid across all, 0 EC matches**. All five families dead. Logged as exhausted items 29–33 in GROK_EXPERT_STEP.md.
+
+## 2026-12-09 — NEW AUTHOR CLUE (image) + replies, reopens rainbow-table angle
+Source: @GemfinderOfX post 2130433759522791891 (2026-12-08 22:46 UTC, image HZDSNe1aoAAZnst.jpg, saved clues/newclue/smrh_2130433759.jpg).
+The image is the STANDARD WIKIPEDIA "rainbow table" diagram: 3 chains of alternating H (hash) and R1/R2/R3 (position-specific reduction) steps:
+- wikipedia. -H-> ao4k4d -R1-> "s secret" -H-> 9kpmw -R2-> jimbo -H-> v0dßx -R3-> rootroot
+- abcdefgh. -H-> 1v n6s -R1-> bernie -H-> kok cx -R2-> zurich -H-> 8ntpy -R3-> myname
+- pass wd -H-> dlcm4 -R1-> culture -H-> re3xes -R2-> crypto -H-> 1tik0 -R3-> linux23
+Supporting replies same window:
+- 2130391382930112544 "A few of you guys are making good headway on the puzzle!"
+- 2130427801325154716 to mouthwash_eth (who asked whether the rainbow table looks up a hash of post-text or the Bitcoin address/pubkey-hash): "Rainbow table my friend 😊" (did NOT disambiguate).
+- 2130463673206616566 "Wouldn't be much of a puzzle if I said so, you got it a few people are so so close".
+IMPLICATION: overturns the earlier NOTES gate "archive specifies NO reduction function and NO finite lookup table." The author is explicitly pointing at a rainbow-table construction with DISTINCT per-column reduction functions R1,R2,R3 (the defining feature of a rainbow vs a plain hash-chain table). Prior rainbow attempts (items 9,12,24) used a SINGLE reduction repeated or position+i offset — none used genuinely distinct R1/R2/R3 reductions per column, nor the reverse rainbow-table LOOKUP direction (given a target hash, walk R_k..R_last to hit a stored endpoint, then regenerate the chain from its start to recover the preimage). That reverse-lookup direction was previously SKIPPED (item 15). It is now the live candidate.
