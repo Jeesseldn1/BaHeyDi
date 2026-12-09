@@ -1,0 +1,109 @@
+{
+  "item": 34,
+  "title": "Shallow rainbow chains depth 1..6 with distinct per-column reductions R_i (Wikipedia rainbow-table clue)",
+  "run_at": "2026-12-09T18:10:22+08:00",
+  "offline": true,
+  "oracle": {
+    "pubkey": "039d7ce87733444acfde33960964344d8201d2d92ccdad0f5045e40fdcf963475b",
+    "hash160": "1d370807509edbc004b999aad16f0665bc071e3f"
+  },
+  "self_test": {
+    "pass": true,
+    "planted_h3_familyA_detected": true,
+    "planted_x2_familyE_detected": true,
+    "planted_x4_LE_familyC_detected": true,
+    "planted_wif_window_familyE_detected": true,
+    "negative_random_rejected": true,
+    "C_rotation_is_byte_left_rotate": true,
+    "D_hexslice_i0_identity": true,
+    "E_window_len_52": true,
+    "selftest_detections": 4
+  },
+  "starts": {
+    "token": "9vw04",
+    "address": "bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v",
+    "helix": "10219675314392290314",
+    "mask36": "******9vw04********************9vw04",
+    "fig_wikipedia": "wikipedia",
+    "fig_abcdefgh": "abcdefgh",
+    "fig_passwd": "passwd",
+    "fig_pass_wd": "pass wd",
+    "fig_password": "password",
+    "fig_rootroot": "rootroot",
+    "fig_myname": "myname",
+    "fig_linux23": "linux23",
+    "fig_secret": "secret",
+    "fig_jimbo": "jimbo",
+    "fig_bernie": "bernie",
+    "fig_zurich": "zurich",
+    "fig_culture": "culture",
+    "fig_crypto": "crypto"
+  },
+  "n_starts": 18,
+  "hashes": [
+    "sha256",
+    "dsha256"
+  ],
+  "depths": "L=1..6 (prefixes of one 6-step chain)",
+  "reduction_families": {
+    "A": "((int_BE(h)+i) mod n) as 32-byte BE",
+    "B": "((int_BE(h)+i) mod n) as 32-byte LE",
+    "C": "cyclic left rotation of h by i bytes",
+    "D": "hex(h) cyclic window [i:i+64] -> bytes.fromhex (nibble shift for odd i)",
+    "E": "base58(h) cyclic 52-char window from i mod len; WIF Base58Check + base58-int mod n + ascii BE/LE"
+  },
+  "tested_values": "every h_i and every reduced x_i, BE and LE byte order, int mod n, reject 0",
+  "chains": 180,
+  "per_family": {
+    "A": {
+      "chains": 36,
+      "ec_unique": 864,
+      "ec_raw": 864,
+      "wif_checksum_checks": 0,
+      "wif_checksum_valid": 0,
+      "hits": 0
+    },
+    "B": {
+      "chains": 36,
+      "ec_unique": 720,
+      "ec_raw": 864,
+      "wif_checksum_checks": 0,
+      "wif_checksum_valid": 0,
+      "hits": 0
+    },
+    "C": {
+      "chains": 36,
+      "ec_unique": 792,
+      "ec_raw": 864,
+      "wif_checksum_checks": 0,
+      "wif_checksum_valid": 0,
+      "hits": 0
+    },
+    "D": {
+      "chains": 36,
+      "ec_unique": 792,
+      "ec_raw": 864,
+      "wif_checksum_checks": 0,
+      "wif_checksum_valid": 0,
+      "hits": 0
+    },
+    "E": {
+      "chains": 36,
+      "ec_unique": 1008,
+      "ec_raw": 1080,
+      "wif_checksum_checks": 216,
+      "wif_checksum_valid": 0,
+      "hits": 0
+    }
+  },
+  "totals": {
+    "ec_unique": 4176,
+    "ec_raw_before_dedup": 4536,
+    "wif_checksum_checks": 216,
+    "wif_checksum_valid": 0,
+    "hits": 0
+  },
+  "hit_tags": [],
+  "solution_file_exists": false,
+  "verdict": "DEAD (UNTESTED -> TESTED empty)"
+}

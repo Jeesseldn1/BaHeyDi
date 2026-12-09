@@ -955,3 +955,23 @@ Supporting replies same window:
 - 2130427801325154716 to mouthwash_eth (who asked whether the rainbow table looks up a hash of post-text or the Bitcoin address/pubkey-hash): "Rainbow table my friend 😊" (did NOT disambiguate).
 - 2130463673206616566 "Wouldn't be much of a puzzle if I said so, you got it a few people are so so close".
 IMPLICATION: overturns the earlier NOTES gate "archive specifies NO reduction function and NO finite lookup table." The author is explicitly pointing at a rainbow-table construction with DISTINCT per-column reduction functions R1,R2,R3 (the defining feature of a rainbow vs a plain hash-chain table). Prior rainbow attempts (items 9,12,24) used a SINGLE reduction repeated or position+i offset — none used genuinely distinct R1/R2/R3 reductions per column, nor the reverse rainbow-table LOOKUP direction (given a target hash, walk R_k..R_last to hit a stored endpoint, then regenerate the chain from its start to recover the preimage). That reverse-lookup direction was previously SKIPPED (item 15). It is now the live candidate.
+
+## Rainbow-table clue: shallow chains depth 1..6, distinct per-column reductions R_i (2026-12-09 Asia/Singapore) — TESTED empty
+
+Script `tools/pass_rainbow_depth16.py`, log `clues/pass_rainbow_depth16.json`. Offline research vs published compressed pubkey / hash160. Closes the cheap gap Claude named from the Wikipedia rainbow-table diagram: item 24 used chain lengths 20..525 with one repeated reduction form (h+i) mod n; depths 1..6 and genuinely different reduction *forms* per column were not covered.
+
+**Self-test PASS.** With the oracle temporarily pointed at a planted key's pubkey: planted scalar injected as h_3 (family A), as reduced x_2 (family E), and little-endian-encoded as x_4 (family C) were all detected through the real chain loop; a planted compressed-WIF string injected as a family-E 52-char window was detected via `wif_candidate_matches`; an unrelated scalar was rejected. Reduction unit checks (C byte rotation, D i=0 identity, E window length 52) OK. Self-test did not write SOLUTION.txt.
+
+**Chain.** x_0 = start bytes; for i = 1..6: h_i = H(x_{i-1}), x_i = R_i(h_i). Depths L = 1..6 are prefixes of the one 6-step chain. Tested every h_i and every x_i as a scalar, BE and LE byte order, mod n, reject 0.
+**Starts (18):** `9vw04`, address `bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v`, helix `10219675314392290314`, 36-char mask `******9vw04********************9vw04`; figure starts `wikipedia`, `abcdefgh`, `passwd`, `pass wd`, `password`; figure words `rootroot`, `myname`, `linux23`, `secret`, `jimbo`, `bernie`, `zurich`, `culture`, `crypto`.
+**Hashes:** SHA256, double-SHA256. **Reduction families (column i):**
+- A: ((int_BE(h)+i) mod n) → 32-byte BE
+- B: ((int_BE(h)+i) mod n) → 32-byte LE
+- C: cyclic left rotation of the 32 bytes of h by i bytes
+- D: hex(h) cyclic 64-char window starting at char i → bytes (odd i = nibble shift)
+- E: base58(h) cyclic 52-char window starting at i mod len(base58(h)); next plaintext = window ASCII; window tested as WIF (Base58Check), as base58-decoded int mod n, and as ASCII bytes BE/LE mod n
+Checked: each family gives 6 distinct column outputs, and the 5 families are pairwise distinct at each column.
+
+**Counts.** 180 chains (18 × 2 × 5). EC scalar checks: **4,536 raw, 4,176 unique** (A 864, B 720, C 792, D 792, E 1,008 marginal unique). Family-E WIF windows: **216 checksum checks, 0 Base58Check-valid.** **Hits: 0. No SOLUTION.txt.** No cap was needed (far below 200k).
+
+**Status:** the shallow-depth / distinct-per-column *forward* rainbow-chain idea (exhausted item 34) is **UNTESTED → TESTED empty**. Still not run: the reverse rainbow-table *lookup* direction (target hash → stored chain endpoints), which needs a defined reduction-to-plaintext space and endpoint table that the archive does not specify.
