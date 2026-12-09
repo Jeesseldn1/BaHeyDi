@@ -1,0 +1,54 @@
+{
+  "generated": "2026-12-09T17:36:35.468294+08:00",
+  "self_test": {
+    "pass": true,
+    "wif_ok": true,
+    "priv_ok": true
+  },
+  "oracle": {
+    "pubkey": "039d7ce87733444acfde33960964344d8201d2d92ccdad0f5045e40fdcf963475b",
+    "addr": "bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+  },
+  "families": {
+    "29_skip_cipher": {
+      "streams": 7644,
+      "wif_windows": 5,
+      "checksum_valid": 0,
+      "ec": 72504
+    },
+    "30_lattice_walk": {
+      "streams": 1680,
+      "wif_windows": 62,
+      "checksum_valid": 0,
+      "ec": 13440
+    },
+    "31_derainbow_brainwallet": {
+      "streams": 12,
+      "wif_windows": 8,
+      "checksum_valid": 0,
+      "ec": 208
+    },
+    "32_9vw04_dual_embed": {
+      "streams": 3000001,
+      "wif_windows": 0,
+      "checksum_valid": 0,
+      "ec": 0,
+      "skeletons_tested": 3000001,
+      "capped": true,
+      "note": "literal 9vw04 (has '0') and 9vwO4 (has 'O') are impossible in any valid Base58 WIF; only base58-safe rendering 9vwo4 was embeddable"
+    },
+    "33_mirror_reads": {
+      "streams": 324,
+      "wif_windows": 0,
+      "checksum_valid": 0,
+      "ec": 768
+    }
+  },
+  "total_ec_checks": 86920,
+  "unique_privs": 86920,
+  "unique_wif_windows": 75,
+  "checksum_valid_total": 0,
+  "hit": false,
+  "hit_info": null,
+  "solution_written": false
+}
