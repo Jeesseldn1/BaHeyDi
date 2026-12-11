@@ -1,0 +1,184 @@
+# Hypothesis registry — BaHeyDi / 9vw04
+
+**Purpose:** Track major research leads with stable IDs, status, and links to prior experiments.
+**Rule:** Hypotheses are not established solutions. Consult [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md) and [`NOTES.md`](../NOTES.md) before repeating a test.
+**Companion:** [`BaHeyDi_research_findings_and_clue_map.md`](BaHeyDi_research_findings_and_clue_map.md) (evidence classification + reproducibility).
+
+Status vocabulary (defined):
+
+| Status | Meaning |
+|---|---|
+| **open** | Plausible, not yet given a discriminating test under the stated representation |
+| **partially supported** | A structural claim reproduces; mechanism / solving role remains unproven |
+| **tested** | The stated construction was run; see Prior work for the result |
+| **rejected** | The stated construction failed its success criterion (usually 0 pubkey/WIF matches) |
+| **unresolved** | Depends on missing source material (video frame, exact author referent, etc.) |
+| **similar-already-failed** | Close variants already rejected; treat as low priority unless a *new* distinguishing claim is stated |
+
+Do not assign numeric confidence percentages.
+
+---
+
+## HYP-001 — Digit lag 28/29 and 2D offsets (1,+3)/(1,+4)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-001 |
+| **Status** | partially supported (rates verified); mechanism **open** |
+| **Evidence** | Canonical digit matrix from `clues/grid_meta.json`; historical note in `NOTES.md` (BONUS structural finding); schematic [`geometric_lag_relation.svg`](geometric_lag_relation.svg); recalculation [`results/lag_stats.json`](results/lag_stats.json) |
+| **Hypothesis** | Digits of the 21×25 pair matrix, flattened row-major (`i = 25r + c`), show elevated equality at linear lags 28 and 29, which (when `c+3` / `c+4` stay in-range) are the same cells as 2D offsets `(1,+3)` and `(1,+4)`. One possible interpretation is that this encodes a transition rule; another is layout artefact. |
+| **Prediction** | If the rates are real under that representation: lag-28/29 and (1,+3)/(1,+4) equality ≈ 0.21, well above chance 0.10 and above shuffled nulls. If they encode a generative cipher step: a fixed local rule should *predict* held-out digits (not merely correlate). |
+| **Test** | `research/scripts/compute_lag_stats.py` (recomputes rates + nulls). Predictive follow-up: fit a candidate transition and score held-out accuracy — **not run in this audit**. |
+| **Falsification** | Rates ≈ chance under the claimed representation → observation withdrawn. Predictive accuracy ≈ chance on held-out cells → mechanism rejected even if rates remain elevated. |
+| **Prior work** | Rates first reported in `NOTES.md`. Selector / walk uses of (1,+3)/(1,+4): `GROK_EXPERT_STEP.md` items **30** (fixed-geometry lattice walks, 0), **9–10** (Cayley / digit walks, 0), `tools/pass_grok_algos.py` shift-match (non-generative). **Do not repeat** whole-grid (1,+3)/(1,+4) walks without a new distinguishing claim. |
+| **Next action** | Smallest useful new test: a *predictive* model of digit(r+1,c+3) from local context with a pre-registered accuracy threshold — or retire the mechanism reading and keep the rates as a verified structural fact only. |
+
+---
+
+## HYP-002 — Rainbow as ordered sequence / permutation
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-002 |
+| **Status** | open (ordering reading); colour-filter variants **similar-already-failed** |
+| **Evidence** | Author: “I don’t really like rainbows” (`clues/sources/gemfinderofx-2024-12-22.md`); “I don’t like rainbows is a hit” (`…2025-01-13-1878634169410203733.md`); rainbow GIF + table+`#` (`…2026-11-16-2122181658984284485.md`, `…2026-11-24-2125092863038124541.md`) |
+| **Hypothesis** | “Rainbow” may specify an ordered finite sequence / permutation / colour-rank key, not only a colour filter. |
+| **Prediction** | A single, pre-specified colour order maps consistently onto at least two independent artifact regions and improves a predefined validation metric. |
+| **Test** | Inventory exact colour order assumed; fix start/direction from artifacts before looking at candidates; compare to image colour data from `grid_meta.json:colours`. |
+| **Falsification** | No stable order can be fixed without post-hoc choices; or every fixed order fails the pre-registered check. |
+| **Prior work** | Colour×skip / de-rainbow / colour-code streams: `GROK_EXPERT_STEP.md` items **1, 28, 31**. Rainbow-style hash reductions / chains: items **12, 24, 34**. Cayley “rainbow walk”: item **9**. Media forensics on `table.jpg` / `rainbow.mp4`: item **25**. |
+| **Next action** | Write the exact order under test (with source) before any new run. Do not re-run colour filters or shallow hash chains with cosmetic parameter changes. |
+
+---
+
+## HYP-003 — Repeated rainbow references as iteration / multi-stage ops
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-003 |
+| **Status** | open (iteration reading); multi-depth chain variants **tested / rejected** for specific reductions |
+| **Evidence** | Author: “the main thing is utility of the repeated hints 🌈” (`clues/sources/gemfinderofx-2026-11-24-2125356189613781186.md`) |
+| **Hypothesis** | Repetition itself may encode repeated application of a transform, repeated selection, or multiple stages — not merely emphasis. |
+| **Prediction** | The number/spacing of rainbow references matches a pre-specified iteration count or stage list that is independently fixed by artifacts. |
+| **Test** | Ledger every rainbow reference (date, wording, medium). Only then map count → parameter. Success = predefined validation (pubkey match), not visual resemblance. |
+| **Falsification** | Iteration counts chosen after seeing outputs; or every independently fixed count fails validation. |
+| **Prior work** | Depth 51/52/53 hash-reduction chains: item **12**. Textbook rainbow R_i chains: item **24**. Shallow L=1..6 distinct R_i: item **34** (0). Expert #2 two-token rainbow endpoints: item **15** REJECTED, not run (no reduction function / finite table in archive). |
+| **Next action** | Finish the rainbow-reference ledger. Do not revive items 12/24/34. |
+
+---
+
+## HYP-004 — Announcement numerics (0.02 BTC ≈ $2,000)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-004 |
+| **Status** | open |
+| **Evidence** | Verbatim announcement: `clues/post_2024-12-21.txt` / `clues/sources/gemfinderofx-2024-12-21.md` — “0.02 bitcoin ≈ $2,000.00”. On-chain prize ≈ 0.0202076 BTC (`NOTES.md`). |
+| **Hypothesis** | The displayed ratio \(2000 / 0.02 = 100000\) (or the decimal formatting) may be a scale / fixed-point / index cue. |
+| **Prediction** | The ratio (or exact formatting) explains another independently observed property without free parameters. |
+| **Test** | Preserve exact punctuation; test the ratio only against structures fixed by other clues; do not reinterpret with live FX rates unless the author named a date/rate. |
+| **Falsification** | No independent property is explained; neat integer alone is insufficient. |
+| **Prior work** | Broad brainwallet / post-text hashes including amounts: early `NOTES.md` passes + item **3**; announcement positional streams: item **17**. None established a role for the ratio. |
+| **Next action** | One narrow test that uses 100000 (or the exact strings `0.02` / `$2,000.00`) as a *parameter of a construction already motivated elsewhere* — or leave parked. |
+
+---
+
+## HYP-005 — “Brian” as identifier distinct from “brain”
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-005 |
+| **Status** | open (proper-name reading); brainwallet phrase sweeps **tested / rejected** for large phrase lists |
+| **Evidence** | Author: “Nope just your Brian and everything in the post” (`clues/sources/gemfinderofx-2025-01-09.md`); “the spelling is incorrect on purpose” (`…2025-01-13-1878635172754788512.md`) |
+| **Hypothesis** | “Brian” may be a proper-name / five-value vector, not only a misspelling of “brain”. Alphabet-position numerology alone is weak. |
+| **Prediction** | A source-grounded referent (or a five-stage structure independently fixed) uses BRIAN without collapsing to “brain”. |
+| **Test** | Keep Brian and brain readings separate. Prefer author-context referents before A=1 indices. |
+| **Falsification** | Only post-hoc numerology; or every non-brain reading fails a pre-registered check. |
+| **Prior work** | Brainwallet phrase families: `NOTES.md` pass 2026-12-07f; misspelling / Brian→brain paths: `GROK_EXPERT_STEP.md` items **13–14**. |
+| **Next action** | Search author-context for a grounded “Brian” referent; do not re-run large brainwallet lists. |
+
+---
+
+## HYP-006 — Mask geometry and 25-position token spacing
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-006 |
+| **Status** | partially supported (structure verified); role **open** |
+| **Evidence** | Author mask illustration: `clues/sources/gemfinderofx-2025-01-02.md`. Validator: `research/scripts/validate_mask.py`. |
+| **Hypothesis** | Mask `******9vw04********************9vw04` (36 chars; tokens at offsets 6 and 31; separation 25) may map onto the 25-pair row width or another 36-symbol object. It is **not** established as a WIF template. |
+| **Prediction** | If geometric: the 25-gap is intentional and aligns with an independently fixed 25-wide object. If template: a defined fill rule yields a checksum-valid WIF matching the published pubkey. |
+| **Test** | Confirm mask text; test position-map readings against non-WIF 36-symbol objects first. |
+| **Falsification** | Fill/selection rules fail validation; 25-gap explains nothing beyond coincidence with row width. |
+| **Prior work** | Mask fills / skeletons / dual-token embeds: items **4, 8, 20, 23, 32**. Policy: stop hunting literal ASCII `0` inside valid Base58 WIF (item **23**). |
+| **Next action** | Prefer non-WIF interpretations of the 36-slot object, or derived digests that *retain* literal `0` in inputs/salts. |
+
+---
+
+## HYP-007 — Shanks / BSGS as clue (search method vs encoded operation)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-007 |
+| **Status** | open (clue-to-operation reading); many BSGS-*flavoured walks* **rejected**; ECDLP on the published pubkey is **out of scope / rejected as approach** |
+| **Evidence** | Author: Daniel Shanks / “baby step giant step” “very important” (`clues/sources/gemfinderofx-2025-01-13-1878634169410203733.md`); meme `clues/shanks.jpg` (stock imgflip — item **25**). |
+| **Hypothesis** | Distinguish (a) using BSGS as a generic search algorithm over a *defined* finite group from (b) the puzzle encoding a specific baby/giant stride. Do **not** assume ECDLP on the published compressed pubkey. |
+| **Prediction** | A stated group, base, target, and stride pair yields a discrete-log-like relation whose solution validates against the published target — with parameters fixed before search. |
+| **Test** | Write (group, base, target, baby stride, giant stride) first. Only then compute. |
+| **Falsification** | No well-defined group; or every fixed stride family fails validation. |
+| **Prior work** | H1 pair permutations / strides: item **6** (retired). Lattice walks including (1,±3)/(1,±4): item **30**. Media OCR of chalkboard: item **25** / reject list. |
+| **Next action** | Only reopen with an explicitly defined group operation grounded in artifacts (ORDER cycle alone is not enough). |
+
+---
+
+## HYP-008 — Literal zero vs Base58 WIF (“appears as is”)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-008 |
+| **Status** | unresolved (referent); silent `0→o` rewrites and literal-`0`-in-WIF hunts **rejected as policy** |
+| **Evidence** | Author: “Yes it is a 0 ( zero ) not a “o” and yes it appears as is in the WIF” (`clues/sources/gemfinderofx-2026-11-16-2122436606015713739.md`); later: “not taking things at face value” / “even if technically not correct” (`…2026-11-21.md`). Base58 alphabet excludes `0OIl`. |
+| **Hypothesis** | Literal `0` belongs to an intermediate / salt / nonstandard representation, **or** “WIF” is used loosely. Exact referent of “the WIF” / “answer string” is not established. |
+| **Prediction** | Constructions that keep ASCII `0` in intermediates and derive a 32-byte digest / standard WIF can match the published pubkey without putting `0` in Base58 text. |
+| **Test** | Never silently rewrite `0→o`. Validate candidates with `tools/check.py` against the published address/pubkey (do not print secrets into docs). |
+| **Falsification** | Claiming author self-contradiction without fixing the referent; or requiring `0` inside Base58Check WIF text. |
+| **Prior work** | “0 as is” literal readings: item **5**. Wildcard Base58 fill (policy shift): item **23**. Dual embed `9vwo4`: item **32**. |
+| **Next action** | Treat as unresolved question; keep `0` literal in intermediates; prefer derived digests. |
+
+---
+
+## HYP-009 — Kryo 42×21 geometry
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-009 |
+| **Status** | unresolved (third-party / possible miscount); **canonical grid remains 21×50 glyphs** |
+| **Evidence** | User-supplied transcript of https://youtu.be/ZVqCO1ZCHus (~03:57–04:06 per research note); summary in `clues/close_solver_search.md` (“Claimed 42×21 (wrong; grid is 50×21)”). Automated transcript fetch blocked from this environment (2026-12-11). |
+| **Hypothesis** | Kryo’s 42 may mean a different unit (selected columns, cropped region, pairs-minus-something, OCR window) — or a counting error. |
+| **Prediction** | If verifiable: a defined counting rule on `puzzle.jpg` yields 42 columns without changing the audited 50 glyph slots. |
+| **Test** | Re-watch / re-count with screenshots; do not alter canonical dimensions to fit. |
+| **Falsification** | No counting rule yields 42; treat as erroneous third-party count. |
+| **Prior work** | Repository audit: `clues/pass_grid_audit.json` (21×50 PASS). |
+| **Next action** | Obtain frames / verified transcript segment; until then keep as U-grade observation. |
+
+---
+
+## HYP-010 — Reverse rainbow-table lookup direction
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-010 |
+| **Status** | open / **UNTESTED** (explicitly held) |
+| **Evidence** | Wikipedia-style rainbow tables have a reverse lookup phase; author table+`#` + repeated 🌈. Logged in `GROK_EXPERT_STEP.md` item **34** tail and NOTES HOLD entries (2026-12-11). |
+| **Hypothesis** | Forward chain reductions already failed; a *reverse* lookup (endpoint table → regenerate chain for preimage) might still be the intended reading. |
+| **Prediction** | With a **defined plaintext space** and **endpoint table**, reverse lookup yields a preimage that validates. |
+| **Test** | Must specify before running: plaintext alphabet/space, reduction R_i, chain length L, endpoint store, success = pubkey/address match. Differs from items 12/24/34 by lookup direction, not by another forward depth sweep. |
+| **Falsification** | No finite table/plaintext space can be fixed from artifacts (item **15** already rejected Expert #5 on that basis once); or a fully specified reverse run returns 0. |
+| **Prior work** | Forward chains: items **12, 24, 34**. Expert #5 reverse direction previously **REJECTED, not run** for lack of reduction/table in archive (item **15**) — reopening requires supplying those definitions from artifacts, not inventing them. |
+| **Next action** | Only run if plaintext space + endpoint rule are artifact-grounded; otherwise keep HOLD. |
+
+---
+
+## Quick index — do not repeat without a new claim
+
+See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.

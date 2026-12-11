@@ -1,12 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" role="img" aria-labelledby="title desc">
-<title id="title">Linear lags 28 and 29 map to next-row offsets 3 and 4</title><desc id="desc">A schematic grid: source cell at row r, column c points to row r plus one, column c plus three for lag 28, and column c plus four for lag 29.</desc>
-<defs><marker id="a28" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a29" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker><style>.cell{fill:#f8fafc;stroke:#64748b;stroke-width:1.3}.src{fill:#dcfce7;stroke:#15803d;stroke-width:3}.d28{fill:#dbeafe;stroke:#2563eb;stroke-width:3}.d29{fill:#ffedd5;stroke:#d97706;stroke-width:3}.label{font:17px sans-serif;fill:#0f172a}.small{font:14px sans-serif;fill:#334155}.head{font:bold 23px sans-serif;fill:#0f172a}.al{font:bold 18px sans-serif}</style></defs>
-<rect width="1200" height="590" fill="#fff"/><text x="50" y="48" class="head">Row-major geometry for a 25-pair-wide matrix</text><text x="50" y="78" class="small">Schematic: columns around the source and destinations; the full row has 25 columns (c = 0…24).</text>
-<text x="55" y="150" class="label">Row r</text><text x="55" y="280" class="label">Row r + 1</text>
-<g transform="translate(220,112)"><rect class="cell" x="0" width="78" height="58" rx="7"/><text class="label" x="39" y="36" text-anchor="middle">c−1</text><rect class="src" x="88" width="78" height="58" rx="7"/><text class="label" x="127" y="36" text-anchor="middle">c</text><rect class="cell" x="176" width="78" height="58" rx="7"/><text class="label" x="215" y="36" text-anchor="middle">c+1</text><rect class="cell" x="264" width="78" height="58" rx="7"/><text class="label" x="303" y="36" text-anchor="middle">c+2</text><rect class="cell" x="352" width="78" height="58" rx="7"/><text class="label" x="391" y="36" text-anchor="middle">c+3</text><rect class="cell" x="440" width="78" height="58" rx="7"/><text class="label" x="479" y="36" text-anchor="middle">c+4</text><rect class="cell" x="528" width="78" height="58" rx="7"/><text class="label" x="567" y="36" text-anchor="middle">…</text></g>
-<g transform="translate(220,242)"><rect class="cell" x="0" width="78" height="58" rx="7"/><text class="label" x="39" y="36" text-anchor="middle">c−1</text><rect class="cell" x="88" width="78" height="58" rx="7"/><text class="label" x="127" y="36" text-anchor="middle">c</text><rect class="cell" x="176" width="78" height="58" rx="7"/><text class="label" x="215" y="36" text-anchor="middle">c+1</text><rect class="cell" x="264" width="78" height="58" rx="7"/><text class="label" x="303" y="36" text-anchor="middle">c+2</text><rect class="d28" x="352" width="78" height="58" rx="7"/><text class="label" x="391" y="36" text-anchor="middle">c+3</text><rect class="d29" x="440" width="78" height="58" rx="7"/><text class="label" x="479" y="36" text-anchor="middle">c+4</text><rect class="cell" x="528" width="78" height="58" rx="7"/><text class="label" x="567" y="36" text-anchor="middle">…</text></g>
-<path d="M347 171 C350 200 590 202 611 241" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#a28)"/><path d="M347 171 C375 218 684 204 699 241" fill="none" stroke="#d97706" stroke-width="4" marker-end="url(#a29)"/>
-<text x="760" y="157" class="al" fill="#2563eb">Lag 28</text><text x="760" y="184" class="small">25 + 3 → (r+1, c+3)</text><text x="760" y="250" class="al" fill="#d97706">Lag 29</text><text x="760" y="277" class="small">25 + 4 → (r+1, c+4)</text>
-<rect x="220" y="360" width="760" height="72" rx="10" fill="#f1f5f9" stroke="#94a3b8"/><text x="245" y="390" class="label">i = 25r + c</text><text x="245" y="416" class="small">i + 28 = 25(r+1) + (c+3)  •  i + 29 = 25(r+1) + (c+4)</text>
-<rect x="50" y="475" width="1100" height="78" rx="10" fill="#fff7ed" stroke="#d97706"/><text x="75" y="506" class="label">Boundary warning</text><text x="75" y="532" class="small">If c+3 or c+4 ≥ 25, the destination crosses another row boundary. Exclude or model those cells explicitly.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Geometric interpretation of digit-stream lags 28 and 29 on a 25-column flatten</title>
+<desc id="desc">Schematic only. For the 21×25 digit matrix flattened row-major as i=25r+c, lag 28 equals offset (r+1,c+3) and lag 29 equals (r+1,c+4) when the destination column stays in range. This is index arithmetic, not proof of a cipher step. Recalculated rates are documented in research/results/lag_stats.json.</desc>
+<defs>
+  <marker id="a28" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker>
+  <marker id="a29" markerWidth="12" markerHeight="12" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+  <style>
+    .cell{fill:#f8fafc;stroke:#64748b;stroke-width:1.3}
+    .src{fill:#dcfce7;stroke:#15803d;stroke-width:3}
+    .d28{fill:#dbeafe;stroke:#2563eb;stroke-width:3}
+    .d29{fill:#ffedd5;stroke:#d97706;stroke-width:3}
+    .label{font:17px sans-serif;fill:#0f172a}
+    .small{font:14px sans-serif;fill:#334155}
+    .head{font:bold 22px sans-serif;fill:#0f172a}
+    .al{font:bold 18px sans-serif}
+    .warn{font:bold 16px sans-serif;fill:#9a3412}
+  </style>
+</defs>
+<rect width="1200" height="660" fill="#fff"/>
+<text x="50" y="42" class="head">Geometric interpretation only — not a cipher proof</text>
+<text x="50" y="68" class="small">Stream: 21×25 digit matrix (pair digit-slots), row-major flatten i = 25r + c. Recalculated 2026-12-11 from clues/grid_meta.json.</text>
+<text x="50" y="90" class="small">Observed equality rates on that stream: lag 28 ≈ 0.209 (104/497); lag 29 ≈ 0.212 (105/496); 2D (1,+3) ≈ 0.214 (94/440); (1,+4) ≈ 0.210 (88/420). Chance ≈ 0.10.</text>
+
+<text x="55" y="150" class="label">Row r</text>
+<text x="55" y="280" class="label">Row r + 1</text>
+<g transform="translate(220,112)">
+  <rect class="cell" x="0" width="78" height="58" rx="7"/><text class="label" x="39" y="36" text-anchor="middle">c−1</text>
+  <rect class="src" x="88" width="78" height="58" rx="7"/><text class="label" x="127" y="36" text-anchor="middle">c</text>
+  <rect class="cell" x="176" width="78" height="58" rx="7"/><text class="label" x="215" y="36" text-anchor="middle">c+1</text>
+  <rect class="cell" x="264" width="78" height="58" rx="7"/><text class="label" x="303" y="36" text-anchor="middle">c+2</text>
+  <rect class="cell" x="352" width="78" height="58" rx="7"/><text class="label" x="391" y="36" text-anchor="middle">c+3</text>
+  <rect class="cell" x="440" width="78" height="58" rx="7"/><text class="label" x="479" y="36" text-anchor="middle">c+4</text>
+  <rect class="cell" x="528" width="78" height="58" rx="7"/><text class="label" x="567" y="36" text-anchor="middle">…</text>
+</g>
+<g transform="translate(220,242)">
+  <rect class="cell" x="0" width="78" height="58" rx="7"/><text class="label" x="39" y="36" text-anchor="middle">c−1</text>
+  <rect class="cell" x="88" width="78" height="58" rx="7"/><text class="label" x="127" y="36" text-anchor="middle">c</text>
+  <rect class="cell" x="176" width="78" height="58" rx="7"/><text class="label" x="215" y="36" text-anchor="middle">c+1</text>
+  <rect class="cell" x="264" width="78" height="58" rx="7"/><text class="label" x="303" y="36" text-anchor="middle">c+2</text>
+  <rect class="d28" x="352" width="78" height="58" rx="7"/><text class="label" x="391" y="36" text-anchor="middle">c+3</text>
+  <rect class="d29" x="440" width="78" height="58" rx="7"/><text class="label" x="479" y="36" text-anchor="middle">c+4</text>
+  <rect class="cell" x="528" width="78" height="58" rx="7"/><text class="label" x="567" y="36" text-anchor="middle">…</text>
+</g>
+<path d="M347 171 C350 200 590 202 611 241" fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#a28)"/>
+<path d="M347 171 C375 218 684 204 699 241" fill="none" stroke="#d97706" stroke-width="4" marker-end="url(#a29)"/>
+<text x="760" y="157" class="al" fill="#2563eb">Lag 28</text>
+<text x="760" y="184" class="small">25 + 3 → (r+1, c+3) when c+3 &lt; 25</text>
+<text x="760" y="250" class="al" fill="#d97706">Lag 29</text>
+<text x="760" y="277" class="small">25 + 4 → (r+1, c+4) when c+4 &lt; 25</text>
+
+<rect x="220" y="350" width="760" height="72" rx="10" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="245" y="380" class="label">i = 25r + c</text>
+<text x="245" y="406" class="small">i + 28 = 25(r+1) + (c+3)  •  i + 29 = 25(r+1) + (c+4)   — when destinations stay in-column</text>
+
+<rect x="50" y="450" width="1100" height="88" rx="10" fill="#fff7ed" stroke="#d97706"/>
+<text x="75" y="478" class="warn">Boundary warning (row-crossing)</text>
+<text x="75" y="504" class="small">If c+3 ≥ 25 (lag 28) or c+4 ≥ 25 (lag 29), i+L lands on a later row, not (r+1, c+3/c+4). On this grid: 57 sources for lag 28 and 76 for lag 29 cross that way.</text>
+<text x="75" y="526" class="small">2D rates above use no wrap (only in-range destinations). Linear lag rates include every pair with i+L &lt; 525.</text>
+
+<rect x="50" y="560" width="1100" height="72" rx="10" fill="#fef2f2" stroke="#b91c1c"/>
+<text x="75" y="588" class="warn">Not established as a mechanism</text>
+<text x="75" y="614" class="small">Elevated equality vs shuffled nulls is a structural observation. It does not by itself prove a cipher, BSGS walk, or key derivation. See HYP-001 in research/hypothesis_registry.md.</text>
 </svg>

@@ -1,0 +1,405 @@
+{
+  "representation": {
+    "description": "21x25 digit matrix from pair digit-slots, row-major flatten i=25*r+c",
+    "n_rows": 21,
+    "n_cols": 25,
+    "n_digits": 525,
+    "source": "clues/grid_meta.json:chars via research/scripts/_canon.py",
+    "note": "Linear lag L maps to (dr, dc) = (1, L-25) ONLY when L is near 25 and the destination column stays in-range; see boundary_crossings below."
+  },
+  "chance_level_uniform": 0.1,
+  "within_row_hard_rule": [
+    {
+      "lag": 1,
+      "scope": "within_row_only",
+      "n": 504,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "lag": 2,
+      "scope": "within_row_only",
+      "n": 483,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "lag": 3,
+      "scope": "within_row_only",
+      "n": 462,
+      "hits": 0,
+      "rate": 0.0
+    }
+  ],
+  "linear_lags": [
+    {
+      "lag": 1,
+      "n": 524,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "lag": 2,
+      "n": 523,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "lag": 3,
+      "n": 522,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "lag": 9,
+      "n": 516,
+      "hits": 89,
+      "rate": 0.17248062015503876
+    },
+    {
+      "lag": 10,
+      "n": 515,
+      "hits": 92,
+      "rate": 0.1786407766990291
+    },
+    {
+      "lag": 19,
+      "n": 506,
+      "hits": 99,
+      "rate": 0.1956521739130435
+    },
+    {
+      "lag": 20,
+      "n": 505,
+      "hits": 75,
+      "rate": 0.1485148514851485
+    },
+    {
+      "lag": 25,
+      "n": 500,
+      "hits": 16,
+      "rate": 0.032
+    },
+    {
+      "lag": 28,
+      "n": 497,
+      "hits": 104,
+      "rate": 0.20925553319919518
+    },
+    {
+      "lag": 29,
+      "n": 496,
+      "hits": 105,
+      "rate": 0.21169354838709678
+    },
+    {
+      "lag": 38,
+      "n": 487,
+      "hits": 68,
+      "rate": 0.13963039014373715
+    },
+    {
+      "lag": 39,
+      "n": 486,
+      "hits": 77,
+      "rate": 0.15843621399176955
+    },
+    {
+      "lag": 48,
+      "n": 477,
+      "hits": 85,
+      "rate": 0.17819706498951782
+    },
+    {
+      "lag": 49,
+      "n": 476,
+      "hits": 67,
+      "rate": 0.1407563025210084
+    }
+  ],
+  "offsets_2d": [
+    {
+      "dr": 0,
+      "dc": 1,
+      "n": 504,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "dr": 0,
+      "dc": 2,
+      "n": 483,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "dr": 0,
+      "dc": 3,
+      "n": 462,
+      "hits": 0,
+      "rate": 0.0
+    },
+    {
+      "dr": 1,
+      "dc": 0,
+      "n": 500,
+      "hits": 16,
+      "rate": 0.032
+    },
+    {
+      "dr": 1,
+      "dc": 1,
+      "n": 480,
+      "hits": 10,
+      "rate": 0.020833333333333332
+    },
+    {
+      "dr": 1,
+      "dc": 2,
+      "n": 460,
+      "hits": 52,
+      "rate": 0.11304347826086956
+    },
+    {
+      "dr": 1,
+      "dc": 3,
+      "n": 440,
+      "hits": 94,
+      "rate": 0.21363636363636362
+    },
+    {
+      "dr": 1,
+      "dc": 4,
+      "n": 420,
+      "hits": 88,
+      "rate": 0.20952380952380953
+    },
+    {
+      "dr": 1,
+      "dc": -3,
+      "n": 440,
+      "hits": 32,
+      "rate": 0.07272727272727272
+    },
+    {
+      "dr": 1,
+      "dc": -4,
+      "n": 420,
+      "hits": 60,
+      "rate": 0.14285714285714285
+    },
+    {
+      "dr": 2,
+      "dc": 0,
+      "n": 475,
+      "hits": 58,
+      "rate": 0.12210526315789473
+    },
+    {
+      "dr": 2,
+      "dc": 3,
+      "n": 418,
+      "hits": 45,
+      "rate": 0.1076555023923445
+    },
+    {
+      "dr": 2,
+      "dc": 4,
+      "n": 399,
+      "hits": 27,
+      "rate": 0.06766917293233082
+    }
+  ],
+  "geometric_identity": {
+    "claim": "For a 25-column row-major flatten, i+28 = 25(r+1)+(c+3) and i+29 = 25(r+1)+(c+4) when c+3 (resp. c+4) < 25.",
+    "lag28_equals_offset_1_3_when_no_wrap": true,
+    "lag29_equals_offset_1_4_when_no_wrap": true,
+    "boundary_crossings": {
+      "lag_28_cross_row": {
+        "when": "c >= 22 (c+3 >= 25)",
+        "count_of_sources": 57,
+        "note": "For those sources, i+28 lands on row r+2 (or later), not (r+1,c+3)."
+      },
+      "lag_29_cross_row": {
+        "when": "c >= 21 (c+4 >= 25)",
+        "count_of_sources": 76
+      }
+    },
+    "interpretation": "Geometric identity of index arithmetic. Not proof of a cipher step."
+  },
+  "null_models": {
+    "shuffle_rows_seed0": {
+      "linear": [
+        {
+          "lag": 28,
+          "n": 497,
+          "hits": 59,
+          "rate": 0.11871227364185111
+        },
+        {
+          "lag": 29,
+          "n": 496,
+          "hits": 56,
+          "rate": 0.11290322580645161
+        }
+      ],
+      "offsets": [
+        {
+          "dr": 1,
+          "dc": 3,
+          "n": 440,
+          "hits": 51,
+          "rate": 0.1159090909090909
+        },
+        {
+          "dr": 1,
+          "dc": 4,
+          "n": 420,
+          "hits": 49,
+          "rate": 0.11666666666666667
+        }
+      ]
+    },
+    "shuffle_cols_seed1": {
+      "linear": [
+        {
+          "lag": 28,
+          "n": 497,
+          "hits": 63,
+          "rate": 0.1267605633802817
+        },
+        {
+          "lag": 29,
+          "n": 496,
+          "hits": 54,
+          "rate": 0.10887096774193548
+        }
+      ],
+      "offsets": [
+        {
+          "dr": 1,
+          "dc": 3,
+          "n": 440,
+          "hits": 59,
+          "rate": 0.1340909090909091
+        },
+        {
+          "dr": 1,
+          "dc": 4,
+          "n": 420,
+          "hits": 45,
+          "rate": 0.10714285714285714
+        }
+      ]
+    },
+    "shuffle_within_rows_seed2": {
+      "linear": [
+        {
+          "lag": 28,
+          "n": 497,
+          "hits": 42,
+          "rate": 0.08450704225352113
+        },
+        {
+          "lag": 29,
+          "n": 496,
+          "hits": 53,
+          "rate": 0.10685483870967742
+        }
+      ],
+      "offsets": [
+        {
+          "dr": 1,
+          "dc": 3,
+          "n": 440,
+          "hits": 38,
+          "rate": 0.08636363636363636
+        },
+        {
+          "dr": 1,
+          "dc": 4,
+          "n": 420,
+          "hits": 45,
+          "rate": 0.10714285714285714
+        }
+      ]
+    },
+    "global_shuffle_seed3": {
+      "linear": [
+        {
+          "lag": 28,
+          "n": 497,
+          "hits": 46,
+          "rate": 0.0925553319919517
+        },
+        {
+          "lag": 29,
+          "n": 496,
+          "hits": 46,
+          "rate": 0.09274193548387097
+        }
+      ],
+      "offsets": [
+        {
+          "dr": 1,
+          "dc": 3,
+          "n": 440,
+          "hits": 40,
+          "rate": 0.09090909090909091
+        },
+        {
+          "dr": 1,
+          "dc": 4,
+          "n": 420,
+          "hits": 39,
+          "rate": 0.09285714285714286
+        }
+      ]
+    }
+  },
+  "alternate_representations_not_the_claimed_source": {
+    "letter_ORDER_index_row_major_525": {
+      "lag_28": {
+        "lag": 28,
+        "n": 497,
+        "hits": 0,
+        "rate": 0.0
+      },
+      "lag_29": {
+        "lag": 29,
+        "n": 496,
+        "hits": 0,
+        "rate": 0.0
+      },
+      "offset_1_3": {
+        "dr": 1,
+        "dc": 3,
+        "n": 440,
+        "hits": 0,
+        "rate": 0.0
+      },
+      "offset_1_4": {
+        "dr": 1,
+        "dc": 4,
+        "n": 420,
+        "hits": 0,
+        "rate": 0.0
+      }
+    },
+    "glyph_1050_digit_slots_only": {
+      "lag_28": {
+        "lag": 28,
+        "n": 511,
+        "hits": 15,
+        "rate": 0.029354207436399216
+      },
+      "lag_29": {
+        "lag": 29,
+        "n": 39,
+        "hits": 3,
+        "rate": 0.07692307692307693
+      },
+      "note": "Different representation; rates here are NOT the claimed lag-28/29 figure."
+    }
+  }
+}

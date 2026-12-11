@@ -993,3 +993,16 @@ Checked: each family gives 6 distinct column outputs, and the 5 families are pai
 
 ## 2026-12-11 — Full 2026-12-09 research note logged UNTESTED
 - Overwrote research/BaHeyDi_research_findings_and_clue_map.md with the complete user-supplied note (8 leads, 6 Kryo observations, clue-to-mechanism map, evidence labels, discriminating tests, limitations). Status: untested hypotheses only. No tests run. geometric_lag_relation.svg remains the companion schematic.
+
+## 2026-12-11 — Research documentation audit (no new solution attempts)
+
+Documentation / reproducibility pass only. No private keys, WIF, or candidates generated.
+
+- Restructured `research/BaHeyDi_research_findings_and_clue_map.md` into Verified / Sources / Hypotheses / Rejected.
+- Added `research/hypothesis_registry.md` (HYP-001…HYP-010) with cross-links into `GROK_EXPERT_STEP.md`.
+- Recalculated digit lag 28/29 and 2D (1,+3)/(1,+4) from canonical `grid_meta.json` via `research/scripts/compute_lag_stats.py` → `research/results/lag_stats.json`. Rates reproduce (~0.209 / ~0.212 linear; ~0.214 / ~0.210 2D). Representation fixed: 21×25 digit row-major. Boundary crossings documented. SVG updated as geometric interpretation, not cipher proof.
+- Verified colour canonicalisation: meta authoritative; stale bak has exactly 43 real disagreements; current `grid_colours.json` matches meta.
+- Verified mask `******9vw04********************9vw04` (36; offsets 6 & 31; gap 25) from author source file.
+- Verified letter cycle / helix / dimensions via `validate_grid.py`.
+- Kryo 42×21 and “53 digits” left unresolved (YouTube transcript fetch blocked here); canonical grid unchanged.
+- README research section + script entry points added.
