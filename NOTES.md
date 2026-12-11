@@ -1101,3 +1101,8 @@ Overlooked / under-logged (now in `clues/sources/`):
 - No new author-confirmed mechanism. Added HYP-020..023 (all HOLD/NO-GO) to `research/hypothesis_registry.md`.
 - Key synthesis: author's deliberate misspellings may be an OPERATION LEGEND — hint→hit=skip, brain→Brian=transposition, **shanks→Shanks = the long-missing CASE hint** (HYP-020). Multi-solver consensus "the numbers are the real key, letters are scaffold" (HYP-021). Rainbow-table = hash with the literal 0 in the pre-image plaintext, not the final WIF (HYP-023).
 - "Very close" lead = Ramorin (Jan 2025): transposed token 9V0W4 + 8-hex-twice (already 0 hits). Community negatives (kaban4s 6-tweet set, WiyahMar 30B brute, sajowl) reproduce our tested spaces — a raw contiguous-substring WIF read is almost certainly wrong.
+
+## AI consult round 1 — case rules (2026-12-11 Asia/Singapore)
+
+Fixed case layers R1–R4 (Claude keyed/REST, both-AIs colour, ChatGPT half-sequence, parity) over direct / mask / skip-29 / HYP-018 pipelines. **0 checksum-valid WIF, 0 address hits.** Report: `research/ai_consult_2026-12-11/round1_case_rules.md`. Registry HYP-024..027 rejected. Only R1/R2 are mask-anchor-consistent on V/W.
+

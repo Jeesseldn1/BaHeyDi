@@ -375,6 +375,62 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 
 ---
 
+
+## HYP-024 — Case layer: keyed block upper / alphabetical remainder lower (Claude)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-024 |
+| **Status** | **tested / rejected** (2026-12-11 round-1 AI consult) |
+| **Evidence** | Claude proposal; ORDER decomposition `K=ROBMJKHLXQNP` + `REST=ACDEFGISTUVWYZ` verified (`research/ai_consult_2026-12-11/round1_case_rules.md`). |
+| **Hypothesis** | Assign case by membership in the keyed block vs alphabetical remainder of ORDER (parameter-free). |
+| **Test** | `research/scripts/round1_case_rules.py` rule R1 (+ inverse). Pipelines: direct row-major, mask-focused, skip/stride item-29 family, HYP-018 cased walks. |
+| **Result** | Anchor-consistent (42/42 V/W lowercase). Mask36 dual-token windows: 0. Base58Check-valid WIF: 0. Address hits: 0. Inverse fails anchor (0/42). |
+| **Falsification met** | Yes under the stated extracts — case layer alone does not yield a checksum-valid WIF. |
+
+---
+
+## HYP-025 — Case layer: white→lower; blue/lavender/grey→upper (both AIs)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-025 |
+| **Status** | **tested / rejected** (2026-12-11 round-1 AI consult) |
+| **Evidence** | Proposed independently by Claude and ChatGPT; colour purity verified against `grid_meta.json` (O grey, M/G blue, N purple/lavender, else white/pink). |
+| **Hypothesis** | Letter case is the colour category of the letter glyph. |
+| **Test** | `round1_case_rules.py` rule R2; same pipelines as HYP-024. |
+| **Result** | Anchor-consistent (42/42). Mask36: 0. Checksum-valid WIF: 0. Address hits: 0. |
+| **Note** | Strongest *shared* AI proposal; still insufficient without a new selection/transposition step. |
+
+---
+
+## HYP-026 — Case layer: 525-cell half-sequence / 180° mirror (ChatGPT)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-026 |
+| **Status** | **tested / rejected** (2026-12-11 round-1 AI consult) |
+| **Evidence** | ChatGPT proposal: idx<262 upper, centre 262 upper, second half lower (and inverse). |
+| **Hypothesis** | Case from position in the row-major pair sequence (mirror/half). |
+| **Test** | `round1_case_rules.py` R3 / R3_inv; same pipelines. |
+| **Result** | Anchor-**inconsistent** (21/42 V/W lowercase in both orientations). Mask36: 0. Checksum-valid WIF: 0. Address hits: 0. |
+| **Falsification met** | Cannot produce lowercase `vw` for *all* V/W cells; reject as whole-grid case map. |
+
+---
+
+## HYP-027 — Case layer: lowercase iff (r+c) mod 2 == 1
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-027 |
+| **Status** | **tested / rejected** (2026-12-11 round-1 AI consult) |
+| **Evidence** | Geometric parity baseline. Related but distinct from already-tested *row* parity and *pink-digit* parity (`NOTES.md` / `pass_case_mask_motif.py`). Exact `(r+c) mod 2` letter-case was not an isolated registry entry before this run. |
+| **Hypothesis** | Checkerboard case on the 21×25 pair lattice. |
+| **Test** | `round1_case_rules.py` R4 / R4_inv; same pipelines. |
+| **Result** | Anchor-**inconsistent** (21/42). Mask36: 0. Checksum-valid WIF: 0. Address hits: 0. |
+
+---
 ## Changelog (append)
 
+- 2026-12-11: AI-consult round 1 case rules (Claude R1 keyed/REST; both-AIs R2 colour; ChatGPT R3 half-sequence; R4 parity). Script `research/scripts/round1_case_rules.py`; report `research/ai_consult_2026-12-11/round1_case_rules.md`. Added HYP-024..027 — all tested/rejected (0 checksum-valid WIF, 0 address hits). ORDER decomposition holds; colour pure-fn-of-letter holds; pink hue mean≈296° but ±0.8 envelope false. SOLUTION.txt untouched.
 - 2026-12-11: Full reply-section scan (249 non-author posts, 52 handles, Dec 2024→Dec 2026). Report `research/reply_section_scan_2026-12-11.md`. Added HYP-020 (misspelling operation legend — skip/transpose/recase; "shanks"→Shanks as the case hint), HYP-021 (numbers carry key), HYP-022 (transposed anchor 9v0w4), HYP-023 (rainbow-table = hash, 0 in pre-image). All HOLD/NO-GO — no EC sweep run (each is interpretive or an already-rejected family; usage gated). Verified `9vw04`/`9v0w4` have 0 contiguous grid occurrences. SOLUTION.txt untouched.
