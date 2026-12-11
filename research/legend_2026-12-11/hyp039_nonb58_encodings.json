@@ -1,0 +1,37 @@
+{
+  "hyp": "HYP-039",
+  "title": "Non-Base58 encodings (base36/62/hex/decimal/brainwallet) for mask & face-value grid reads",
+  "run_at": "2026-12-11T16:13:34+08:00",
+  "offline": true,
+  "self_test": {
+    "b36_planted_detected": true,
+    "bw_detected": true,
+    "mask_shaped_detect": true,
+    "mask_shaped_neg": true
+  },
+  "encodings": [
+    "B36",
+    "B62A",
+    "B62a",
+    "HEX",
+    "DEC",
+    "BW_sha256",
+    "BW_dsha"
+  ],
+  "note_36_base36_bits": "36 base36 chars ~= 186 bits; short encodings tested as high/low 256-bit pads",
+  "counts": {
+    "cand_strings": 8209,
+    "decode_ok": 34634,
+    "ec_unique": 59662,
+    "bw_keys": 46816,
+    "mask_shaped": 0,
+    "short_padded": 32220
+  },
+  "ec_unique": 59662,
+  "hits": 0,
+  "hit_tags": [],
+  "solution_file_nonempty": false,
+  "every36_windows_sampled": 3990,
+  "seconds": 2.8,
+  "verdict": "MISS"
+}

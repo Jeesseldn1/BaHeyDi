@@ -1142,3 +1142,8 @@ Multi-pair 2/3->1: 0 survivors. Full read: 0 token, 0 mask, 0 checksum-valid WIF
 Model digit(r,c)=(digit(r-1,c-off)+s)%10, off 3/4. Best shift = 0; followers 94/440 (off3) & 88/420 (off4) = 21% = A3 rates.
 Null (200 digit-shuffles): follower mean ~42, max ~59-68; 0/200 reach the real count -> structure is real & significant.
 Read exceptions (332-346) and followers (88-94) row-major+col-major, face-value & digit-only, vs mask/WIF/address/hash: 0 tokens, 0 mask, 0 valid WIF, 0 hits. Exceptions dense (NN 1.0), no plant shape. SOLUTION.txt absent.
+
+## 2026-12-11 — HYP-039: non-Base58 encodings (base36/62/hex/decimal/brainwallet) — MISS
+Script `research/scripts/hyp039_nonb58_encodings.py`, log `research/legend_2026-12-11/hyp039_nonb58_encodings.json`.
+Motivation: "0 appears as is" + solver1998 base36 joke. Decode face-value grid strings / mask fills as B36/B62/HEX/DEC and as sha256/dsha brainwallet; short encodings padded high/low to 256 bits.
+Coverage: 8,209 strings, 34,634 non-BW decodes, 59,662 unique EC, 46,816 BW keys; 0 mask-shaped face-value windows; **0 hits**. Self-test PASS. SOLUTION.txt absent. 2.8s.

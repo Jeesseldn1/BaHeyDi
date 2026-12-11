@@ -254,6 +254,20 @@ Do not assign numeric confidence percentages.
 
 ---
 
+## HYP-039 — Non-Base58 encodings (base36 / base62 / hex / decimal / brainwallet) for "0 appears as is"
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-039 |
+| **Status** | **tested / rejected** (`research/scripts/hyp039_nonb58_encodings.py`, log `research/legend_2026-12-11/hyp039_nonb58_encodings.json`) |
+| **Evidence** | Author: "0 appears as is" vs Base58 having no 0; solver1998 joke "maybe wif in base36" (2026-12-11). If the key is not Base58 WIF, a literal 0 can sit in the string. |
+| **Encodings** | B36 (0-9A-Z case-insensitive); B62A (0-9A-Za-z); B62a (0-9a-zA-Z); HEX (whole string or contiguous hex runs >=8); DEC (digits extracted); brainwallet sha256 / dsha of the string (also lower/upper). Short encodings (<256 bits) tested as high-pad and low-pad 32-byte keys; note: 36 base36 chars ~= 186 bits. |
+| **Candidates** | (a) mask-shaped 36-windows (token at offsets 6 and 31) and single-token-at-6 windows from face-value streams SG/SL/SD x RM/CM; (b) every 36-window of those streams (capped, sampled 3990); (c) all 21 row strings and 25 column strings (SG/SL/SD), full and truncated/padded to 36/50/51/52; literal mask filled with 0 or A; token; missing-letter string. Case variants as-is / lower / upper. |
+| **Result** | **MISS.** 8,209 candidate strings; 34,634 successful non-BW decodes; 59,662 unique EC checks; 46,816 brainwallet keys; **0 mask-shaped windows** in any face-value stream (consistent with HYP-035/037); 0 address hits. Self-test PASS (planted B36 key + brainwallet detected). SOLUTION.txt absent. Runtime 2.8s. |
+| **Interpretation** | Changing the alphabet of a face-value grid read does not yield the target. The "0 appears as is" tension with Base58 remains unresolved (HYP-008); base36/62 is not the fix under these reads. |
+
+---
+
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.
@@ -584,3 +598,5 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 - 2026-12-11: HYP-037 compaction/stride (864 legend/seam streams, face value): 0 anchors, partials at null level, 0 survivors. SOLUTION.txt absent.
 
 - 2026-12-11: HYP-038 digit-lattice exceptions/followers (off 3/4, shift 0, 200-shuffle null): lattice signal confirmed (94/88 followers vs null ~42, 0/200 reach real) but 0 tokens/mask/WIF/address from reading either class. SOLUTION.txt absent.
+
+- 2026-12-11: HYP-039 non-Base58 encodings (B36/B62/HEX/DEC/BW) over face-value streams + rows/cols + mask fills: 8.2k strings, 59.7k EC, 0 hits. SOLUTION.txt absent.
