@@ -430,7 +430,22 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 | **Result** | Anchor-**inconsistent** (21/42). Mask36: 0. Checksum-valid WIF: 0. Address hits: 0. |
 
 ---
+
+## HYP-028 — Dual mask anchors as same-column adjacent-row pair windows (gap 25)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-028 |
+| **Status** | **tested / rejected** (structural; 2026-12-11 AI-consult round 2) |
+| **Evidence** | ChatGPT: mask offsets 6 and 31 are 25 apart (= pairs/row) ⇒ under one-symbol-per-pair row-major reading the two `9vw04` tokens occupy columns `c..c+4` in rows `r` and `r+1`. Report `research/ai_consult_2026-12-11/round2_anchor_geometry.md`. |
+| **Hypothesis** | The grid face values (letter or digit per cell) can supply `9vw04` in both of two lag-25 windows under that geometry (exact, one adjacent transposition, or row-major wrap). |
+| **Test** | T1 same-column adjacent rows; T2 one shared adjacent transposition; T3 linear/torus `s` & `s+25` on 525-seq; T4 1050-glyph gap-25 (expected impossible). Null: 1000 random tokens. |
+| **Result** | T1 both=0, one=0 (no passing `(r,c)`). T2 both-any=0. T3 linear/torus both=0, one=0. T4 impossible (0). VW-aligned letter windows exist (20) but none have digits `9**04`. Uniform null degenerate (always 0); DLLDD same-shape null both-rows frac>0 = 0, one-row frac>0 = 0.001. |
+| **Falsification met** | Yes under face-value letter-or-digit supply. Gap-25 arithmetic stands; placement does not. |
+
+---
 ## Changelog (append)
 
+- 2026-12-11: AI-consult round 2 anchor geometry (ChatGPT gap-25 same-column dual windows). Report `research/ai_consult_2026-12-11/round2_anchor_geometry.md`. HYP-028 tested/rejected — T1/T2/T3 all 0 passing windows; T4 structurally impossible. SOLUTION.txt untouched.
 - 2026-12-11: AI-consult round 1 case rules (Claude R1 keyed/REST; both-AIs R2 colour; ChatGPT R3 half-sequence; R4 parity). Script `research/scripts/round1_case_rules.py`; report `research/ai_consult_2026-12-11/round1_case_rules.md`. Added HYP-024..027 — all tested/rejected (0 checksum-valid WIF, 0 address hits). ORDER decomposition holds; colour pure-fn-of-letter holds; pink hue mean≈296° but ±0.8 envelope false. SOLUTION.txt untouched.
 - 2026-12-11: Full reply-section scan (249 non-author posts, 52 handles, Dec 2024→Dec 2026). Report `research/reply_section_scan_2026-12-11.md`. Added HYP-020 (misspelling operation legend — skip/transpose/recase; "shanks"→Shanks as the case hint), HYP-021 (numbers carry key), HYP-022 (transposed anchor 9v0w4), HYP-023 (rainbow-table = hash, 0 in pre-image). All HOLD/NO-GO — no EC sweep run (each is interpretive or an already-rejected family; usage gated). Verified `9vw04`/`9v0w4` have 0 contiguous grid occurrences. SOLUTION.txt untouched.

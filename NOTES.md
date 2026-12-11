@@ -1106,3 +1106,6 @@ Overlooked / under-logged (now in `clues/sources/`):
 
 Fixed case layers R1–R4 (Claude keyed/REST, both-AIs colour, ChatGPT half-sequence, parity) over direct / mask / skip-29 / HYP-018 pipelines. **0 checksum-valid WIF, 0 address hits.** Report: `research/ai_consult_2026-12-11/round1_case_rules.md`. Registry HYP-024..027 rejected. Only R1/R2 are mask-anchor-consistent on V/W.
 
+## AI consult round 2 — anchor geometry (2026-12-11 Asia/Singapore)
+
+ChatGPT gap-25 dual-window claim under one-symbol-per-pair supply: **T1/T2/T3 all 0**; T4 impossible. Report `research/ai_consult_2026-12-11/round2_anchor_geometry.md`. HYP-028 rejected.
