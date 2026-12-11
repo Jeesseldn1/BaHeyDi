@@ -1,2 +1,0 @@
-import { a as dataset, c as getAuthor, d as requirePuzzle, f as requireSolver, g as stats, h as solvers, i as dataVersion, l as getSolver, m as selectPuzzles, n as authors, o as datasetCollections, p as resolveSolverKey, r as collectionSummaries, s as get, t as all, u as requireAuthor } from "./dataset2.mjs";
-export { all, authors, collectionSummaries, dataVersion, dataset, datasetCollections, get, getAuthor, getSolver, requireAuthor, requirePuzzle, requireSolver, resolveSolverKey, selectPuzzles, solvers, stats };

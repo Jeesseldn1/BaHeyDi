@@ -1,0 +1,84 @@
+{
+  "hyp": "HYP-010b",
+  "title": "Reverse rainbow-table lookup, MIXED distinct per-column reductions R1/R2/R3, grid-artifact starts",
+  "run_at": "2026-12-11T15:47:17+08:00",
+  "offline": true,
+  "self_test": {
+    "pass": true,
+    "planted_h_col2_detected": true,
+    "planted_x_col3_detected": true,
+    "planted_wif_detected": true,
+    "mask_match_pos": true,
+    "mask_match_neg": true,
+    "R2_is_rotate": true,
+    "R3_len52": true,
+    "neg_random_rejected": true,
+    "selftest_detections": 3
+  },
+  "reductions": {
+    "R1": "arith (int_BE(h)+k) mod n BE32",
+    "R2": "byte left-rotate by k",
+    "R3": "base58(h) 52-char window from k mod len -> WIF plaintext"
+  },
+  "orderings": {
+    "fwd": [
+      0,
+      1,
+      2
+    ],
+    "rev": [
+      2,
+      1,
+      0
+    ]
+  },
+  "n_starts": 124,
+  "start_names_sample": [
+    "ORDER",
+    "address",
+    "col0_digits",
+    "col0_letters",
+    "col10_digits",
+    "col10_letters",
+    "col11_digits",
+    "col11_letters",
+    "col12_digits",
+    "col12_letters",
+    "col13_digits",
+    "col13_letters",
+    "col14_digits",
+    "col14_letters",
+    "col15_digits",
+    "col15_letters",
+    "col16_digits",
+    "col16_letters",
+    "col17_digits",
+    "col17_letters"
+  ],
+  "hashes": [
+    "sha256",
+    "dsha256"
+  ],
+  "depth": 6,
+  "target_hashes": {
+    "HASH160": "1d370807509edbc004b999aad16f0665bc071e3f",
+    "sha256_pub": "b290490f3ef9642eb7e98c7bb6764294cfba306afe1400bcedb543eba9c211c3",
+    "sha256_h160": "c8caa13f851a67e224cf5ff382c73e836d7c3f1db58b010fe1c5ad15c5a3399f",
+    "dsha_pub": "b31da549f6716374d99143e0c9a1286741463e28e1777e37cdc8ec28e1c292fc",
+    "pub32": "9d7ce87733444acfde33960964344d8201d2d92ccdad0f5045e40fdcf963475b"
+  },
+  "n_reverse_walks": 120,
+  "n_table_hits": 0,
+  "n_regenerations": 0,
+  "mask_window_matches": 0,
+  "totals": {
+    "ec_unique": 14892,
+    "ec_raw": 15608,
+    "wif_checksum_checks": 1112,
+    "wif_checksum_valid": 0,
+    "hits": 0
+  },
+  "hit_tags": [],
+  "solution_file_nonempty": false,
+  "verdict": "MISS \u2014 reverse mixed-reduction lookup over grid artifacts produced 0 key/WIF matches"
+}

@@ -1109,3 +1109,14 @@ Fixed case layers R1–R4 (Claude keyed/REST, both-AIs colour, ChatGPT half-sequ
 ## AI consult round 2 — anchor geometry (2026-12-11 Asia/Singapore)
 
 ChatGPT gap-25 dual-window claim under one-symbol-per-pair supply: **T1/T2/T3 all 0**; T4 impossible. Report `research/ai_consult_2026-12-11/round2_anchor_geometry.md`. HYP-028 rejected.
+
+## 2026-12-11 — HYP-034: reverse rainbow lookup, MIXED distinct per-column reductions (TESTED empty)
+Script `tools/pass_hyp010b_reverse_mixed.py`, log `clues/pass_hyp010b_reverse_mixed.json`. Offline.
+New vs prior rainbow runs: (1) chain cycles 3 DISTINCT reductions per column R1 arith / R2 byte-rotate /
+R3 base58-WIF (the Dec-08 diagram's R1/R2/R3), not one family (item 34); (2) starts/endpoints = grid
+artifacts — 21 rows (letters+digits), 25 columns (letters+digits), per-row missing letters
+SIGFEDCAPNQXLHKJMBORZ, mask, token (HYP-010's X had none of these). Reverse lookup from 5 target hashes
+(HASH160, sha256(pub), sha256(h160), dsha(pub), pub x) across column positions p=1..6, endpoint table,
+regenerate on hit. Orderings fwd+rev, hashes SHA256/dSHA256, depth 6.
+Result: 124 starts, 120 reverse walks, 14,892 unique EC, 1,112 WIF checksum checks (0 valid), 0 endpoint
+hits, 0 mask-window matches, **0 hits**. Self-test PASS. SOLUTION.txt untouched. Runtime 0.7s.

@@ -179,6 +179,22 @@ Do not assign numeric confidence percentages.
 
 ---
 
+## HYP-034 — Reverse rainbow lookup, MIXED distinct per-column reductions, grid-artifact starts
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-034 |
+| **Status** | **tested / rejected** (`tools/pass_hyp010b_reverse_mixed.py`, log `clues/pass_hyp010b_reverse_mixed.json`) |
+| **Evidence** | 2026-12-08 @GemfinderOfX posted the standard Wikipedia rainbow-table diagram (3 chains, alternating H with THREE DISTINCT reductions R1/R2/R3) and replied "Rainbow table my friend". Prior item 34 (forward) used ONE reduction family per chain; HYP-010 (reverse) used artifact space X without grid rows/columns. |
+| **Hypothesis** | The intended reading is a reverse lookup whose chain cycles 3 genuinely distinct reductions per column (R1 arith, R2 byte-rotate, R3 base58/WIF), with starts/endpoints drawn from grid artifacts (21 rows, 25 columns, per-row missing letters SIGFEDCAPNQXLHKJMBORZ, mask, token). |
+| **Test** | R1=((int_BE(h)+k) mod n)BE32, R2=byte left-rotate by k, R3=base58(h) 52-char window from k mod len. Chain col k uses R_{(k-1)%3}; orderings fwd(R1R2R3)+rev(R3R2R1); hashes SHA256/dSHA256; depth 6. Starts = 124 grid artifacts. Reverse: for each target hash (HASH160, sha256(pub), sha256(h160), dsha(pub), pub x-coord) and column position p, candidate=R_p(H*), EC-check, walk to endpoint, look up endpoint table, regenerate on hit. Every reduced value WIF-checked (Base58Check) and matched vs mask ******9vw04********************9vw04. |
+| **Result** | **MISS.** 124 starts, 120 reverse walks, 14,892 unique EC checks, 1,112 WIF checksum checks (0 valid), 0 endpoint-table hits, 0 mask-window matches, 0 key/WIF hits. Self-test PASS (planted h/x/WIF at various columns all detected; mask pos/neg; reduction unit checks). SOLUTION.txt untouched. |
+| **Falsification** | Fully-specified reverse run with distinct reductions + grid starts returned 0 — done. |
+| **Prior work** | Forward distinct-R_i: item 34 (5adfbe7). Reverse over artifact X families A–E: HYP-010 (a487ac4). This adds mixed-R + grid-artifact starts, both previously untested. |
+| **Next action** | Do not re-run rainbow families with cosmetic parameter changes. Rainbow-table clue family is now broadly exhausted (forward single-R, reverse artifact-X, reverse mixed-R grid). |
+
+---
+
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.

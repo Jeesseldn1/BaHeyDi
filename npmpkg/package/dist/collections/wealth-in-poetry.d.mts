@@ -1,2 +1,0 @@
-import { n as wealthInPoetry, r as wealthInPoetryPuzzle, t as WealthInPoetryCollection } from "../_chunks/wealth-in-poetry.mjs";
-export { WealthInPoetryCollection, wealthInPoetry, wealthInPoetryPuzzle };
