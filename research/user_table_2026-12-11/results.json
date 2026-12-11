@@ -1,0 +1,24 @@
+{
+  "streams_total": 205,
+  "streams_with_token": [],
+  "wif_windows_checked": 0,
+  "ec_checked": 0,
+  "hits": [],
+  "control": {
+    "wif_len": 52,
+    "extracted": true,
+    "decoded": true,
+    "windows_found": 8
+  },
+  "token_streams_detail": [],
+  "mask_overlay_windows": 0,
+  "case_aware_token_streams": 0,
+  "targeted_9vw04_exact": 0,
+  "targeted_VW_windows": 20,
+  "strongest_partial": {
+    "where": "row8 LR, V,W adjacent",
+    "spells": "2vw04",
+    "digits_got": "2,0,4",
+    "note": "0 and 4 correct, leading digit 2 not 9; null-level (~0.02 exact expected)"
+  }
+}

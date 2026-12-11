@@ -611,3 +611,31 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 - 2026-12-11: HYP-038 digit-lattice exceptions/followers (off 3/4, shift 0, 200-shuffle null): lattice signal confirmed (94/88 followers vs null ~42, 0/200 reach real) but 0 tokens/mask/WIF/address from reading either class. SOLUTION.txt absent.
 
 - 2026-12-11: HYP-039 non-Base58 encodings (B36/B62/HEX/DEC/BW) over face-value streams + rows/cols + mask fills: 8.2k strings, 59.7k EC, 0 hits. SOLUTION.txt absent.
+
+---
+## HYP-041 — User's adjusted tables (2026-12-11): diagonal-SIGFED + mirror (p+r)mod26 sheet
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-041 |
+| **Status** | **tested / rejected** (2026-12-11) |
+| **Hypothesis** | The user's remapping geometry (26-col wrap-hole grid, slot k→col (k+r0)%26, hole (r0+25)%26; red anti-diagonal = OMITTED) is the missing cell→symbol definition. |
+| **Result** | Diagonal table = restatement of known OMITTED=ORDER[(25−r0)%26] (no new info). Mirror table = per-row right-rotation by r0 (verified cell-by-cell). Families A (3 hole rules × row/col/RL/26 diagonals), B (Vigenère p±r, r−p, p+2r, mirror), C (omitted-diagonal streams), D (digit lag (1,±3)/(1,±4)), E (mask overlay): **205 streams, 0 contain 9vw04 (case-insensitive), 0 WIF-shaped windows, 0 EC checks, 0 mask matches.** Control (planted WIF) extracted+decoded OK. Strongest partial: row 8 `2vw04` (null-level). |
+| **Blocker** | Streams are uppercase+digits; no rule assigns lowercase → token cannot form. Need author's case rule. |
+| **Script / report** | `research/user_table_2026-12-11/run_hyp041.py`, `REPORT.md`, `results.json` |
+
+- 2026-12-11: HYP-041 user's adjusted tables (diagonal SIGFED + mirror (p+r)mod26): 205 streams, 0 token, 0 WIF windows, 0 EC, control OK. Rejected; blocker = no case rule. SOLUTION.txt absent.
+
+---
+## HYP-042 — Grok Expert case rule (digit parity / (p+r) parity, hole = missing letter) on HYP-041 geometry
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-042 |
+| **Status** | **tested / rejected** (2026-12-11) |
+| **Hypothesis** | Case = parity of digit (even UPPER / odd lower), or of (p+r); hole reads as OMITTED[r0]; applied to original 25-col and (k+r0)%26 sheet. |
+| **Result** | 9 grids × 14 case rules × 4 O-maps × 11 emissions × all read orders = 320,320 streams (39,879 unique): **0 exact 9vw04, 0 normalized 9vwo4, 0 case-fold variants**, 0 token-window EC, 279,828 regex-window checks, 0 hits. Control round-trips. Fixed-r p-parity rules structurally cannot make lowercase v,w (adjacent p opposite parity). Digit parity can (rows 1,6,8,14); row 8 gives `…2vw04…` (4/5, null-level, leading digit 2 vs 9). |
+| **Correction** | HYP-041 sheet placement for r0≥2 was mis-rotated; HYP-042 uses exact (k+r0)%26. 041's conclusion unaffected (case-free streams). |
+| **Script / report** | `research/user_table_2026-12-11/run_hyp042.py`, `REPORT_hyp042.md`, `results_hyp042.json` |
+
+- 2026-12-11: HYP-042 case rule test: 320k streams, 0 exact 9vw04, best `2vw04` (row 8), control OK, SOLUTION.txt absent.
