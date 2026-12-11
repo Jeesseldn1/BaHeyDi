@@ -1,0 +1,967 @@
+{
+ "data": [
+  {
+   "conversation_id": "2131194763277942921",
+   "created_at": "2026-12-11T01:10:01.000Z",
+   "edit_history_tweet_ids": [
+    "2131194763277942921"
+   ],
+   "id": "2131194763277942921",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 95,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "21,000,001",
+   "url": "https://x.com/i/status/2131194763277942921"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2131084862018973697"
+    ]
+   },
+   "conversation_id": "2131084865080848834",
+   "created_at": "2026-12-10T17:53:20.000Z",
+   "edit_history_tweet_ids": [
+    "2131084865080848834"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/uUipIrvn40",
+      "end": 40,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2131084865080848834/photo/1",
+      "media_key": "3_2131084862018973697",
+      "start": 17,
+      "url": "https://t.co/uUipIrvn40"
+     }
+    ]
+   },
+   "id": "2131084865080848834",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 164,
+    "like_count": 4,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Art this is art. https://t.co/uUipIrvn40",
+   "url": "https://x.com/i/status/2131084865080848834"
+  },
+  {
+   "conversation_id": "2130716105316642937",
+   "created_at": "2026-12-09T17:28:00.000Z",
+   "edit_history_tweet_ids": [
+    "2130716105316642937"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Gem Finder's 9vw04 Puzzle description, solution and private key",
+      "display_url": "privatekeys.pw/puzzles/9vw04",
+      "end": 87,
+      "expanded_url": "https://privatekeys.pw/puzzles/9vw04",
+      "images": [
+       {
+        "height": 1224,
+        "url": "https://pbs.twimg.com/news_img/2130463526917750784/FKNyaywo?format=jpg&name=orig",
+        "width": 1155
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2130463526917750784/FKNyaywo?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 64,
+      "status": 200,
+      "title": "Gem Finder's 9vw04 Puzzle - Private Keys Directory",
+      "unwound_url": "https://privatekeys.pw/puzzles/9vw04",
+      "url": "https://t.co/pOOddxP64B"
+     }
+    ]
+   },
+   "id": "2130716105316642937",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 1363,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 1
+   },
+   "text": "This is a good starting place if you are attempting my puzzle!\n\nhttps://t.co/pOOddxP64B",
+   "url": "https://x.com/i/status/2130716105316642937"
+  },
+  {
+   "conversation_id": "2130683588765188429",
+   "created_at": "2026-12-09T15:18:48.000Z",
+   "edit_history_tweet_ids": [
+    "2130683588765188429"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/fabianosolana/\u2026",
+      "end": 44,
+      "expanded_url": "https://twitter.com/fabianosolana/status/2130645536331944150",
+      "start": 21,
+      "url": "https://t.co/0x9UG21Zfp"
+     }
+    ]
+   },
+   "id": "2130683588765188429",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 325,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130645536331944150",
+     "type": "quoted"
+    }
+   ],
+   "text": "Block 138,725 ifykyk https://t.co/0x9UG21Zfp",
+   "url": "https://x.com/i/status/2130683588765188429"
+  },
+  {
+   "conversation_id": "2130680002459099240",
+   "created_at": "2026-12-09T15:04:33.000Z",
+   "edit_history_tweet_ids": [
+    "2130680002459099240"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/bulltheoryio/s\u2026",
+      "end": 135,
+      "expanded_url": "https://twitter.com/bulltheoryio/status/2130629082840977891",
+      "start": 112,
+      "url": "https://t.co/BqpvTOawvv"
+     }
+    ]
+   },
+   "id": "2130680002459099240",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 200,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130629082840977891",
+     "type": "quoted"
+    }
+   ],
+   "text": "Won\u2019t happen in our lifetime or the next, by then Bitcoin will have been post-quantum for a while on top of it. https://t.co/BqpvTOawvv",
+   "url": "https://x.com/i/status/2130680002459099240"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2130433752803483648"
+    ]
+   },
+   "conversation_id": "2130433759522791891",
+   "created_at": "2026-12-08T22:46:04.000Z",
+   "edit_history_tweet_ids": [
+    "2130433759522791891"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/q7OXai7iX6",
+      "end": 23,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2130433759522791891/photo/1",
+      "media_key": "3_2130433752803483648",
+      "start": 0,
+      "url": "https://t.co/q7OXai7iX6"
+     }
+    ]
+   },
+   "id": "2130433759522791891",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 687,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 0
+   },
+   "text": "https://t.co/q7OXai7iX6",
+   "url": "https://x.com/i/status/2130433759522791891"
+  },
+  {
+   "conversation_id": "2130391382930112544",
+   "created_at": "2026-12-08T19:57:41.000Z",
+   "edit_history_tweet_ids": [
+    "2130391382930112544"
+   ],
+   "id": "2130391382930112544",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 854,
+    "like_count": 7,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 0
+   },
+   "text": "A few of you guys are making good headway on the puzzle!",
+   "url": "https://x.com/i/status/2130391382930112544"
+  },
+  {
+   "conversation_id": "2129362923269316615",
+   "created_at": "2026-12-05T23:50:57.000Z",
+   "edit_history_tweet_ids": [
+    "2129362923269316615"
+   ],
+   "id": "2129362923269316615",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 509,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "Bitcoin is under attack by so much misinformation currently. I remember going through this many times over, this time we have very aggressive buyers \u201csaylor\u201d etc who have lost their belief in the system. \n\nBitcoin never dies",
+   "url": "https://x.com/i/status/2129362923269316615"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2127289818061455360"
+    ]
+   },
+   "conversation_id": "2127289821093904490",
+   "created_at": "2026-11-30T06:33:11.000Z",
+   "edit_history_tweet_ids": [
+    "2127289821093904490"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/tk0tVcZk6G",
+      "end": 42,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2127289821093904490/photo/1",
+      "media_key": "3_2127289818061455360",
+      "start": 19,
+      "url": "https://t.co/tk0tVcZk6G"
+     },
+     {
+      "display_url": "x.com/howlingnein/st\u2026",
+      "end": 66,
+      "expanded_url": "https://twitter.com/howlingnein/status/2127222447250526623",
+      "start": 43,
+      "url": "https://t.co/sDrRpsu5jI"
+     }
+    ]
+   },
+   "id": "2127289821093904490",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 443,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2127222447250526623",
+     "type": "quoted"
+    }
+   ],
+   "text": "I\u2019m a dying breed\u2026 https://t.co/tk0tVcZk6G https://t.co/sDrRpsu5jI",
+   "url": "https://x.com/i/status/2127289821093904490"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2125092859632287745"
+    ]
+   },
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-24T05:03:15.000Z",
+   "edit_history_tweet_ids": [
+    "2125092863038124541"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/JMfUOl2OiX",
+      "end": 122,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2125092863038124541/photo/1",
+      "media_key": "3_2125092859632287745",
+      "start": 99,
+      "url": "https://t.co/JMfUOl2OiX"
+     }
+    ]
+   },
+   "id": "2125092863038124541",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2251,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 7,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Good luck to all of you still working on this. I\u2019ve seen a handful of you guys making some leeway. https://t.co/JMfUOl2OiX",
+   "url": "https://x.com/i/status/2125092863038124541"
+  },
+  {
+   "conversation_id": "2124659238173856128",
+   "created_at": "2026-11-23T00:20:11.000Z",
+   "edit_history_tweet_ids": [
+    "2124659238173856128"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/Jshock9nine/st\u2026",
+      "end": 66,
+      "expanded_url": "https://twitter.com/Jshock9nine/status/2124646608922959998",
+      "start": 43,
+      "url": "https://t.co/gkInVjNgxH"
+     }
+    ]
+   },
+   "id": "2124659238173856128",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 401,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2124646608922959998",
+     "type": "quoted"
+    }
+   ],
+   "text": "This little eel needs to lose his platform https://t.co/gkInVjNgxH",
+   "url": "https://x.com/i/status/2124659238173856128"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2123312034637131776"
+    ]
+   },
+   "conversation_id": "2123312130233676191",
+   "created_at": "2026-11-19T07:07:15.000Z",
+   "edit_history_tweet_ids": [
+    "2123312130233676191"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 33,
+      "id": "2070631956824698880",
+      "start": 21,
+      "username": "JensenHuang"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/q4YoQhdJXh",
+      "end": 57,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2123312130233676191/photo/1",
+      "media_key": "3_2123312034637131776",
+      "start": 34,
+      "url": "https://t.co/q4YoQhdJXh"
+     }
+    ]
+   },
+   "id": "2123312130233676191",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 354,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "I see you everywhere @JensenHuang https://t.co/q4YoQhdJXh",
+   "url": "https://x.com/i/status/2123312130233676191"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2084352432361086976"
+    ]
+   },
+   "conversation_id": "2084352435699745226",
+   "created_at": "2026-08-03T18:55:20.000Z",
+   "edit_history_tweet_ids": [
+    "2084352435699745226"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/0DUtpBkQat",
+      "end": 97,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2084352435699745226/photo/1",
+      "media_key": "3_2084352432361086976",
+      "start": 74,
+      "url": "https://t.co/0DUtpBkQat"
+     }
+    ]
+   },
+   "id": "2084352435699745226",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 447,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "No such thing as a coin that doesn\u2019t fuck thousands lmao. Fuck this space https://t.co/0DUtpBkQat",
+   "url": "https://x.com/i/status/2084352435699745226"
+  },
+  {
+   "conversation_id": "2083687162302939370",
+   "created_at": "2026-08-01T22:51:47.000Z",
+   "edit_history_tweet_ids": [
+    "2083687162302939370"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/blknoiz06/stat\u2026",
+      "end": 61,
+      "expanded_url": "https://twitter.com/blknoiz06/status/2083670167393865905",
+      "start": 38,
+      "url": "https://t.co/2Q0a8qN5KY"
+     }
+    ]
+   },
+   "id": "2083687162302939370",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 519,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2083670167393865905",
+     "type": "quoted"
+    }
+   ],
+   "text": "Another Cuck moment are we fr bro.... https://t.co/2Q0a8qN5KY",
+   "url": "https://x.com/i/status/2083687162302939370"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2078968377474002944"
+    ]
+   },
+   "conversation_id": "2078968383362769141",
+   "created_at": "2026-07-19T22:21:02.000Z",
+   "edit_history_tweet_ids": [
+    "2078968383362769141"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/aAdSHCByoT",
+      "end": 127,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2078968383362769141/photo/1",
+      "media_key": "3_2078968377474002944",
+      "start": 104,
+      "url": "https://t.co/aAdSHCByoT"
+     },
+     {
+      "display_url": "x.com/crypto_birb/st\u2026",
+      "end": 151,
+      "expanded_url": "https://twitter.com/crypto_birb/status/2078812103549587766",
+      "start": 128,
+      "url": "https://t.co/ZAWKDTYYqc"
+     }
+    ]
+   },
+   "id": "2078968383362769141",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 499,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2078812103549587766",
+     "type": "quoted"
+    }
+   ],
+   "text": "Went ahead and speed ran $120 \ud83d\ude2d I feel bad for all the people who thought they\u2019d make millions off this https://t.co/aAdSHCByoT https://t.co/ZAWKDTYYqc",
+   "url": "https://x.com/i/status/2078968383362769141"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2078897311200264193"
+    ]
+   },
+   "conversation_id": "2078897314794758447",
+   "created_at": "2026-07-19T17:38:38.000Z",
+   "edit_history_tweet_ids": [
+    "2078897314794758447"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 20,
+      "id": "973261472",
+      "start": 10,
+      "username": "blknoiz06"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/aGauBmZmyW",
+      "end": 90,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2078897314794758447/photo/1",
+      "media_key": "3_2078897311200264193",
+      "start": 67,
+      "url": "https://t.co/aGauBmZmyW"
+     }
+    ]
+   },
+   "id": "2078897314794758447",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 393,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Thank you @blknoiz06 for $0.84 \ud83e\udd29\ud83e\udd29 going to retire from this twin \ud83d\udcaf https://t.co/aGauBmZmyW",
+   "url": "https://x.com/i/status/2078897314794758447"
+  },
+  {
+   "conversation_id": "2077863481156739379",
+   "created_at": "2026-07-16T21:10:33.000Z",
+   "edit_history_tweet_ids": [
+    "2077863481156739379"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/blknoiz06/stat\u2026",
+      "end": 301,
+      "expanded_url": "https://twitter.com/blknoiz06/status/2077815810458870267",
+      "start": 278,
+      "url": "https://t.co/ZlWHOdvQvc"
+     }
+    ]
+   },
+   "id": "2077863481156739379",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 424,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2077815810458870267",
+     "type": "quoted"
+    }
+   ],
+   "text": "I feel like if you are the visionary of anything you should be the one making it happen. Not AI or hiring someone else to do it. Ansem is saying he\u2019s going to take it to billions and can\u2019t even write the fucking paper on it \ud83d\udc80\ud83d\ude2d tells you enough about how serious this is to him. https://t.co/ZlWHOdvQvc",
+   "url": "https://x.com/i/status/2077863481156739379"
+  },
+  {
+   "conversation_id": "2077832170585133065",
+   "created_at": "2026-07-16T19:06:08.000Z",
+   "edit_history_tweet_ids": [
+    "2077832170585133065"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/blknoiz06/stat\u2026",
+      "end": 57,
+      "expanded_url": "https://twitter.com/blknoiz06/status/2077708189194158371",
+      "start": 34,
+      "url": "https://t.co/2WfLoGGCzd"
+     }
+    ]
+   },
+   "id": "2077832170585133065",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 424,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2077708189194158371",
+     "type": "quoted"
+    }
+   ],
+   "text": "You scammed tf outta CT bruh \ud83e\udd26\u200d\u2642\ufe0f https://t.co/2WfLoGGCzd",
+   "url": "https://x.com/i/status/2077832170585133065"
+  },
+  {
+   "conversation_id": "2077464641215795679",
+   "created_at": "2026-07-15T18:45:42.000Z",
+   "edit_history_tweet_ids": [
+    "2077464641215795679"
+   ],
+   "id": "2077464641215795679",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 361,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 1
+   },
+   "text": "We let CT be ran by a bunch of scamming fucking idiots. \n\nEveryone deserves to lose by letting these worthless fucks run around unchecked.",
+   "url": "https://x.com/i/status/2077464641215795679"
+  },
+  {
+   "conversation_id": "2077227409917800714",
+   "created_at": "2026-07-15T03:03:02.000Z",
+   "edit_history_tweet_ids": [
+    "2077227409917800714"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/_TJRTrades/sta\u2026",
+      "end": 48,
+      "expanded_url": "https://twitter.com/_TJRTrades/status/2077172066185302450",
+      "start": 25,
+      "url": "https://t.co/2CXXCmcra7"
+     }
+    ]
+   },
+   "id": "2077227409917800714",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 402,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2077172066185302450",
+     "type": "quoted"
+    }
+   ],
+   "text": "TJR = The Jeeting Retard https://t.co/2CXXCmcra7",
+   "url": "https://x.com/i/status/2077227409917800714"
+  },
+  {
+   "conversation_id": "2076800291626967198",
+   "created_at": "2026-07-13T22:45:49.000Z",
+   "edit_history_tweet_ids": [
+    "2076800291626967198"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/eveningxbt/sta\u2026",
+      "end": 48,
+      "expanded_url": "https://twitter.com/eveningxbt/status/2076758211458462157",
+      "start": 25,
+      "url": "https://t.co/qO9yrLy9FC"
+     }
+    ]
+   },
+   "id": "2076800291626967198",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 399,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2076758211458462157",
+     "type": "quoted"
+    }
+   ],
+   "text": "This shit is hella gay \ud83d\ude2d https://t.co/qO9yrLy9FC",
+   "url": "https://x.com/i/status/2076800291626967198"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2076441599572344832"
+    ]
+   },
+   "conversation_id": "2076441602269286656",
+   "created_at": "2026-07-12T23:00:31.000Z",
+   "edit_history_tweet_ids": [
+    "2076441602269286656"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/i63N59SATQ",
+      "end": 23,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2076441602269286656/photo/1",
+      "media_key": "3_2076441599572344832",
+      "start": 0,
+      "url": "https://t.co/i63N59SATQ"
+     },
+     {
+      "display_url": "x.com/missoralways/s\u2026",
+      "end": 47,
+      "expanded_url": "https://twitter.com/missoralways/status/2076311962204676138",
+      "start": 24,
+      "url": "https://t.co/R42xSUeAt3"
+     }
+    ]
+   },
+   "id": "2076441602269286656",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 341,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2076311962204676138",
+     "type": "quoted"
+    }
+   ],
+   "text": "https://t.co/i63N59SATQ https://t.co/R42xSUeAt3",
+   "url": "https://x.com/i/status/2076441602269286656"
+  },
+  {
+   "conversation_id": "2076170909136900173",
+   "created_at": "2026-07-12T05:04:52.000Z",
+   "edit_history_tweet_ids": [
+    "2076170909136900173"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/jonkodoteth/st\u2026",
+      "end": 294,
+      "expanded_url": "https://twitter.com/jonkodoteth/status/2076103302165450924",
+      "start": 271,
+      "url": "https://t.co/2aFTSNB7v1"
+     }
+    ]
+   },
+   "id": "2076170909136900173",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 391,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2076103302165450924",
+     "type": "quoted"
+    }
+   ],
+   "text": "All Ansem related coins are dying or have died.\n\nTime to rotate to something new and with actual meme value not a coin being crimed by a shit ton of KOLS.\n\nInfluencer/creator coins die quickly, buy a legit meme with decent potential and wait it out good memes don\u2019t die. https://t.co/2aFTSNB7v1",
+   "url": "https://x.com/i/status/2076170909136900173"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2076169948117061632"
+    ]
+   },
+   "conversation_id": "2076169950788800993",
+   "created_at": "2026-07-12T05:01:04.000Z",
+   "edit_history_tweet_ids": [
+    "2076169950788800993"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Bm5YnZ188S",
+      "end": 75,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2076169950788800993/photo/1",
+      "media_key": "3_2076169948117061632",
+      "start": 52,
+      "url": "https://t.co/Bm5YnZ188S"
+     }
+    ]
+   },
+   "id": "2076169950788800993",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 315,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "solana:9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump https://t.co/Bm5YnZ188S",
+   "url": "https://x.com/i/status/2076169950788800993"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2076131004092407808"
+    ]
+   },
+   "conversation_id": "2076131010430083307",
+   "created_at": "2026-07-12T02:26:20.000Z",
+   "edit_history_tweet_ids": [
+    "2076131010430083307"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/WKqdjVESgH",
+      "end": 38,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2076131010430083307/photo/1",
+      "media_key": "16_2076131004092407808",
+      "start": 15,
+      "url": "https://t.co/WKqdjVESgH"
+     },
+     {
+      "display_url": "x.com/blknoiz06/stat\u2026",
+      "end": 62,
+      "expanded_url": "https://twitter.com/blknoiz06/status/2076129444297650450",
+      "start": 39,
+      "url": "https://t.co/LUvydYCPAk"
+     }
+    ]
+   },
+   "id": "2076131010430083307",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 328,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2076129444297650450",
+     "type": "quoted"
+    }
+   ],
+   "text": "Im on to you \ud83d\udc40 https://t.co/WKqdjVESgH https://t.co/LUvydYCPAk",
+   "url": "https://x.com/i/status/2076131010430083307"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_2131084862018973697",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZMiZBracAEVh1D.jpg"
+   },
+   {
+    "media_key": "3_2130433752803483648",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZDSNe1aoAAZnst.jpg"
+   },
+   {
+    "media_key": "3_2127289818061455360",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HYWm0ZPbwAAkMGd.jpg"
+   },
+   {
+    "media_key": "3_2125092859632287745",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HX3YslUaAAE5Viu.jpg"
+   },
+   {
+    "media_key": "3_2123312034637131776",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HXeFC7PbsAAW62F.png"
+   },
+   {
+    "media_key": "3_2084352432361086976",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HO0bfm2aoAA7czF.jpg"
+   },
+   {
+    "media_key": "3_2078968377474002944",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HNn6uXabsAAUg1S.jpg"
+   },
+   {
+    "media_key": "3_2078897311200264193",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HNm6Fw6bQAEYCnk.jpg"
+   },
+   {
+    "media_key": "3_2076441599572344832",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HNEAoiNagAA73aO.jpg"
+   },
+   {
+    "media_key": "3_2076169948117061632",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HNAJkVrb0AANtkc.jpg"
+   },
+   {
+    "media_key": "16_2076131004092407808",
+    "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HM_mJf4aYAASzBm.jpg",
+    "type": "animated_gif",
+    "variants": [
+     {
+      "bit_rate": 0,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/tweet_video/HM_mJf4aYAASzBm.mp4"
+     }
+    ]
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2131194763277942921",
+  "next_token": "7140dibdnow9c7btwoxiybuj737kfpdttzulhj5ptqibb",
+  "oldest_id": "2076131010430083307",
+  "result_count": 25
+ }
+}

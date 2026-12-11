@@ -1,0 +1,1323 @@
+{
+ "data": [
+  {
+   "conversation_id": "1875416046326444356",
+   "created_at": "2025-01-04T05:37:42.000Z",
+   "edit_history_tweet_ids": [
+    "1875416293987479784"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "3231657095",
+      "start": 0,
+      "username": "AnthonySabatini"
+     }
+    ]
+   },
+   "id": "1875416293987479784",
+   "in_reply_to_user_id": "3231657095",
+   "referenced_tweets": [
+    {
+     "id": "1875416046326444356",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@AnthonySabatini Always has been",
+   "url": "https://x.com/i/status/1875416293987479784"
+  },
+  {
+   "conversation_id": "1875416213540700168",
+   "created_at": "2025-01-04T05:37:23.000Z",
+   "edit_history_tweet_ids": [
+    "1875416213540700168"
+   ],
+   "id": "1875416213540700168",
+   "text": "Hope everyone had a great new year so far !",
+   "url": "https://x.com/i/status/1875416213540700168"
+  },
+  {
+   "conversation_id": "1875415756286091271",
+   "created_at": "2025-01-04T05:36:57.000Z",
+   "edit_history_tweet_ids": [
+    "1875416102748221844"
+   ],
+   "id": "1875416102748221844",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1875415756286091271",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat Using an unsuspecting person for your miss doings has got to be one of the lowest things you could do. Especially your own child\u2026",
+   "url": "https://x.com/i/status/1875416102748221844"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_1875415653936455680"
+    ],
+    "media_source_tweet_id": [
+     "1875415756286091271"
+    ]
+   },
+   "conversation_id": "1875416057315520844",
+   "created_at": "2025-01-04T05:36:46.000Z",
+   "edit_history_tweet_ids": [
+    "1875416057315520844"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ZTnXXcJWqD",
+      "end": 79,
+      "expanded_url": "https://x.com/hartgoat/status/1875415756286091271/video/1",
+      "media_key": "13_1875415653936455680",
+      "start": 56,
+      "url": "https://t.co/ZTnXXcJWqD"
+     }
+    ]
+   },
+   "id": "1875416057315520844",
+   "referenced_tweets": [
+    {
+     "id": "1875415756286091271",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @hartgoat: Not the best example to set for your kids https://t.co/ZTnXXcJWqD",
+   "url": "https://x.com/i/status/1875416057315520844"
+  },
+  {
+   "conversation_id": "1875412774756790368",
+   "created_at": "2025-01-04T05:25:26.000Z",
+   "edit_history_tweet_ids": [
+    "1875413205541122298"
+   ],
+   "id": "1875413205541122298",
+   "in_reply_to_user_id": "1374968033265864706",
+   "referenced_tweets": [
+    {
+     "id": "1875412774756790368",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@TaraBull808 It\u2019s anyone who is a minority look at the statistics it\u2019s in their blood",
+   "url": "https://x.com/i/status/1875413205541122298"
+  },
+  {
+   "conversation_id": "1875412934412923022",
+   "created_at": "2025-01-04T05:25:00.000Z",
+   "edit_history_tweet_ids": [
+    "1875413096128508026"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "592730371",
+      "start": 0,
+      "username": "JackPosobiec"
+     }
+    ]
+   },
+   "id": "1875413096128508026",
+   "in_reply_to_user_id": "592730371",
+   "referenced_tweets": [
+    {
+     "id": "1875412934412923022",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@JackPosobiec Some people are long overdue for it",
+   "url": "https://x.com/i/status/1875413096128508026"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-04T05:13:43.000Z",
+   "edit_history_tweet_ids": [
+    "1875410257754882121"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "56422883",
+      "start": 0,
+      "username": "Ramorin"
+     },
+     {
+      "end": 23,
+      "id": "1874621220358156289",
+      "start": 9,
+      "username": "world73413383"
+     }
+    ]
+   },
+   "id": "1875410257754882121",
+   "in_reply_to_user_id": "56422883",
+   "referenced_tweets": [
+    {
+     "id": "1874861562114249200",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Ramorin @world73413383 Remember everything and I mean everything. Every word is a clue sometimes you just need to look in the mirror",
+   "url": "https://x.com/i/status/1875410257754882121"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-04T05:13:17.000Z",
+   "edit_history_tweet_ids": [
+    "1875410147432132678"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "56422883",
+      "start": 0,
+      "username": "Ramorin"
+     },
+     {
+      "end": 23,
+      "id": "1874621220358156289",
+      "start": 9,
+      "username": "world73413383"
+     }
+    ]
+   },
+   "id": "1875410147432132678",
+   "in_reply_to_user_id": "56422883",
+   "referenced_tweets": [
+    {
+     "id": "1874861789537865860",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Ramorin @world73413383 Your getting very very close",
+   "url": "https://x.com/i/status/1875410147432132678"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_1875397091968647168"
+    ],
+    "media_source_tweet_id": [
+     "1875397416951927249"
+    ]
+   },
+   "conversation_id": "1875397764609433765",
+   "created_at": "2025-01-04T04:24:04.000Z",
+   "edit_history_tweet_ids": [
+    "1875397764609433765"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/fR3AX8A8ka",
+      "end": 87,
+      "expanded_url": "https://x.com/hartgoat/status/1875397416951927249/video/1",
+      "media_key": "13_1875397091968647168",
+      "start": 64,
+      "url": "https://t.co/fR3AX8A8ka"
+     }
+    ]
+   },
+   "id": "1875397764609433765",
+   "referenced_tweets": [
+    {
+     "id": "1875397416951927249",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @hartgoat: I can\u2019t tell if that\u2019s an old lady or a meth head https://t.co/fR3AX8A8ka",
+   "url": "https://x.com/i/status/1875397764609433765"
+  },
+  {
+   "conversation_id": "1875397416951927249",
+   "created_at": "2025-01-04T04:24:03.000Z",
+   "edit_history_tweet_ids": [
+    "1875397758334742753"
+   ],
+   "id": "1875397758334742753",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1875397416951927249",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat She honestly took that pepper spray a lot better than most \ud83d\ude02",
+   "url": "https://x.com/i/status/1875397758334742753"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1875396972443566081"
+    ]
+   },
+   "conversation_id": "1875396576107229456",
+   "created_at": "2025-01-04T04:20:56.000Z",
+   "edit_history_tweet_ids": [
+    "1875396975929298967"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "294293982",
+      "start": 0,
+      "username": "Rothmus"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/iEYc700bEQ",
+      "end": 32,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1875396975929298967/photo/1",
+      "media_key": "3_1875396972443566081",
+      "start": 9,
+      "url": "https://t.co/iEYc700bEQ"
+     }
+    ]
+   },
+   "id": "1875396975929298967",
+   "in_reply_to_user_id": "294293982",
+   "referenced_tweets": [
+    {
+     "id": "1875396576107229456",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Rothmus https://t.co/iEYc700bEQ",
+   "url": "https://x.com/i/status/1875396975929298967"
+  },
+  {
+   "conversation_id": "1875396637910065416",
+   "created_at": "2025-01-04T04:20:33.000Z",
+   "edit_history_tweet_ids": [
+    "1875396875958022595"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "357312062",
+      "start": 0,
+      "username": "Bitcoin"
+     }
+    ]
+   },
+   "id": "1875396875958022595",
+   "in_reply_to_user_id": "357312062",
+   "referenced_tweets": [
+    {
+     "id": "1875396637910065416",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Bitcoin 4 weeks we break 120k",
+   "url": "https://x.com/i/status/1875396875958022595"
+  },
+  {
+   "conversation_id": "1875395731864822221",
+   "created_at": "2025-01-04T04:17:15.000Z",
+   "edit_history_tweet_ids": [
+    "1875396049092931987"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "1698858846184501248",
+      "start": 0,
+      "username": "akafacehots"
+     }
+    ]
+   },
+   "id": "1875396049092931987",
+   "in_reply_to_user_id": "1446465174",
+   "referenced_tweets": [
+    {
+     "id": "1875395731864822221",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@akafacehots Yeah sure they are just destroying us",
+   "url": "https://x.com/i/status/1875396049092931987"
+  },
+  {
+   "conversation_id": "1875381700160848049",
+   "created_at": "2025-01-04T03:26:16.000Z",
+   "edit_history_tweet_ids": [
+    "1875383218670858312"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "220004867",
+      "start": 0,
+      "username": "flowzki"
+     },
+     {
+      "end": 17,
+      "id": "1389913567671975937",
+      "start": 9,
+      "username": "cb_doge"
+     }
+    ]
+   },
+   "id": "1875383218670858312",
+   "in_reply_to_user_id": "220004867",
+   "referenced_tweets": [
+    {
+     "id": "1875382953536319720",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@flowzki @cb_doge That\u2019s fair I got paid $79 for 2.8 million",
+   "url": "https://x.com/i/status/1875383218670858312"
+  },
+  {
+   "conversation_id": "1875381700160848049",
+   "created_at": "2025-01-04T03:23:24.000Z",
+   "edit_history_tweet_ids": [
+    "1875382494448775366"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "220004867",
+      "start": 0,
+      "username": "flowzki"
+     },
+     {
+      "end": 17,
+      "id": "1389913567671975937",
+      "start": 9,
+      "username": "cb_doge"
+     }
+    ]
+   },
+   "id": "1875382494448775366",
+   "in_reply_to_user_id": "220004867",
+   "referenced_tweets": [
+    {
+     "id": "1875382092206575806",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@flowzki @cb_doge That\u2019s exactly why it\u2019s one single post \ud83d\ude2d",
+   "url": "https://x.com/i/status/1875382494448775366"
+  },
+  {
+   "conversation_id": "1875205616027009360",
+   "created_at": "2025-01-03T15:41:20.000Z",
+   "edit_history_tweet_ids": [
+    "1875205815805837389"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1355721251180961792",
+      "start": 0,
+      "username": "GuntherEagleman"
+     }
+    ]
+   },
+   "id": "1875205815805837389",
+   "in_reply_to_user_id": "1355721251180961792",
+   "referenced_tweets": [
+    {
+     "id": "1875205616027009360",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GuntherEagleman Beyond overrated",
+   "url": "https://x.com/i/status/1875205815805837389"
+  },
+  {
+   "conversation_id": "1875064364664758674",
+   "created_at": "2025-01-03T06:19:49.000Z",
+   "edit_history_tweet_ids": [
+    "1875064503177802238"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1326229737551912960",
+      "start": 0,
+      "username": "libsoftiktok"
+     },
+     {
+      "end": 23,
+      "id": "14275290",
+      "start": 14,
+      "username": "Allstate"
+     }
+    ]
+   },
+   "id": "1875064503177802238",
+   "in_reply_to_user_id": "1326229737551912960",
+   "referenced_tweets": [
+    {
+     "id": "1875064364664758674",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@libsoftiktok @Allstate Diversity is destroying the west",
+   "url": "https://x.com/i/status/1875064503177802238"
+  },
+  {
+   "conversation_id": "1875050089305252190",
+   "created_at": "2025-01-03T05:22:48.000Z",
+   "edit_history_tweet_ids": [
+    "1875050157609558205"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "25073877",
+      "start": 0,
+      "username": "realDonaldTrump"
+     }
+    ]
+   },
+   "id": "1875050157609558205",
+   "in_reply_to_user_id": "25073877",
+   "referenced_tweets": [
+    {
+     "id": "1875050089305252190",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@realDonaldTrump Always has been",
+   "url": "https://x.com/i/status/1875050157609558205"
+  },
+  {
+   "conversation_id": "1874890957252079744",
+   "created_at": "2025-01-02T18:55:39.000Z",
+   "edit_history_tweet_ids": [
+    "1874892329947152798"
+   ],
+   "id": "1874892329947152798",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874890957252079744",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat Agreed just looks like a checked out person who doesn\u2019t need to be on the roads.",
+   "url": "https://x.com/i/status/1874892329947152798"
+  },
+  {
+   "conversation_id": "1874848078282609151",
+   "created_at": "2025-01-02T16:02:33.000Z",
+   "edit_history_tweet_ids": [
+    "1874848765422755994"
+   ],
+   "id": "1874848765422755994",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874848078282609151",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat There is definitely more to this.",
+   "url": "https://x.com/i/status/1874848765422755994"
+  },
+  {
+   "conversation_id": "1874669301913067957",
+   "created_at": "2025-01-02T04:09:57.000Z",
+   "edit_history_tweet_ids": [
+    "1874669435577115031"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "1552795969959636992",
+      "start": 0,
+      "username": "EndWokeness"
+     }
+    ]
+   },
+   "id": "1874669435577115031",
+   "in_reply_to_user_id": "1552795969959636992",
+   "referenced_tweets": [
+    {
+     "id": "1874669301913067957",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@EndWokeness Yeah we are under attack deport them all",
+   "url": "https://x.com/i/status/1874669435577115031"
+  },
+  {
+   "conversation_id": "1874668504835817491",
+   "created_at": "2025-01-02T04:06:55.000Z",
+   "edit_history_tweet_ids": [
+    "1874668672326996340"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "44196397",
+      "start": 0,
+      "username": "elonmusk"
+     }
+    ]
+   },
+   "id": "1874668672326996340",
+   "in_reply_to_user_id": "44196397",
+   "referenced_tweets": [
+    {
+     "id": "1874668504835817491",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@elonmusk That\u2019s not something you see every day",
+   "url": "https://x.com/i/status/1874668672326996340"
+  },
+  {
+   "conversation_id": "1874668094226108790",
+   "created_at": "2025-01-02T04:05:25.000Z",
+   "edit_history_tweet_ids": [
+    "1874668294403441131"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "1552795969959636992",
+      "start": 0,
+      "username": "EndWokeness"
+     }
+    ]
+   },
+   "id": "1874668294403441131",
+   "in_reply_to_user_id": "1552795969959636992",
+   "referenced_tweets": [
+    {
+     "id": "1874668094226108790",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@EndWokeness Yeah we are under attack\u2026",
+   "url": "https://x.com/i/status/1874668294403441131"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-02T01:44:46.000Z",
+   "edit_history_tweet_ids": [
+    "1874632897459871930"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1874621220358156289",
+      "start": 0,
+      "username": "world73413383"
+     }
+    ]
+   },
+   "id": "1874632897459871930",
+   "in_reply_to_user_id": "1874621220358156289",
+   "referenced_tweets": [
+    {
+     "id": "1874624419311812762",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@world73413383 All 5 of these numbers and letters appear 2 times in the private key example \n\n******9vw04********************9vw04\n\nGood luck",
+   "url": "https://x.com/i/status/1874632897459871930"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [1874621220358156289].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1874621220358156289",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874621220358156289"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1874861789537865860].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1874861789537865860",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874861789537865860"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1874668094226108790].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1874668094226108790",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874668094226108790"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1874624419311812762].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1874624419311812762",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1874624419311812762"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "13_1875415653936455680",
+    "type": "video"
+   },
+   {
+    "media_key": "13_1875397091968647168",
+    "type": "video"
+   },
+   {
+    "media_key": "3_1875396972443566081",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Gga_nDNXgAECQMO.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "conversation_id": "1875416046326444356",
+    "created_at": "2025-01-04T05:36:43.000Z",
+    "edit_history_tweet_ids": [
+     "1875416046326444356"
+    ],
+    "id": "1875416046326444356",
+    "text": "America is the greatest country in the history of the world"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_1875415653936455680"
+     ]
+    },
+    "conversation_id": "1875415756286091271",
+    "created_at": "2025-01-04T05:35:34.000Z",
+    "edit_history_tweet_ids": [
+     "1875415756286091271"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/ZTnXXcJWqD",
+       "end": 65,
+       "expanded_url": "https://x.com/hartgoat/status/1875415756286091271/video/1",
+       "media_key": "13_1875415653936455680",
+       "start": 42,
+       "url": "https://t.co/ZTnXXcJWqD"
+      }
+     ]
+    },
+    "id": "1875415756286091271",
+    "text": "Not the best example to set for your kids https://t.co/ZTnXXcJWqD"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1875412771137077248"
+     ]
+    },
+    "conversation_id": "1875412774756790368",
+    "created_at": "2025-01-04T05:23:43.000Z",
+    "edit_history_tweet_ids": [
+     "1875412774756790368"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/RadyLLR64f",
+       "end": 61,
+       "expanded_url": "https://x.com/TaraBull808/status/1875412774756790368/photo/1",
+       "media_key": "3_1875412771137077248",
+       "start": 38,
+       "url": "https://t.co/RadyLLR64f"
+      },
+      {
+       "display_url": "x.com/diana_murphy61\u2026",
+       "end": 85,
+       "expanded_url": "https://twitter.com/diana_murphy613/status/1875333234428670398",
+       "start": 62,
+       "url": "https://t.co/vYGHdbv2DL"
+      }
+     ]
+    },
+    "id": "1875412774756790368",
+    "referenced_tweets": [
+     {
+      "id": "1875333234428670398",
+      "type": "quoted"
+     }
+    ],
+    "text": "Is it the Indians or just Pakistanis? https://t.co/RadyLLR64f https://t.co/vYGHdbv2DL"
+   },
+   {
+    "conversation_id": "1875412934412923022",
+    "created_at": "2025-01-04T05:24:21.000Z",
+    "edit_history_tweet_ids": [
+     "1875412934412923022"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/CforCatholics/\u2026",
+       "end": 59,
+       "expanded_url": "https://twitter.com/CforCatholics/status/1875405847691706636",
+       "start": 36,
+       "url": "https://t.co/nxB0uxFTYx"
+      }
+     ]
+    },
+    "id": "1875412934412923022",
+    "referenced_tweets": [
+     {
+      "id": "1875405847691706636",
+      "type": "quoted"
+     }
+    ],
+    "text": "Archbishop Gustavo should step down https://t.co/nxB0uxFTYx"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-02T16:53:24.000Z",
+    "edit_history_tweet_ids": [
+     "1874861562114249200"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 30,
+       "id": "1874621220358156289",
+       "start": 16,
+       "username": "world73413383"
+      }
+     ]
+    },
+    "id": "1874861562114249200",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1874632897459871930",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs @world73413383 WIF means Wallet Import Format. Since you're saying private key i supose its the private key in hex not a wif right? i've found a pattern in hex but its 8 caracteres in total letter and number, and they repeat 2 times, any clue?"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_1875397091968647168"
+     ]
+    },
+    "conversation_id": "1875397416951927249",
+    "created_at": "2025-01-04T04:22:42.000Z",
+    "edit_history_tweet_ids": [
+     "1875397416951927249"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/fR3AX8A8ka",
+       "end": 73,
+       "expanded_url": "https://x.com/hartgoat/status/1875397416951927249/video/1",
+       "media_key": "13_1875397091968647168",
+       "start": 50,
+       "url": "https://t.co/fR3AX8A8ka"
+      }
+     ]
+    },
+    "id": "1875397416951927249",
+    "text": "I can\u2019t tell if that\u2019s an old lady or a meth head https://t.co/fR3AX8A8ka"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1875396573141573632"
+     ]
+    },
+    "conversation_id": "1875396576107229456",
+    "created_at": "2025-01-04T04:19:21.000Z",
+    "edit_history_tweet_ids": [
+     "1875396576107229456"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/m1FO0eVvAY",
+       "end": 25,
+       "expanded_url": "https://x.com/Rothmus/status/1875396576107229456/photo/1",
+       "media_key": "3_1875396573141573632",
+       "start": 2,
+       "url": "https://t.co/m1FO0eVvAY"
+      }
+     ]
+    },
+    "id": "1875396576107229456",
+    "text": "\ud83e\udee4 https://t.co/m1FO0eVvAY"
+   },
+   {
+    "conversation_id": "1875396637910065416",
+    "created_at": "2025-01-04T04:19:36.000Z",
+    "edit_history_tweet_ids": [
+     "1875396637910065416"
+    ],
+    "id": "1875396637910065416",
+    "text": "\u00a378,841.11"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "7_1874793257340649472"
+     ],
+     "media_source_tweet_id": [
+      "1874793284528148786"
+     ]
+    },
+    "conversation_id": "1875395731864822221",
+    "created_at": "2025-01-04T04:16:00.000Z",
+    "edit_history_tweet_ids": [
+     "1875395731864822221"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/OEeLHKFlzm",
+       "end": 75,
+       "expanded_url": "https://x.com/PicturesFoIder/status/1874793284528148786/video/1",
+       "media_key": "7_1874793257340649472",
+       "start": 52,
+       "url": "https://t.co/OEeLHKFlzm"
+      }
+     ]
+    },
+    "id": "1875395731864822221",
+    "text": "\"They're just trying to feed their families.\" - AOC\nhttps://t.co/OEeLHKFlzm"
+   },
+   {
+    "conversation_id": "1875381700160848049",
+    "created_at": "2025-01-04T03:25:13.000Z",
+    "edit_history_tweet_ids": [
+     "1875382953536319720"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 24,
+       "id": "1389913567671975937",
+       "start": 16,
+       "username": "cb_doge"
+      }
+     ]
+    },
+    "id": "1875382953536319720",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1875382494448775366",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs @cb_doge i had multiple posts that did well\u2026 and had lots of verified accounts in my mentions it\u2019s unfair and a rigged process\u2026 imagine having 11 million views in 7 days and getting paid $15 like slave .. LOL i ain\u2019t subscribing this is stuff no more"
+   },
+   {
+    "conversation_id": "1875381700160848049",
+    "created_at": "2025-01-04T03:21:48.000Z",
+    "edit_history_tweet_ids": [
+     "1875382092206575806"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 8,
+       "id": "1389913567671975937",
+       "start": 0,
+       "username": "cb_doge"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "x.com/flowzki/status\u2026",
+       "end": 89,
+       "expanded_url": "https://twitter.com/flowzki/status/1872656967950647365",
+       "start": 66,
+       "url": "https://t.co/CSh4mnnkzc"
+      }
+     ]
+    },
+    "id": "1875382092206575806",
+    "in_reply_to_user_id": "220004867",
+    "referenced_tweets": [
+     {
+      "id": "1872656967950647365",
+      "type": "quoted"
+     },
+     {
+      "id": "1875381956571230480",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@cb_doge imagine getting paid $15 after making a post like this \u2026 https://t.co/CSh4mnnkzc"
+   },
+   {
+    "conversation_id": "1875205616027009360",
+    "created_at": "2025-01-03T15:40:33.000Z",
+    "edit_history_tweet_ids": [
+     "1875205616027009360"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/IanJaeger29/st\u2026",
+       "end": 32,
+       "expanded_url": "https://twitter.com/IanJaeger29/status/1875205424988979202",
+       "start": 9,
+       "url": "https://t.co/TUAC1AJc5h"
+      }
+     ]
+    },
+    "id": "1875205616027009360",
+    "referenced_tweets": [
+     {
+      "id": "1875205424988979202",
+      "type": "quoted"
+     }
+    ],
+    "text": "I agree. https://t.co/TUAC1AJc5h"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1875064360416026624",
+      "3_1875064360420114432",
+      "3_1875064360411734016"
+     ]
+    },
+    "conversation_id": "1875064364664758674",
+    "created_at": "2025-01-03T06:19:16.000Z",
+    "edit_history_tweet_ids": [
+     "1875064364664758674",
+     "1875065573157069175"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "14275290",
+       "start": 1,
+       "username": "Allstate"
+      },
+      {
+       "end": 177,
+       "id": "14275290",
+       "start": 168,
+       "username": "Allstate"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/zmSQXQMm5w",
+       "end": 299,
+       "expanded_url": "https://x.com/libsoftiktok/status/1875064364664758674/photo/1",
+       "media_key": "3_1875064360416026624",
+       "start": 276,
+       "url": "https://t.co/zmSQXQMm5w"
+      },
+      {
+       "display_url": "pic.x.com/zmSQXQMm5w",
+       "end": 299,
+       "expanded_url": "https://x.com/libsoftiktok/status/1875064364664758674/photo/2",
+       "media_key": "3_1875064360420114432",
+       "start": 276,
+       "url": "https://t.co/zmSQXQMm5w"
+      },
+      {
+       "display_url": "pic.x.com/zmSQXQMm5w",
+       "end": 299,
+       "expanded_url": "https://x.com/libsoftiktok/status/1875064364664758674/photo/3",
+       "media_key": "3_1875064360411734016",
+       "start": 276,
+       "url": "https://t.co/zmSQXQMm5w"
+      },
+      {
+       "display_url": "x.com/libsoftiktok/s\u2026",
+       "end": 323,
+       "expanded_url": "https://twitter.com/libsoftiktok/status/1874954326420131862",
+       "start": 300,
+       "url": "https://t.co/0oFW8AYnob"
+      }
+     ]
+    },
+    "id": "1875064364664758674",
+    "note_tweet": {
+     "entities": {
+      "mentions": [
+       {
+        "end": 10,
+        "id": "14275290",
+        "start": 1,
+        "username": "Allstate"
+       },
+       {
+        "end": 177,
+        "id": "14275290",
+        "start": 168,
+        "username": "Allstate"
+       }
+      ]
+     },
+     "text": ".@Allstate says that diversity is a \u201ckey consideration\u201d for being on their board and they take race and gender into account, then boast about appointing Black women.\n\n.@Allstate discrimates against White people and men in their hiring and board nomination practices.\n\nThis is illegal."
+    },
+    "referenced_tweets": [
+     {
+      "id": "1874954326420131862",
+      "type": "quoted"
+     }
+    ],
+    "text": ".@Allstate says that diversity is a \u201ckey consideration\u201d for being on their board and they take race and gender into account, then boast about appointing Black women.\n\n.@Allstate discrimates against White people and men in their hiring and board nomination practices.\n\nThis is https://t.co/zmSQXQMm5w https://t.co/0oFW8AYnob"
+   },
+   {
+    "conversation_id": "1875050089305252190",
+    "created_at": "2025-01-03T05:22:32.000Z",
+    "edit_history_tweet_ids": [
+     "1875050089305252190"
+    ],
+    "id": "1875050089305252190",
+    "text": "TRUMP WAS RIGHT ABOUT EVERYTHING!"
+   },
+   {
+    "conversation_id": "1874890957252079744",
+    "created_at": "2025-01-02T18:50:12.000Z",
+    "edit_history_tweet_ids": [
+     "1874890957252079744"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/rawsalerts/sta\u2026",
+       "end": 57,
+       "expanded_url": "https://twitter.com/rawsalerts/status/1874885184216264773",
+       "start": 34,
+       "url": "https://t.co/Z1c1UcS2zx"
+      }
+     ]
+    },
+    "id": "1874890957252079744",
+    "referenced_tweets": [
+     {
+      "id": "1874885184216264773",
+      "type": "quoted"
+     }
+    ],
+    "text": "Looks more like an accident to me https://t.co/Z1c1UcS2zx"
+   },
+   {
+    "conversation_id": "1874848078282609151",
+    "created_at": "2025-01-02T15:59:49.000Z",
+    "edit_history_tweet_ids": [
+     "1874848078282609151"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/Breaking911/st\u2026",
+       "end": 82,
+       "expanded_url": "https://twitter.com/Breaking911/status/1874833865900265896",
+       "start": 59,
+       "url": "https://t.co/JlTFB8y642"
+      }
+     ]
+    },
+    "id": "1874848078282609151",
+    "referenced_tweets": [
+     {
+      "id": "1874833865900265896",
+      "type": "quoted"
+     }
+    ],
+    "text": "Is there something more here or is this just a coincidence https://t.co/JlTFB8y642"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_1874669231725309952"
+     ]
+    },
+    "conversation_id": "1874669301913067957",
+    "created_at": "2025-01-02T04:09:25.000Z",
+    "edit_history_tweet_ids": [
+     "1874669301913067957"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/6pw0IXVPqc",
+       "end": 110,
+       "expanded_url": "https://x.com/EndWokeness/status/1874669301913067957/video/1",
+       "media_key": "13_1874669231725309952",
+       "start": 87,
+       "url": "https://t.co/6pw0IXVPqc"
+      }
+     ]
+    },
+    "id": "1874669301913067957",
+    "text": "New York City (5th Avenue) just a few hours after a Jihadist kiIIed 15 in New Orleans: https://t.co/6pw0IXVPqc"
+   },
+   {
+    "conversation_id": "1874668504835817491",
+    "created_at": "2025-01-02T04:06:15.000Z",
+    "edit_history_tweet_ids": [
+     "1874668504835817491"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/visegrad24/sta\u2026",
+       "end": 27,
+       "expanded_url": "https://twitter.com/visegrad24/status/1874665831864668605",
+       "start": 4,
+       "url": "https://t.co/f7hrariCCL"
+      }
+     ]
+    },
+    "id": "1874668504835817491",
+    "referenced_tweets": [
+     {
+      "id": "1874665831864668605",
+      "type": "quoted"
+     }
+    ],
+    "text": "Wow https://t.co/f7hrariCCL"
+   }
+  ],
+  "users": [
+   {
+    "id": "3231657095",
+    "name": "Anthony Sabatini",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1983728786165088256/7ilTgTUT_normal.jpg",
+    "username": "AnthonySabatini",
+    "verified": false
+   },
+   {
+    "id": "717847958432124929",
+    "name": "Washingtons ghost",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2087329693418627073/WvgWHgFz_normal.jpg",
+    "username": "washghost1",
+    "verified": false
+   },
+   {
+    "id": "1374968033265864706",
+    "name": "TaraBull",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1575977223797952512/lDUcgkJy_normal.jpg",
+    "username": "TaraBull",
+    "verified": false
+   },
+   {
+    "id": "592730371",
+    "name": "Jack Posobiec",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2131080504933851136/7r9iwC9u_normal.jpg",
+    "username": "JackPosobiec",
+    "verified": false
+   },
+   {
+    "id": "56422883",
+    "name": "Ramon Amorim",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1307685302518132740/ZnGZ2ECv_normal.jpg",
+    "username": "Ramorin",
+    "verified": false
+   },
+   {
+    "id": "294293982",
+    "name": "Rothmus \ud83c\udff4",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1427434033290661891/hLTTZ5lt_normal.jpg",
+    "username": "Rothmus",
+    "verified": false
+   },
+   {
+    "id": "357312062",
+    "name": "Bitcoin",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/421692600446619648/dWAbC2wg_normal.jpeg",
+    "username": "Bitcoin",
+    "verified": false
+   },
+   {
+    "id": "1446465174",
+    "name": "aka",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1817037550311342080/Jgzezhg0_normal.jpg",
+    "username": "akafaceUS",
+    "verified": false
+   },
+   {
+    "id": "220004867",
+    "name": "\ufe46",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2011439962156388352/Ls-7_Vyr_normal.jpg",
+    "username": "flowzki",
+    "verified": false
+   },
+   {
+    "id": "1355721251180961792",
+    "name": "Gunther Eagleman\u2122",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1606836521784512512/Xb-_cXXi_normal.jpg",
+    "username": "GuntherEagleman",
+    "verified": false
+   },
+   {
+    "id": "1326229737551912960",
+    "name": "Libs of TikTok",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1489097242321428482/sQSUN_M6_normal.jpg",
+    "username": "libsoftiktok",
+    "verified": false
+   },
+   {
+    "id": "25073877",
+    "name": "Donald J. Trump",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/874276197357596672/kUuht00m_normal.jpg",
+    "username": "realDonaldTrump",
+    "verified": true
+   },
+   {
+    "id": "1552795969959636992",
+    "name": "End Wokeness",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1563691268793946117/OedvhFeS_normal.jpg",
+    "username": "EndWokeness",
+    "verified": false
+   },
+   {
+    "id": "44196397",
+    "name": "Elon Musk",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+    "username": "elonmusk",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1875416293987479784",
+  "next_token": "b26v89c19zqg8o3frr6sc78mu4a5u0jmxg4gsvty4wtj1",
+  "oldest_id": "1874632897459871930",
+  "result_count": 24
+ }
+}

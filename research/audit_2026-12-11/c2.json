@@ -1,0 +1,1407 @@
+{
+ "data": [
+  {
+   "author_id": "1510694316133523463",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T16:30:56.000Z",
+   "edit_history_tweet_ids": [
+    "2128165026955722817"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2128165026955722817",
+   "in_reply_to_user_id": "1478800308889395208",
+   "referenced_tweets": [
+    {
+     "id": "2125092863038124541",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Two quick questions (no hints needed):\n1) Is the picture the complete sequence \u2014 nothing cut off above or below?\n2) Was the wallet key made by a normal wallet app, or did you build it yourself from a phrase or sequence?",
+   "url": "https://x.com/vladimirenev77/status/2128165026955722817"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T15:36:41.000Z",
+   "edit_history_tweet_ids": [
+    "2128151374563033433"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "780184338",
+      "start": 0,
+      "username": "MihailVarich"
+     },
+     {
+      "end": 27,
+      "id": "1478800308889395208",
+      "start": 14,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2128151374563033433",
+   "in_reply_to_user_id": "780184338",
+   "referenced_tweets": [
+    {
+     "id": "2126002184924065920",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@MihailVarich @GemfinderOfX Could it be one of these? Before, I thought it was 0 (zero), and there's also hit &gt; hi[n]t, [s]hanks &gt; Shanks, a[n] imag[in]e, or a[n] imag[]e, Brian &gt; brain, [B]rian.",
+   "url": "https://x.com/nossAAposta/status/2128151374563033433"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:43:33.000Z",
+   "edit_history_tweet_ids": [
+    "2128002109656449318"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2128002109656449318",
+   "in_reply_to_user_id": "1478800308889395208",
+   "referenced_tweets": [
+    {
+     "id": "1878634169410203733",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX There is much more information here than there actually appears to be.",
+   "url": "https://x.com/nossAAposta/status/2128002109656449318"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:31:46.000Z",
+   "edit_history_tweet_ids": [
+    "2127999140969795616"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1840936960660996098",
+      "start": 0,
+      "username": "DeusRAonX"
+     }
+    ]
+   },
+   "id": "2127999140969795616",
+   "in_reply_to_user_id": "1840936960660996098",
+   "referenced_tweets": [
+    {
+     "id": "1969858019833098366",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@DeusRAonX (correct hidden column)\nSIGFEDCAPNQXLHKJMBORZYWVUT",
+   "url": "https://x.com/nossAAposta/status/2127999140969795616"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:25:59.000Z",
+   "edit_history_tweet_ids": [
+    "2127997687706345625"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1518987458637094917",
+      "start": 0,
+      "username": "BENSONMUNYIRI0"
+     }
+    ]
+   },
+   "id": "2127997687706345625",
+   "in_reply_to_user_id": "1518987458637094917",
+   "referenced_tweets": [
+    {
+     "id": "1986778793185247484",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@BENSONMUNYIRI0 WIF format is mixed (alphanumeric and case-sensitive).",
+   "url": "https://x.com/nossAAposta/status/2127997687706345625"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:22:28.000Z",
+   "edit_history_tweet_ids": [
+    "2127996800410034494"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "390560795",
+      "start": 0,
+      "username": "alopsantos"
+     }
+    ]
+   },
+   "id": "2127996800410034494",
+   "in_reply_to_user_id": "390560795",
+   "referenced_tweets": [
+    {
+     "id": "1876996980510970168",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@alopsantos Everyone's still working to solve it. I've been at it for a long time and I'm willing to keep going for as long as it takes\u2014I'm only stopping when I solve it or someone else does. There's no time limit on the challenge anyway.",
+   "url": "https://x.com/nossAAposta/status/2127996800410034494"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:19:08.000Z",
+   "edit_history_tweet_ids": [
+    "2127995963319234573"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1875587439030616064",
+      "start": 0,
+      "username": "Aureli0Sant0s"
+     },
+     {
+      "end": 26,
+      "id": "390560795",
+      "start": 15,
+      "username": "alopsantos"
+     }
+    ]
+   },
+   "id": "2127995963319234573",
+   "in_reply_to_user_id": "1875587439030616064",
+   "referenced_tweets": [
+    {
+     "id": "1877008078366818491",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Aureli0Sant0s @alopsantos That's just how it goes; with puzzles, it's all part of the game.",
+   "url": "https://x.com/nossAAposta/status/2127995963319234573"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:15:05.000Z",
+   "edit_history_tweet_ids": [
+    "2127994943213797881"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "1886627497132851200",
+      "start": 0,
+      "username": "ImZurGG"
+     }
+    ]
+   },
+   "id": "2127994943213797881",
+   "in_reply_to_user_id": "1886627497132851200",
+   "referenced_tweets": [
+    {
+     "id": "1886830544400327018",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@ImZurGG two",
+   "url": "https://x.com/nossAAposta/status/2127994943213797881"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:09:16.000Z",
+   "edit_history_tweet_ids": [
+    "2127993479070674968"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     },
+     {
+      "end": 24,
+      "id": "1877225640262553600",
+      "start": 14,
+      "username": "Iwant1BTC"
+     }
+    ]
+   },
+   "id": "2127993479070674968",
+   "in_reply_to_user_id": "1478800308889395208",
+   "referenced_tweets": [
+    {
+     "id": "1877378647050338548",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @Iwant1BTC Not literally?",
+   "url": "https://x.com/nossAAposta/status/2127993479070674968"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:05:36.000Z",
+   "edit_history_tweet_ids": [
+    "2127992559137951851"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1756355234673360896",
+      "start": 0,
+      "username": "solver1998"
+     },
+     {
+      "end": 25,
+      "id": "1478800308889395208",
+      "start": 12,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127992559137951851",
+   "in_reply_to_user_id": "1756355234673360896",
+   "referenced_tweets": [
+    {
+     "id": "2125085938686837111",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@solver1998 @GemfinderOfX Way longer than that \u2014 I alone have been at it for 5 years.",
+   "url": "https://x.com/nossAAposta/status/2127992559137951851"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:04:15.000Z",
+   "edit_history_tweet_ids": [
+    "2127992219483447328"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1714346480037679104",
+      "start": 0,
+      "username": "karljonson80084"
+     }
+    ]
+   },
+   "id": "2127992219483447328",
+   "in_reply_to_user_id": "1714346480037679104",
+   "referenced_tweets": [
+    {
+     "id": "1876208772303163870",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@karljonson80084 In theory, anything is possible; it's the hints that help rule out dozens of possibilities and lead us to the solution.",
+   "url": "https://x.com/nossAAposta/status/2127992219483447328"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:02:45.000Z",
+   "edit_history_tweet_ids": [
+    "2127991838237655547"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1283723865949179904",
+      "start": 0,
+      "username": "DarioEOV"
+     },
+     {
+      "end": 23,
+      "id": "1478800308889395208",
+      "start": 10,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127991838237655547",
+   "in_reply_to_user_id": "1283723865949179904",
+   "referenced_tweets": [
+    {
+     "id": "2125988367448100905",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@DarioEOV @GemfinderOfX I've been trying to solve this challenge for 5 years now.",
+   "url": "https://x.com/nossAAposta/status/2127991838237655547"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T05:01:25.000Z",
+   "edit_history_tweet_ids": [
+    "2127991503515681126"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1702503324346355712",
+      "start": 0,
+      "username": "SoftBooth"
+     }
+    ]
+   },
+   "id": "2127991503515681126",
+   "in_reply_to_user_id": "1702503324346355712",
+   "referenced_tweets": [
+    {
+     "id": "1887242174070464803",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@SoftBooth Maybe it's just an example though.\"",
+   "url": "https://x.com/nossAAposta/status/2127991503515681126"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2127989686136164352"
+    ]
+   },
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:56:15.000Z",
+   "edit_history_tweet_ids": [
+    "2127990206255026298"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1619442071059709952",
+      "start": 0,
+      "username": "Sayedevv"
+     },
+     {
+      "end": 23,
+      "id": "1478800308889395208",
+      "start": 10,
+      "username": "GemfinderOfX"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/HYOWvYV3XM",
+      "end": 119,
+      "expanded_url": "https://x.com/nossAAposta/status/2127990206255026298/photo/1",
+      "media_key": "3_2127989686136164352",
+      "start": 96,
+      "url": "https://t.co/HYOWvYV3XM"
+     }
+    ]
+   },
+   "id": "2127990206255026298",
+   "in_reply_to_user_id": "1619442071059709952",
+   "referenced_tweets": [
+    {
+     "id": "2102779336789250453",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Sayedevv @GemfinderOfX It would be really interesting if the creator revealed the limits here. https://t.co/HYOWvYV3XM",
+   "url": "https://x.com/nossAAposta/status/2127990206255026298"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:48:13.000Z",
+   "edit_history_tweet_ids": [
+    "2127988181408919662"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "2111017450338668544",
+      "start": 0,
+      "username": "kaban4s"
+     },
+     {
+      "end": 22,
+      "id": "1478800308889395208",
+      "start": 9,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127988181408919662",
+   "in_reply_to_user_id": "2111017450338668544",
+   "referenced_tweets": [
+    {
+     "id": "2113914502882246948",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@kaban4s @GemfinderOfX I've tried almost all of that too; out of those, Atbash is the only one I haven't tried yet.",
+   "url": "https://x.com/nossAAposta/status/2127988181408919662"
+  },
+  {
+   "author_id": "4063112181",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:45:39.000Z",
+   "edit_history_tweet_ids": [
+    "2127987536987554283"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127987536987554283",
+   "in_reply_to_user_id": "1478800308889395208",
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Could you give us one more meaningful hint without revealing the solution? Does the rainbow hint tell us WHAT to look for, or HOW to transform the information? And should we understand Shanks' hint before applying the rainbow hint, or the other way around?",
+   "url": "https://x.com/catbasAL/status/2127987536987554283"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:42:24.000Z",
+   "edit_history_tweet_ids": [
+    "2127986718364062176"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "49658151",
+      "start": 0,
+      "username": "bitpay01br"
+     },
+     {
+      "end": 25,
+      "id": "1478800308889395208",
+      "start": 12,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127986718364062176",
+   "in_reply_to_user_id": "49658151",
+   "referenced_tweets": [
+    {
+     "id": "2098227575441031404",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@bitpay01br @GemfinderOfX You don't need the quantum computer, look: Ayrton Senna defeated Ferrari with a McLaren.",
+   "url": "https://x.com/nossAAposta/status/2127986718364062176"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:33:09.000Z",
+   "edit_history_tweet_ids": [
+    "2127984391653896654"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "1789738350477230080",
+      "start": 0,
+      "username": "tiramasupan"
+     }
+    ]
+   },
+   "id": "2127984391653896654",
+   "in_reply_to_user_id": "1789738350477230080",
+   "referenced_tweets": [
+    {
+     "id": "2002918615759413550",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@tiramasupan GPT can't solve it without the right prompt; you have to understand the rainbow logic first.",
+   "url": "https://x.com/nossAAposta/status/2127984391653896654"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:30:43.000Z",
+   "edit_history_tweet_ids": [
+    "2127983776789918075"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "2111017450338668544",
+      "start": 0,
+      "username": "kaban4s"
+     },
+     {
+      "end": 22,
+      "id": "1478800308889395208",
+      "start": 9,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127983776789918075",
+   "in_reply_to_user_id": "2111017450338668544",
+   "referenced_tweets": [
+    {
+     "id": "2113914583161225400",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@kaban4s @GemfinderOfX 1) Grid.\n2) It is still a mystery.\n3) It is still a mystery.",
+   "url": "https://x.com/nossAAposta/status/2127983776789918075"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:26:10.000Z",
+   "edit_history_tweet_ids": [
+    "2127982634831667300"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "998051992034521088",
+      "start": 0,
+      "username": "chaviano_reyes"
+     }
+    ]
+   },
+   "id": "2127982634831667300",
+   "in_reply_to_user_id": "998051992034521088",
+   "referenced_tweets": [
+    {
+     "id": "1966252214063882365",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@chaviano_reyes I did that too.",
+   "url": "https://x.com/nossAAposta/status/2127982634831667300"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2127981388682903552"
+    ]
+   },
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:21:32.000Z",
+   "edit_history_tweet_ids": [
+    "2127981466659197314"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1756355234673360896",
+      "start": 0,
+      "username": "solver1998"
+     },
+     {
+      "end": 25,
+      "id": "1478800308889395208",
+      "start": 12,
+      "username": "GemfinderOfX"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/oD0k8walX6",
+      "end": 49,
+      "expanded_url": "https://x.com/nossAAposta/status/2127981466659197314/photo/1",
+      "media_key": "3_2127981388682903552",
+      "start": 26,
+      "url": "https://t.co/oD0k8walX6"
+     }
+    ]
+   },
+   "id": "2127981466659197314",
+   "in_reply_to_user_id": "1756355234673360896",
+   "referenced_tweets": [
+    {
+     "id": "2103404194921345390",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@solver1998 @GemfinderOfX https://t.co/oD0k8walX6",
+   "url": "https://x.com/nossAAposta/status/2127981466659197314"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:17:50.000Z",
+   "edit_history_tweet_ids": [
+    "2127980537726054728"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1965312832540684288",
+      "start": 0,
+      "username": "WiyahMar13946"
+     },
+     {
+      "end": 28,
+      "id": "1478800308889395208",
+      "start": 15,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127980537726054728",
+   "in_reply_to_user_id": "1965312832540684288",
+   "referenced_tweets": [
+    {
+     "id": "2033120950716350529",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@WiyahMar13946 @GemfinderOfX Maybe there's still a lot of information just meant to distract us: colors, alphabet, numbers, rows, columns, diagonals, skips, math, and there could even be inversion and geometry involved. Let's hope the creator rules out a few more things with new clues.",
+   "url": "https://x.com/nossAAposta/status/2127980537726054728"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:08:21.000Z",
+   "edit_history_tweet_ids": [
+    "2127978151468777627"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1965312832540684288",
+      "start": 0,
+      "username": "WiyahMar13946"
+     },
+     {
+      "end": 28,
+      "id": "1478800308889395208",
+      "start": 15,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127978151468777627",
+   "in_reply_to_user_id": "1965312832540684288",
+   "referenced_tweets": [
+    {
+     "id": "2033120950716350529",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@WiyahMar13946 @GemfinderOfX I've tried all of that too.",
+   "url": "https://x.com/nossAAposta/status/2127978151468777627"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-12-02T04:03:55.000Z",
+   "edit_history_tweet_ids": [
+    "2127977034450456945"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1756355234673360896",
+      "start": 0,
+      "username": "solver1998"
+     },
+     {
+      "end": 25,
+      "id": "1478800308889395208",
+      "start": 12,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2127977034450456945",
+   "in_reply_to_user_id": "1756355234673360896",
+   "referenced_tweets": [
+    {
+     "id": "2119659053286834196",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@solver1998 @GemfinderOfX Through the rainbow route, I still haven't been able to figure out the uppercase and lowercase logic, but it definitely exists at some point.",
+   "url": "https://x.com/nossAAposta/status/2127977034450456945"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_2127989686136164352",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HYgjWE_XUAAN9LN.jpg"
+   },
+   {
+    "media_key": "3_2127981388682903552",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HYgbzGkWQAAErt1.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2125092859632287745"
+     ]
+    },
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-24T05:03:15.000Z",
+    "edit_history_tweet_ids": [
+     "2125092863038124541"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/JMfUOl2OiX",
+       "end": 122,
+       "expanded_url": "https://x.com/GemfinderOfX/status/2125092863038124541/photo/1",
+       "media_key": "3_2125092859632287745",
+       "start": 99,
+       "url": "https://t.co/JMfUOl2OiX"
+      }
+     ]
+    },
+    "id": "2125092863038124541",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "Good luck to all of you still working on this. I\u2019ve seen a handful of you guys making some leeway. https://t.co/JMfUOl2OiX"
+   },
+   {
+    "author_id": "780184338",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-26T17:16:34.000Z",
+    "edit_history_tweet_ids": [
+     "2126002184924065920"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2126002184924065920",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "2125092863038124541",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Hash, Rainbow table and plate?\nWhat\u2019s most confusing so far is the intentional mistake, since it\u2019s unclear how significant it is - and, consequently, where it\u2019s located."
+   },
+   {
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-13T02:44:23.000Z",
+    "edit_history_tweet_ids": [
+     "1878634169410203733"
+    ],
+    "id": "1878634169410203733",
+    "in_reply_to_user_id": "1478800308889395208",
+    "note_tweet": {
+     "text": "Some additional hints for you guys. Yes it is a WIF and it may not seem possible but I can assure you that it is 100% possible. \n\nI don\u2019t like rainbows is a hit \n\nAnd another hit was a imagine of Daniel shanks the creator of \u201cbaby step giant step\u201d and trust me that\u2019s very important here"
+    },
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "Some additional hints for you guys. Yes it is a WIF and it may not seem possible but I can assure you that it is 100% possible. \n\nI don\u2019t like rainbows is a hit \n\nAnd another hit was a imagine of Daniel shanks the creator of \u201cbaby step giant step\u201d and trust me that\u2019s very"
+   },
+   {
+    "author_id": "1840936960660996098",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-09-21T20:15:24.000Z",
+    "edit_history_tweet_ids": [
+     "1969858019833098366"
+    ],
+    "id": "1969858019833098366",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@Graduallyp SIGFEDCAPNQXLHKJMBORZTUVWY\n\nThere's no way to go next with this. I'm stuck with this."
+   },
+   {
+    "author_id": "1518987458637094917",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-11-07T12:52:31.000Z",
+    "edit_history_tweet_ids": [
+     "1986778793185247484"
+    ],
+    "id": "1986778793185247484",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@Graduallyp i have been working on this for a month and i have question is the wif completely with capital letters or its mixed since the image is with small letters"
+   },
+   {
+    "author_id": "390560795",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-08T14:18:47.000Z",
+    "edit_history_tweet_ids": [
+     "1876996980510970168"
+    ],
+    "id": "1876996980510970168",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs N\u00e3o esquece de postar a solu\u00e7\u00e3o para o desafio acima quando o tempo acabar :)"
+   },
+   {
+    "author_id": "1875587439030616064",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-08T15:02:53.000Z",
+    "edit_history_tweet_ids": [
+     "1877008078366818491"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 11,
+       "id": "390560795",
+       "start": 0,
+       "username": "alopsantos"
+      }
+     ]
+    },
+    "id": "1877008078366818491",
+    "in_reply_to_user_id": "390560795",
+    "referenced_tweets": [
+     {
+      "id": "1876996980510970168",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@alopsantos @IrrationalLibs I doubt anyone will solve this without having any tips that make sense, they say they have a 9vw04 but the VW doesn't make sense, they say they don't like rainbows but the letters and numbers are confusing."
+   },
+   {
+    "author_id": "1886627497132851200",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-02-04T17:33:52.000Z",
+    "edit_history_tweet_ids": [
+     "1886830544400327018"
+    ],
+    "id": "1886830544400327018",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs I'm on it. But it's burning my mind."
+   },
+   {
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-09T15:35:24.000Z",
+    "edit_history_tweet_ids": [
+     "1877378647050338548"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "1877225640262553600",
+       "start": 0,
+       "username": "Iwant1BTC"
+      }
+     ]
+    },
+    "id": "1877378647050338548",
+    "in_reply_to_user_id": "1877225640262553600",
+    "referenced_tweets": [
+     {
+      "id": "1877226823299318004",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@Iwant1BTC Nope just your Brian and everything in the post"
+   },
+   {
+    "author_id": "1756355234673360896",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-24T04:35:44.000Z",
+    "edit_history_tweet_ids": [
+     "2125085938686837111"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2125085938686837111",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Can you release 4 first char private key? Let finish 2 years unsolved puzzle"
+   },
+   {
+    "author_id": "1714346480037679104",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-06T10:06:44.000Z",
+    "edit_history_tweet_ids": [
+     "1876208772303163870"
+    ],
+    "id": "1876208772303163870",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs Can a private key be of one color and not go beyond the boundaries of another?"
+   },
+   {
+    "author_id": "1283723865949179904",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-26T16:21:40.000Z",
+    "edit_history_tweet_ids": [
+     "2125988367448100905"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2125988367448100905",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Found this yesterday. Can't get it out of my head. I see rainbows and 9vw04 everywhere now. \ud83d\ude05 Great puzzle."
+   },
+   {
+    "author_id": "1702503324346355712",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-02-05T20:49:32.000Z",
+    "edit_history_tweet_ids": [
+     "1887242174070464803"
+    ],
+    "id": "1887242174070464803",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs The author says that \"9vw04\" is part of the Wif private key, however, this is not true, firstly that the Wif key does not have \"0\" zeros, the author is trying to appear, or else he speaks of the encrypted message key to decode the message containing the \"Wif private key\"."
+   },
+   {
+    "author_id": "1619442071059709952",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-09-23T15:17:16.000Z",
+    "edit_history_tweet_ids": [
+     "2102779336789250453"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2102779336789250453",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Is the whole grid in your picture? The bar at the bottom cuts through the last line. Does the text continue below it, or above the first line?"
+   },
+   {
+    "author_id": "2111017450338668544",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-10-24T08:44:26.000Z",
+    "edit_history_tweet_ids": [
+     "2113914502882246948"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2113914502882246948",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Ruled out, so \"look harder\" doesn't apply: every fixed skip over the 21x50 grid (all N, starts, wrap-around, all reading orders, mirrored) as WIF/hex/decimal, with case guesses; same skips on your post+hints; Atbash, Vigen\u00e8re, ROBMJKHLXQNP; base 10/16/36; hashes. No match. 2/6"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1870319686455283713"
+     ]
+    },
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-21T04:05:37.000Z",
+    "edit_history_tweet_ids": [
+     "1870319691295764655"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/ma1yVphKzN",
+       "end": 298,
+       "expanded_url": "https://x.com/IrrationalLibs/status/1870319691295764655/photo/1",
+       "media_key": "3_1870319686455283713",
+       "start": 275,
+       "url": "https://t.co/ma1yVphKzN"
+      }
+     ]
+    },
+    "id": "1870319691295764655",
+    "note_tweet": {
+     "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing proof of funds. 9vw04\n\nbc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+    },
+    "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing https://t.co/ma1yVphKzN"
+   },
+   {
+    "author_id": "49658151",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-09-11T01:50:11.000Z",
+    "edit_history_tweet_ids": [
+     "2098227575441031404"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2098227575441031404",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Quando tiver a gpu quantica eu volto."
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2002918575581917184"
+     ]
+    },
+    "author_id": "1789738350477230080",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-12-22T01:46:25.000Z",
+    "edit_history_tweet_ids": [
+     "2002918615759413550"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/1uw89qNuFt",
+       "end": 92,
+       "expanded_url": "https://x.com/tiramasupan/status/2002918615759413550/photo/1",
+       "media_key": "3_2002918575581917184",
+       "start": 69,
+       "url": "https://t.co/1uw89qNuFt"
+      }
+     ]
+    },
+    "id": "2002918615759413550",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@Graduallyp Your puzzle is fake : also chatgpt say it its impossible https://t.co/1uw89qNuFt"
+   },
+   {
+    "author_id": "2111017450338668544",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-10-24T08:44:45.000Z",
+    "edit_history_tweet_ids": [
+     "2113914583161225400"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2113914583161225400",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX 1) Is the key's info in the grid, in the post text, or both?\n2) March hint \"Every Nth character\u2026\": which sequence? Letters+digits, digits only, letters only, or the text?\n3) Grid letters follow a fixed order (T,U,V,W,Y,Z,R\u2026): do they carry data? 3/6"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1966252154391236608"
+     ]
+    },
+    "author_id": "998051992034521088",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-09-11T21:27:13.000Z",
+    "edit_history_tweet_ids": [
+     "1966252214063882365"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/HeekPOQzjS",
+       "end": 35,
+       "expanded_url": "https://x.com/chaviano_reyes/status/1966252214063882365/photo/1",
+       "media_key": "3_1966252154391236608",
+       "start": 12,
+       "url": "https://t.co/HeekPOQzjS"
+      }
+     ]
+    },
+    "id": "1966252214063882365",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@Graduallyp https://t.co/HeekPOQzjS"
+   },
+   {
+    "author_id": "1756355234673360896",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-09-25T08:40:14.000Z",
+    "edit_history_tweet_ids": [
+     "2103404194921345390"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      },
+      {
+       "end": 27,
+       "id": "1478800308889395208",
+       "start": 14,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2103404194921345390",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX @GemfinderOfX  does the number of jumps determine whether the character is uppercase or lowercase? then I want to make sure about \"9vw04\" whether the hint about the 5 characters is part of the private key and 2 times repeated, is the right official hint, because I can't find it."
+   },
+   {
+    "author_id": "1965312832540684288",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-03-15T09:59:42.000Z",
+    "edit_history_tweet_ids": [
+     "2033120950716350529"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2033120950716350529",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX I've tried hundreds of approaches so far:\n\n\u2022 Formula (57p+19d)%58 \u2713 proven V9\u2192v, W3\u2192w\n\u2022 Grey map selection\n\u2022 Vertical columns from the file\n\u2022 Skip cipher N=13\n\u2022 Hex A-F mapping\n\u2022 Diagonal reading\n\u2022 Mirror/reverse\n\u2022 MNG sequences\n\u2022 etc\n\u2022 result is still a big zero"
+   },
+   {
+    "author_id": "1756355234673360896",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-09T05:11:14.000Z",
+    "edit_history_tweet_ids": [
+     "2119659053286834196"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2119659053286834196",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Please answer just one question, is there a logic to identify lower and upper case?"
+   }
+  ],
+  "users": [
+   {
+    "id": "1510694316133523463",
+    "name": "Vladimir Enev",
+    "username": "vladimirenev77"
+   },
+   {
+    "id": "3432302308",
+    "name": "Nossa Aposta",
+    "username": "nossAAposta"
+   },
+   {
+    "id": "4063112181",
+    "name": "ThunderGod",
+    "username": "catbasAL"
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2128165026955722817",
+  "next_token": "b26v89c19zqg8o3juzoyakblqikqqdtaz9g4wnqrzstq5",
+  "oldest_id": "2127977034450456945",
+  "result_count": 24
+ }
+}

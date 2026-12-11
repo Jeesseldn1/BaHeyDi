@@ -1,0 +1,619 @@
+{
+ "data": [
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-03-01T02:33:16.000Z",
+   "edit_history_tweet_ids": [
+    "2027935170003931610"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1892625214145454080",
+      "start": 0,
+      "username": "canvitis"
+     }
+    ]
+   },
+   "id": "2027935170003931610",
+   "in_reply_to_user_id": "1892625214145454080",
+   "referenced_tweets": [
+    {
+     "id": "2027933832020631999",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@canvitis Okay you have been very persistent and I admire that I will reply with a clue for you!",
+   "url": "https://x.com/GemfinderOfX/status/2027935170003931610"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2022385671521079671",
+   "created_at": "2026-02-13T19:07:11.000Z",
+   "edit_history_tweet_ids": [
+    "2022387091565613567"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1892625214145454080",
+      "start": 0,
+      "username": "canvitis"
+     },
+     {
+      "end": 17,
+      "id": "1622588070246641666",
+      "start": 10,
+      "username": "AFpost"
+     }
+    ]
+   },
+   "id": "2022387091565613567",
+   "in_reply_to_user_id": "1892625214145454080",
+   "referenced_tweets": [
+    {
+     "id": "2022386533576462772",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@canvitis @AFpost The Bitcoin is still there. All the clues are too. Grind",
+   "url": "https://x.com/GemfinderOfX/status/2022387091565613567"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2022128781973148120",
+   "created_at": "2026-02-13T02:00:45.000Z",
+   "edit_history_tweet_ids": [
+    "2022128781973148120"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "1379053041995890695",
+      "start": 0,
+      "username": "phantom"
+     }
+    ]
+   },
+   "id": "2022128781973148120",
+   "in_reply_to_user_id": "1379053041995890695",
+   "text": "@phantom I want to shit post and get paid. I'm 67% jewish does that help?",
+   "url": "https://x.com/GemfinderOfX/status/2022128781973148120"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021827663070216649",
+   "created_at": "2026-02-12T06:04:13.000Z",
+   "edit_history_tweet_ids": [
+    "2021827663070216649"
+   ],
+   "id": "2021827663070216649",
+   "text": "I just managed to brute force a bitcoin private key\u2026\n\nI will provide proof later in a much longer thread. \n\nI wish I was kidding but I\u2019m not, I did not know this was possible",
+   "url": "https://x.com/GemfinderOfX/status/2021827663070216649"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021783922401857536"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021783925937607128",
+   "created_at": "2026-02-12T03:10:25.000Z",
+   "edit_history_tweet_ids": [
+    "2021783925937607128"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 32,
+      "start": 25,
+      "tag": "soluna"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/B9X8dUBslQ",
+      "end": 56,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021783925937607128/photo/1",
+      "media_key": "3_2021783922401857536",
+      "start": 33,
+      "url": "https://t.co/B9X8dUBslQ"
+     }
+    ]
+   },
+   "id": "2021783925937607128",
+   "text": "Back to the grind people $soluna https://t.co/B9X8dUBslQ",
+   "url": "https://x.com/GemfinderOfX/status/2021783925937607128"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021657185764466688"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021657188763414678",
+   "created_at": "2026-02-11T18:46:49.000Z",
+   "edit_history_tweet_ids": [
+    "2021657188763414678"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 4,
+      "start": 0,
+      "tag": "BIG"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/j7XWrwHwlv",
+      "end": 77,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021657188763414678/photo/1",
+      "media_key": "3_2021657185764466688",
+      "start": 54,
+      "url": "https://t.co/j7XWrwHwlv"
+     }
+    ]
+   },
+   "id": "2021657188763414678",
+   "text": "$BIG you might just be the gem people are looking for https://t.co/j7XWrwHwlv",
+   "url": "https://x.com/GemfinderOfX/status/2021657188763414678"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021620111296356352"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021620117948490088",
+   "created_at": "2026-02-11T16:19:30.000Z",
+   "edit_history_tweet_ids": [
+    "2021620117948490088"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/taTeEhO3QJ",
+      "end": 45,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021620117948490088/photo/1",
+      "media_key": "3_2021620111296356352",
+      "start": 22,
+      "url": "https://t.co/taTeEhO3QJ"
+     }
+    ]
+   },
+   "id": "2021620117948490088",
+   "text": "Definitely a gem boys https://t.co/taTeEhO3QJ",
+   "url": "https://x.com/GemfinderOfX/status/2021620117948490088"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021616756071264727",
+   "created_at": "2026-02-11T16:06:09.000Z",
+   "edit_history_tweet_ids": [
+    "2021616756071264727"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 70,
+      "start": 63,
+      "tag": "soluna"
+     },
+     {
+      "end": 269,
+      "start": 262,
+      "tag": "soluna"
+     }
+    ]
+   },
+   "id": "2021616756071264727",
+   "note_tweet": {
+    "entities": {
+     "cashtags": [
+      {
+       "end": 70,
+       "start": 63,
+       "tag": "soluna"
+      },
+      {
+       "end": 269,
+       "start": 262,
+       "tag": "soluna"
+      },
+      {
+       "end": 307,
+       "start": 300,
+       "tag": "soluna"
+      }
+     ]
+    },
+    "text": "I made this post at 890k MC with 2,800 holders. Now look at us $soluna \ud83d\udc8e\n\nThe next billion-dollar meme coin\n\nIt won\u2019t be a dog.\n\nIt won\u2019t be a cat.\n\nAnd it definitely won\u2019t be some rinsed-out emoji you\u2019ve seen 100 times.\n\nIt\u2019ll be something different.\n\nIt\u2019ll be $soluna \n\nWhy ? Well it\u2019s simple it\u2019s $soluna \n\n2qT8JVotQ2C1gKbqpuqNatkpSBWxiKHbXkCyTqH9pump"
+   },
+   "text": "I made this post at 890k MC with 2,800 holders. Now look at us $soluna \ud83d\udc8e\n\nThe next billion-dollar meme coin\n\nIt won\u2019t be a dog.\n\nIt won\u2019t be a cat.\n\nAnd it definitely won\u2019t be some rinsed-out emoji you\u2019ve seen 100 times.\n\nIt\u2019ll be something different.\n\nIt\u2019ll be $soluna \n\nWhy ?",
+   "url": "https://x.com/GemfinderOfX/status/2021616756071264727"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021479335165899218",
+   "created_at": "2026-02-11T07:00:05.000Z",
+   "edit_history_tweet_ids": [
+    "2021479335165899218"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/binance_intern\u2026",
+      "end": 143,
+      "expanded_url": "https://twitter.com/binance_intern/status/2021464217409421793",
+      "start": 120,
+      "url": "https://t.co/Ll7WXK1fKY"
+     }
+    ]
+   },
+   "id": "2021479335165899218",
+   "referenced_tweets": [
+    {
+     "id": "2021464217409421793",
+     "type": "quoted"
+    }
+   ],
+   "text": "It\u2019s funny seeing companies post shit like this, while actively ruining peoples lives and destroying them financially \ud83d\ude2d https://t.co/Ll7WXK1fKY",
+   "url": "https://x.com/GemfinderOfX/status/2021479335165899218"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021475966850404352"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021475971334013178",
+   "created_at": "2026-02-11T06:46:43.000Z",
+   "edit_history_tweet_ids": [
+    "2021475971334013178"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 34,
+      "start": 30,
+      "tag": "btc"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 171,
+      "id": "23756134",
+      "start": 161,
+      "username": "BlackRock"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/wfyJ2zyXiJ",
+      "end": 205,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021475971334013178/photo/1",
+      "media_key": "3_2021475966850404352",
+      "start": 182,
+      "url": "https://t.co/wfyJ2zyXiJ"
+     }
+    ]
+   },
+   "id": "2021475971334013178",
+   "text": "Who else misses the days when $btc wasn\u2019t heavily manipulated by governments/corps \n\nSatoshi is probably rolling in his grave with what has come of his vision.\n\n@BlackRock fuck you. https://t.co/wfyJ2zyXiJ",
+   "url": "https://x.com/GemfinderOfX/status/2021475971334013178"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021475026978099201"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021475031172387077",
+   "created_at": "2026-02-11T06:42:59.000Z",
+   "edit_history_tweet_ids": [
+    "2021475031172387077"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 63,
+      "start": 56,
+      "tag": "soluna"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/zIwWjPKyzm",
+      "end": 157,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021475031172387077/photo/1",
+      "media_key": "3_2021475026978099201",
+      "start": 134,
+      "url": "https://t.co/zIwWjPKyzm"
+     }
+    ]
+   },
+   "id": "2021475031172387077",
+   "text": "Gn you amazing people, keep building and keep grinding, $soluna has the potential to melt faces. \n\nRemember this is a certified GEM \ud83d\udc8e https://t.co/zIwWjPKyzm",
+   "url": "https://x.com/GemfinderOfX/status/2021475031172387077"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021472456305934341"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021472459787206890",
+   "created_at": "2026-02-11T06:32:46.000Z",
+   "edit_history_tweet_ids": [
+    "2021472459787206890"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 104,
+      "start": 97,
+      "tag": "soluna"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/KHYcjazsy4",
+      "end": 128,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021472459787206890/photo/1",
+      "media_key": "3_2021472456305934341",
+      "start": 105,
+      "url": "https://t.co/KHYcjazsy4"
+     }
+    ]
+   },
+   "id": "2021472459787206890",
+   "text": "The narrative is strong the community is strong the chart is strong\ud83d\udc8e absolute fucking gem people $soluna https://t.co/KHYcjazsy4",
+   "url": "https://x.com/GemfinderOfX/status/2021472459787206890"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021458738176196608"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021458741288370435",
+   "created_at": "2026-02-11T05:38:15.000Z",
+   "edit_history_tweet_ids": [
+    "2021458741288370435"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 72,
+      "start": 65,
+      "tag": "soluna"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/EQApMYbFNf",
+      "end": 96,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021458741288370435/photo/1",
+      "media_key": "3_2021458738176196608",
+      "start": 73,
+      "url": "https://t.co/EQApMYbFNf"
+     }
+    ]
+   },
+   "id": "2021458741288370435",
+   "text": "It\u2019s not very often you find a Gem\ud83d\udc8e in a market full of shitters $soluna https://t.co/EQApMYbFNf",
+   "url": "https://x.com/GemfinderOfX/status/2021458741288370435"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021445776094920704"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021445817157156978",
+   "created_at": "2026-02-11T04:46:54.000Z",
+   "edit_history_tweet_ids": [
+    "2021445778833801676",
+    "2021445817157156978"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 7,
+      "start": 0,
+      "tag": "soluna"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/c5kY93lCil",
+      "end": 68,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021445817157156978/photo/1",
+      "media_key": "3_2021445776094920704",
+      "start": 45,
+      "url": "https://t.co/c5kY93lCil"
+     }
+    ]
+   },
+   "id": "2021445817157156978",
+   "text": "$soluna is definitely a gem will be watching https://t.co/c5kY93lCil",
+   "url": "https://x.com/GemfinderOfX/status/2021445817157156978"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2021445776094920704"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021445778833801676",
+   "created_at": "2026-02-11T04:46:44.000Z",
+   "edit_history_tweet_ids": [
+    "2021445778833801676",
+    "2021445817157156978"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 3,
+      "start": 0,
+      "tag": "so"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/mxr5iR6NYv",
+      "end": 69,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2021445778833801676/photo/1",
+      "media_key": "3_2021445776094920704",
+      "start": 46,
+      "url": "https://t.co/mxr5iR6NYv"
+     }
+    ]
+   },
+   "id": "2021445778833801676",
+   "text": "$so Luna is definitely a gem will be watching https://t.co/mxr5iR6NYv",
+   "url": "https://x.com/GemfinderOfX/status/2021445778833801676"
+  }
+ ],
+ "includes": {
+  "tweets": [
+   {
+    "author_id": "1892625214145454080",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-03-01T02:27:57.000Z",
+    "edit_history_tweet_ids": [
+     "2027933832020631999"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2027933832020631999",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Decrypting your genius is the real challenge here. Give us a sign! Challenge 9vw04"
+   },
+   {
+    "author_id": "1892625214145454080",
+    "conversation_id": "2022385671521079671",
+    "created_at": "2026-02-13T19:04:58.000Z",
+    "edit_history_tweet_ids": [
+     "2022386533576462772"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      },
+      {
+       "end": 21,
+       "id": "1622588070246641666",
+       "start": 14,
+       "username": "AFpost"
+      }
+     ]
+    },
+    "id": "2022386533576462772",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "2022385793655091535",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX @AFpost 9 months later..."
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2020701454185717760"
+     ]
+    },
+    "author_id": "1454876004279848966",
+    "conversation_id": "2021464217409421793",
+    "created_at": "2026-02-11T06:00:01.000Z",
+    "edit_history_tweet_ids": [
+     "2021464217409421793"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/P6w33EhzKv",
+       "end": 81,
+       "expanded_url": "https://x.com/Binance_intern/status/2021464217409421793/photo/1",
+       "media_key": "3_2020701454185717760",
+       "start": 58,
+       "url": "https://t.co/P6w33EhzKv"
+      }
+     ]
+    },
+    "id": "2021464217409421793",
+    "text": "Knock knock\u2026 got lost in your timeline. Can I get a like? https://t.co/P6w33EhzKv"
+   }
+  ],
+  "users": [
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129362204160122880/oEaWMDYr_normal.jpg",
+    "username": "GemfinderOfX",
+    "verified": false
+   },
+   {
+    "id": "1892625214145454080",
+    "name": "Kilidius",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1951458472903712769/v1849Fit_normal.jpg",
+    "username": "canvitis",
+    "verified": false
+   },
+   {
+    "id": "1379053041995890695",
+    "name": "Phantom",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1973036509449121792/ePaMAzyA_normal.jpg",
+    "username": "phantom",
+    "verified": true
+   },
+   {
+    "id": "1454876004279848966",
+    "name": "Binance Intern",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1875165103793840128/rHoUcrN0_normal.jpg",
+    "username": "Binance_intern",
+    "verified": true
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2027935170003931610",
+  "next_token": "b26v89c19zqg8o3jueehfjh79jg26c1orp4sqkc8u7ofx",
+  "oldest_id": "2021445778833801676",
+  "result_count": 15
+ }
+}

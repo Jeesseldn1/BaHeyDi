@@ -1,0 +1,74 @@
+{
+ "data": [
+  {
+   "author_id": "1478800308889395208",
+   "created_at": "2026-02-12T06:38:14.000Z",
+   "edit_history_tweet_ids": [
+    "2021836224923902202"
+   ],
+   "id": "2021836224923902202",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 171,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2021784968368681158",
+     "type": "quoted"
+    }
+   ],
+   "text": "Called this coin at 80K MC if you looking for more calls like this join my community you won\u2019t regret it \ud83d\udc8e https://t.co/7sxoHg9FbT",
+   "url": "https://x.com/GemfinderOfX/status/2021836224923902202"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "created_at": "2026-02-12T06:04:13.000Z",
+   "edit_history_tweet_ids": [
+    "2021827663070216649"
+   ],
+   "id": "2021827663070216649",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 240,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "I just managed to brute force a bitcoin private key\u2026\n\nI will provide proof later in a much longer thread. \n\nI wish I was kidding but I\u2019m not, I did not know this was possible",
+   "url": "https://x.com/GemfinderOfX/status/2021827663070216649"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [2021784968368681158].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2021784968368681158",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2021784968368681158"
+  }
+ ],
+ "includes": {
+  "users": [
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129362204160122880/oEaWMDYr_normal.jpg",
+    "username": "GemfinderOfX",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2021836224923902202",
+  "next_token": "b26v89c19zqg8o3jueehfpwkzt4apysj3tip7eif90gal",
+  "oldest_id": "2021827663070216649",
+  "result_count": 2
+ }
+}

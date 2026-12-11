@@ -1,0 +1,1138 @@
+{
+ "data": [
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-01T21:55:12.000Z",
+   "edit_history_tweet_ids": [
+    "1874575124634214830"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1866280893209362432",
+      "start": 0,
+      "username": "AbadomTio"
+     }
+    ]
+   },
+   "id": "1874575124634214830",
+   "in_reply_to_user_id": "1866280893209362432",
+   "referenced_tweets": [
+    {
+     "id": "1873472134531657868",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@AbadomTio All the clues are in the post\u2026 you just aren\u2019t looking hard enough.",
+   "url": "https://x.com/i/status/1874575124634214830"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-01T21:55:07.000Z",
+   "edit_history_tweet_ids": [
+    "1874575103230652759"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1706167039985950720",
+      "start": 0,
+      "username": "onyxdeveloper"
+     }
+    ]
+   },
+   "id": "1874575103230652759",
+   "in_reply_to_user_id": "1706167039985950720",
+   "referenced_tweets": [
+    {
+     "id": "1874123080173572393",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@onyxdeveloper All the clues are in the post\u2026 you just aren\u2019t looking hard enough.",
+   "url": "https://x.com/i/status/1874575103230652759"
+  },
+  {
+   "conversation_id": "1874573872043045290",
+   "created_at": "2025-01-01T21:50:13.000Z",
+   "edit_history_tweet_ids": [
+    "1874573872043045290"
+   ],
+   "id": "1874573872043045290",
+   "text": "\ud83d\udea8\ud83d\udea8 Breaking: Large explosion heard in New Orleans.",
+   "url": "https://x.com/i/status/1874573872043045290"
+  },
+  {
+   "conversation_id": "1874573603888640329",
+   "created_at": "2025-01-01T21:49:30.000Z",
+   "edit_history_tweet_ids": [
+    "1874573689511125372"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "763094579491008512",
+      "start": 0,
+      "username": "EricLDaugh"
+     }
+    ]
+   },
+   "id": "1874573689511125372",
+   "in_reply_to_user_id": "763094579491008512",
+   "referenced_tweets": [
+    {
+     "id": "1874573603888640329",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@EricLDaugh I will be attending this one !",
+   "url": "https://x.com/i/status/1874573689511125372"
+  },
+  {
+   "conversation_id": "1874571772663595017",
+   "created_at": "2025-01-01T21:42:39.000Z",
+   "edit_history_tweet_ids": [
+    "1874571967736721715"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "763094579491008512",
+      "start": 0,
+      "username": "EricLDaugh"
+     }
+    ]
+   },
+   "id": "1874571967736721715",
+   "in_reply_to_user_id": "763094579491008512",
+   "referenced_tweets": [
+    {
+     "id": "1874571772663595017",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@EricLDaugh The left doesn\u2019t have sense of people or love. It\u2019s so incredibly sad to see",
+   "url": "https://x.com/i/status/1874571967736721715"
+  },
+  {
+   "conversation_id": "1874571456866353243",
+   "created_at": "2025-01-01T21:41:09.000Z",
+   "edit_history_tweet_ids": [
+    "1874571588965953688"
+   ],
+   "id": "1874571588965953688",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874571456866353243",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat That\u2019s so scary to watch. Man why can\u2019t people just not be so fucked up",
+   "url": "https://x.com/i/status/1874571588965953688"
+  },
+  {
+   "conversation_id": "1874571545743614007",
+   "created_at": "2025-01-01T21:40:59.000Z",
+   "edit_history_tweet_ids": [
+    "1874571545743614007"
+   ],
+   "id": "1874571545743614007",
+   "referenced_tweets": [
+    {
+     "id": "1874571456866353243",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @hartgoat: Looks like they took precautions by blocking off the road but he went right up on the sidewalk",
+   "url": "https://x.com/i/status/1874571545743614007"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1874565192517816320"
+    ],
+    "media_source_tweet_id": [
+     "1874565197559677390"
+    ]
+   },
+   "conversation_id": "1874570552565964905",
+   "created_at": "2025-01-01T21:37:02.000Z",
+   "edit_history_tweet_ids": [
+    "1874570552565964905"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/jMcwgEJjJD",
+      "end": 99,
+      "expanded_url": "https://x.com/hartgoat/status/1874565197559677390/photo/1",
+      "media_key": "3_1874565192517816320",
+      "start": 76,
+      "url": "https://t.co/jMcwgEJjJD"
+     }
+    ]
+   },
+   "id": "1874570552565964905",
+   "referenced_tweets": [
+    {
+     "id": "1874565197559677390",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @hartgoat: The feds will probably still deny what this attack really was https://t.co/jMcwgEJjJD",
+   "url": "https://x.com/i/status/1874570552565964905"
+  },
+  {
+   "conversation_id": "1874559776996409405",
+   "created_at": "2025-01-01T21:36:49.000Z",
+   "edit_history_tweet_ids": [
+    "1874570499742896356"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 22,
+      "id": "1552795969959636992",
+      "start": 10,
+      "username": "EndWokeness"
+     }
+    ]
+   },
+   "id": "1874570499742896356",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874570427345031584",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat @EndWokeness Oh definitely",
+   "url": "https://x.com/i/status/1874570499742896356"
+  },
+  {
+   "conversation_id": "1874565197559677390",
+   "created_at": "2025-01-01T21:28:21.000Z",
+   "edit_history_tweet_ids": [
+    "1874568367627288886"
+   ],
+   "id": "1874568367627288886",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874565197559677390",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat Of course they will they hate us",
+   "url": "https://x.com/i/status/1874568367627288886"
+  },
+  {
+   "conversation_id": "1874567183742935330",
+   "created_at": "2025-01-01T21:24:46.000Z",
+   "edit_history_tweet_ids": [
+    "1874567467516960885"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "15212187",
+      "start": 0,
+      "username": "bennyjohnson"
+     }
+    ]
+   },
+   "id": "1874567467516960885",
+   "in_reply_to_user_id": "15212187",
+   "referenced_tweets": [
+    {
+     "id": "1874567183742935330",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@bennyjohnson What the hell is happening",
+   "url": "https://x.com/i/status/1874567467516960885"
+  },
+  {
+   "conversation_id": "1874567254425338241",
+   "created_at": "2025-01-01T21:24:30.000Z",
+   "edit_history_tweet_ids": [
+    "1874567398982140404"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "1698858846184501248",
+      "start": 0,
+      "username": "akafacehots"
+     }
+    ]
+   },
+   "id": "1874567398982140404",
+   "in_reply_to_user_id": "1446465174",
+   "referenced_tweets": [
+    {
+     "id": "1874567254425338241",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@akafacehots They just kill or blow shit up so peaceful",
+   "url": "https://x.com/i/status/1874567398982140404"
+  },
+  {
+   "conversation_id": "1874567240965931144",
+   "created_at": "2025-01-01T21:24:15.000Z",
+   "edit_history_tweet_ids": [
+    "1874567338068254811"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "1389913567671975937",
+      "start": 0,
+      "username": "cb_doge"
+     }
+    ]
+   },
+   "id": "1874567338068254811",
+   "in_reply_to_user_id": "1389913567671975937",
+   "referenced_tweets": [
+    {
+     "id": "1874567240965931144",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@cb_doge Absolutely ready for this",
+   "url": "https://x.com/i/status/1874567338068254811"
+  },
+  {
+   "conversation_id": "1874542431615816012",
+   "created_at": "2025-01-01T19:48:24.000Z",
+   "edit_history_tweet_ids": [
+    "1874543215237640321"
+   ],
+   "id": "1874543215237640321",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874542431615816012",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat Super interesting. I do wonder what happened",
+   "url": "https://x.com/i/status/1874543215237640321"
+  },
+  {
+   "conversation_id": "1874529881096331575",
+   "created_at": "2025-01-01T18:55:51.000Z",
+   "edit_history_tweet_ids": [
+    "1874529991121412107"
+   ],
+   "id": "1874529991121412107",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874529881096331575",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat I don\u2019t even want to know what\u2019s next",
+   "url": "https://x.com/i/status/1874529991121412107"
+  },
+  {
+   "conversation_id": "1874523359733752297",
+   "created_at": "2025-01-01T18:29:30.000Z",
+   "edit_history_tweet_ids": [
+    "1874523359733752297"
+   ],
+   "id": "1874523359733752297",
+   "referenced_tweets": [
+    {
+     "id": "1874523006405587425",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @hartgoat: Is this where the story is now?",
+   "url": "https://x.com/i/status/1874523359733752297"
+  },
+  {
+   "conversation_id": "1874523006405587425",
+   "created_at": "2025-01-01T18:29:28.000Z",
+   "edit_history_tweet_ids": [
+    "1874523350309232697"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/irrationallibs\u2026",
+      "end": 33,
+      "expanded_url": "https://x.com/irrationallibs/status/1874522221949166027?s=46&t=RMswAvnM0L0sCm2Y14nzIg",
+      "start": 10,
+      "url": "https://t.co/mAmSqjy4re"
+     }
+    ]
+   },
+   "id": "1874523350309232697",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874522221949166027",
+     "type": "quoted"
+    },
+    {
+     "id": "1874523006405587425",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat https://t.co/mAmSqjy4re \n\nHe seemed normal wonder what went wrong and where",
+   "url": "https://x.com/i/status/1874523350309232697"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_1874522144446599168"
+    ]
+   },
+   "conversation_id": "1874522221949166027",
+   "created_at": "2025-01-01T18:24:59.000Z",
+   "edit_history_tweet_ids": [
+    "1874522221949166027"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/8ClWlOs07b",
+      "end": 101,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1874522221949166027/video/1",
+      "media_key": "13_1874522144446599168",
+      "start": 78,
+      "url": "https://t.co/8ClWlOs07b"
+     }
+    ]
+   },
+   "id": "1874522221949166027",
+   "text": "We live amongst monsters. Don\u2019t act like it\u2019s any other way. Stay safe people https://t.co/8ClWlOs07b",
+   "url": "https://x.com/i/status/1874522221949166027"
+  },
+  {
+   "conversation_id": "1874520941075812565",
+   "created_at": "2025-01-01T18:19:53.000Z",
+   "edit_history_tweet_ids": [
+    "1874520941075812565"
+   ],
+   "id": "1874520941075812565",
+   "text": "BREAKING: FBI says Islamic State group flag was recovered in vehicle used by attacker who killed at least 10 in New Orleans - AP",
+   "url": "https://x.com/i/status/1874520941075812565"
+  },
+  {
+   "conversation_id": "1874519199986700777",
+   "created_at": "2025-01-01T18:19:27.000Z",
+   "edit_history_tweet_ids": [
+    "1874520828702020090"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "871855953397809153",
+      "start": 0,
+      "username": "DarthLamia"
+     },
+     {
+      "end": 22,
+      "id": "58579942",
+      "start": 12,
+      "username": "mattgaetz"
+     }
+    ]
+   },
+   "id": "1874520828702020090",
+   "in_reply_to_user_id": "871855953397809153",
+   "referenced_tweets": [
+    {
+     "id": "1874520700331155628",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@DarthLamia @mattgaetz Good to know !",
+   "url": "https://x.com/i/status/1874520828702020090"
+  },
+  {
+   "conversation_id": "1874519413669625898",
+   "created_at": "2025-01-01T18:13:49.000Z",
+   "edit_history_tweet_ids": [
+    "1874519413669625898"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/washghost1/sta\u2026",
+      "end": 28,
+      "expanded_url": "https://twitter.com/washghost1/status/1874512700212208018",
+      "start": 5,
+      "url": "https://t.co/locdeaWbvl"
+     }
+    ]
+   },
+   "id": "1874519413669625898",
+   "referenced_tweets": [
+    {
+     "id": "1874512700212208018",
+     "type": "quoted"
+    }
+   ],
+   "text": "This https://t.co/locdeaWbvl",
+   "url": "https://x.com/i/status/1874519413669625898"
+  },
+  {
+   "conversation_id": "1874519199986700777",
+   "created_at": "2025-01-01T18:13:36.000Z",
+   "edit_history_tweet_ids": [
+    "1874519357264716123"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "58579942",
+      "start": 0,
+      "username": "mattgaetz"
+     }
+    ]
+   },
+   "id": "1874519357264716123",
+   "in_reply_to_user_id": "58579942",
+   "referenced_tweets": [
+    {
+     "id": "1874519199986700777",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@mattgaetz Huh why?",
+   "url": "https://x.com/i/status/1874519357264716123"
+  },
+  {
+   "conversation_id": "1874505147424104657",
+   "created_at": "2025-01-01T18:07:38.000Z",
+   "edit_history_tweet_ids": [
+    "1874517856177787137"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/bnodesk/status\u2026",
+      "end": 33,
+      "expanded_url": "https://x.com/bnodesk/status/1874515579954172247",
+      "start": 10,
+      "url": "https://t.co/a6y34rO9DF"
+     },
+     {
+      "display_url": "x.com/bnodesk/status\u2026",
+      "end": 57,
+      "expanded_url": "https://twitter.com/bnodesk/status/1874515579954172247",
+      "start": 34,
+      "url": "https://t.co/ha4Ep3zYNs"
+     }
+    ]
+   },
+   "id": "1874517856177787137",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874515579954172247",
+     "type": "quoted"
+    },
+    {
+     "id": "1874513000570454197",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat https://t.co/a6y34rO9DF https://t.co/ha4Ep3zYNs",
+   "url": "https://x.com/i/status/1874517856177787137"
+  },
+  {
+   "conversation_id": "1874505395106160712",
+   "created_at": "2025-01-01T17:18:07.000Z",
+   "edit_history_tweet_ids": [
+    "1874505395106160712"
+   ],
+   "id": "1874505395106160712",
+   "referenced_tweets": [
+    {
+     "id": "1874505147424104657",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @hartgoat: Everyone involved in the borders being wide open leading to terrorists like this to slip in needs to be held accountable",
+   "url": "https://x.com/i/status/1874505395106160712"
+  },
+  {
+   "conversation_id": "1874505147424104657",
+   "created_at": "2025-01-01T17:18:05.000Z",
+   "edit_history_tweet_ids": [
+    "1874505385979343310"
+   ],
+   "id": "1874505385979343310",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1874505147424104657",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat I thought the same. He was born and raised in Texas and served in our military. Our borders have definitely let terrible people in. It needs to be fixed",
+   "url": "https://x.com/i/status/1874505385979343310"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [1706167039985950720].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1706167039985950720",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1706167039985950720"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1874123080173572393].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1874123080173572393",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874123080173572393"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1874542431615816012].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1874542431615816012",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874542431615816012"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_1874565192517816320",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GgPLHFhWEAAQvTD.jpg"
+   },
+   {
+    "media_key": "13_1874522144446599168",
+    "type": "video"
+   }
+  ],
+  "tweets": [
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-29T20:52:18.000Z",
+    "edit_history_tweet_ids": [
+     "1873472134531657868"
+    ],
+    "id": "1873472134531657868",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs It's impossible to solve this without a tip he just wants followers with this post I myself don't follow this shit"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1874573599559794688"
+     ]
+    },
+    "conversation_id": "1874573603888640329",
+    "created_at": "2025-01-01T21:49:09.000Z",
+    "edit_history_tweet_ids": [
+     "1874573603888640329"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/8kReVrm7gc",
+       "end": 147,
+       "expanded_url": "https://x.com/EricLDaugh/status/1874573603888640329/photo/1",
+       "media_key": "3_1874573599559794688",
+       "start": 124,
+       "url": "https://t.co/8kReVrm7gc"
+      }
+     ]
+    },
+    "id": "1874573603888640329",
+    "text": "\ud83d\udea8 NEW: Trump will hold a victory rally on Jan. 19, just one day before his inauguration, at Capital One arena in D.C. - CBS https://t.co/8kReVrm7gc"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1874571500377817088"
+     ]
+    },
+    "conversation_id": "1874571772663595017",
+    "created_at": "2025-01-01T21:41:53.000Z",
+    "edit_history_tweet_ids": [
+     "1874571772663595017"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/vcEyFPpz8D",
+       "end": 304,
+       "expanded_url": "https://x.com/EricLDaugh/status/1874571772663595017/photo/1",
+       "media_key": "3_1874571500377817088",
+       "start": 281,
+       "url": "https://t.co/vcEyFPpz8D"
+      }
+     ]
+    },
+    "id": "1874571772663595017",
+    "note_tweet": {
+     "text": "By far the dumbest post on X today.\n\nThese 2 men utterly demolished the Democratic Party's national brand in the 2024 election, and elected a GOP trifecta.\n\nGoverning comes with its challenges, but they're both winners who didn't get absolutely walloped.\n\nCheering on an explosion that could've killed several people because Trump Tower was involved is precisely why your ilk was rejected in November."
+    },
+    "text": "By far the dumbest post on X today.\n\nThese 2 men utterly demolished the Democratic Party's national brand in the 2024 election, and elected a GOP trifecta.\n\nGoverning comes with its challenges, but they're both winners who didn't get absolutely walloped.\n\nCheering on an explosion https://t.co/vcEyFPpz8D"
+   },
+   {
+    "conversation_id": "1874571456866353243",
+    "created_at": "2025-01-01T21:40:37.000Z",
+    "edit_history_tweet_ids": [
+     "1874571456866353243"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/ElectionWiz/st\u2026",
+       "end": 118,
+       "expanded_url": "https://twitter.com/ElectionWiz/status/1874569995864424937",
+       "start": 95,
+       "url": "https://t.co/FBcZDf4wH7"
+      }
+     ]
+    },
+    "id": "1874571456866353243",
+    "referenced_tweets": [
+     {
+      "id": "1874569995864424937",
+      "type": "quoted"
+     }
+    ],
+    "text": "Looks like they took precautions by blocking off the road but he went right up on the sidewalk https://t.co/FBcZDf4wH7"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1874565192517816320"
+     ]
+    },
+    "conversation_id": "1874565197559677390",
+    "created_at": "2025-01-01T21:15:45.000Z",
+    "edit_history_tweet_ids": [
+     "1874565197559677390"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/jMcwgEJjJD",
+       "end": 85,
+       "expanded_url": "https://x.com/hartgoat/status/1874565197559677390/photo/1",
+       "media_key": "3_1874565192517816320",
+       "start": 62,
+       "url": "https://t.co/jMcwgEJjJD"
+      }
+     ]
+    },
+    "id": "1874565197559677390",
+    "text": "The feds will probably still deny what this attack really was https://t.co/jMcwgEJjJD"
+   },
+   {
+    "conversation_id": "1874559776996409405",
+    "created_at": "2025-01-01T21:36:32.000Z",
+    "edit_history_tweet_ids": [
+     "1874570427345031584"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 12,
+       "id": "1552795969959636992",
+       "start": 0,
+       "username": "EndWokeness"
+      }
+     ]
+    },
+    "id": "1874570427345031584",
+    "in_reply_to_user_id": "1552795969959636992",
+    "referenced_tweets": [
+     {
+      "id": "1874559776996409405",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@EndWokeness This seems like something a leftist would do"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1874567180395651073"
+     ]
+    },
+    "conversation_id": "1874567183742935330",
+    "created_at": "2025-01-01T21:23:39.000Z",
+    "edit_history_tweet_ids": [
+     "1874567183742935330",
+     "1874567799403884924"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/SFWiWsGsFP",
+       "end": 159,
+       "expanded_url": "https://x.com/bennyjohnson/status/1874567183742935330/photo/1",
+       "media_key": "3_1874567180395651073",
+       "start": 136,
+       "url": "https://t.co/SFWiWsGsFP"
+      }
+     ]
+    },
+    "id": "1874567183742935330",
+    "text": "\ud83d\udea8BREAKING: FBI Houston urges citizens to avoid the area near the intersection of Hugh Road and Crescent Peak Drive in Northern Houston. https://t.co/SFWiWsGsFP"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1874567249937281024",
+      "3_1874567249945632768",
+      "3_1874567249945579520"
+     ]
+    },
+    "conversation_id": "1874567254425338241",
+    "created_at": "2025-01-01T21:23:55.000Z",
+    "edit_history_tweet_ids": [
+     "1874567254425338241"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/llqSP08RO6",
+       "end": 87,
+       "expanded_url": "https://x.com/akafacehots/status/1874567254425338241/photo/1",
+       "media_key": "3_1874567249937281024",
+       "start": 64,
+       "url": "https://t.co/llqSP08RO6"
+      },
+      {
+       "display_url": "pic.x.com/llqSP08RO6",
+       "end": 87,
+       "expanded_url": "https://x.com/akafacehots/status/1874567254425338241/photo/2",
+       "media_key": "3_1874567249945632768",
+       "start": 64,
+       "url": "https://t.co/llqSP08RO6"
+      },
+      {
+       "display_url": "pic.x.com/llqSP08RO6",
+       "end": 87,
+       "expanded_url": "https://x.com/akafacehots/status/1874567254425338241/photo/3",
+       "media_key": "3_1874567249945579520",
+       "start": 64,
+       "url": "https://t.co/llqSP08RO6"
+      }
+     ]
+    },
+    "id": "1874567254425338241",
+    "text": "\u201cLeftwingers are peaceful\u201d they say. I\u2019ll just leave this here. https://t.co/llqSP08RO6"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1874567233634271232"
+     ]
+    },
+    "conversation_id": "1874567240965931144",
+    "created_at": "2025-01-01T21:23:52.000Z",
+    "edit_history_tweet_ids": [
+     "1874567240965931144"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/QhHcIkAbCc",
+       "end": 59,
+       "expanded_url": "https://x.com/cb_doge/status/1874567240965931144/photo/1",
+       "media_key": "3_1874567233634271232",
+       "start": 36,
+       "url": "https://t.co/QhHcIkAbCc"
+      }
+     ]
+    },
+    "id": "1874567240965931144",
+    "text": "Department of Government Efficiency https://t.co/QhHcIkAbCc"
+   },
+   {
+    "conversation_id": "1874529881096331575",
+    "created_at": "2025-01-01T18:55:25.000Z",
+    "edit_history_tweet_ids": [
+     "1874529881096331575"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/DrewHLive/stat\u2026",
+       "end": 51,
+       "expanded_url": "https://twitter.com/DrewHLive/status/1874512742192980176",
+       "start": 28,
+       "url": "https://t.co/ZlKH3YuPnG"
+      }
+     ]
+    },
+    "id": "1874529881096331575",
+    "referenced_tweets": [
+     {
+      "id": "1874512742192980176",
+      "type": "quoted"
+     }
+    ],
+    "text": "Bro what is happening today https://t.co/ZlKH3YuPnG"
+   },
+   {
+    "conversation_id": "1874523006405587425",
+    "created_at": "2025-01-01T18:28:06.000Z",
+    "edit_history_tweet_ids": [
+     "1874523006405587425"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/Oilfield_Rando\u2026",
+       "end": 55,
+       "expanded_url": "https://twitter.com/Oilfield_Rando/status/1874519497035620827",
+       "start": 32,
+       "url": "https://t.co/wJ6PEGb6DA"
+      }
+     ]
+    },
+    "id": "1874523006405587425",
+    "referenced_tweets": [
+     {
+      "id": "1874519497035620827",
+      "type": "quoted"
+     }
+    ],
+    "text": "Is this where the story is now? https://t.co/wJ6PEGb6DA"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_1874522144446599168"
+     ]
+    },
+    "conversation_id": "1874522221949166027",
+    "created_at": "2025-01-01T18:24:59.000Z",
+    "edit_history_tweet_ids": [
+     "1874522221949166027"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/8ClWlOs07b",
+       "end": 101,
+       "expanded_url": "https://x.com/IrrationalLibs/status/1874522221949166027/video/1",
+       "media_key": "13_1874522144446599168",
+       "start": 78,
+       "url": "https://t.co/8ClWlOs07b"
+      }
+     ]
+    },
+    "id": "1874522221949166027",
+    "text": "We live amongst monsters. Don\u2019t act like it\u2019s any other way. Stay safe people https://t.co/8ClWlOs07b"
+   },
+   {
+    "conversation_id": "1874519199986700777",
+    "created_at": "2025-01-01T18:18:56.000Z",
+    "edit_history_tweet_ids": [
+     "1874520700331155628"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 26,
+       "id": "58579942",
+       "start": 16,
+       "username": "mattgaetz"
+      }
+     ]
+    },
+    "id": "1874520700331155628",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1874519357264716123",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs @mattgaetz Black eyed peas for luck and cabbage for money. We really eat cabbage, not spinach."
+   },
+   {
+    "conversation_id": "1874512700212208018",
+    "created_at": "2025-01-01T17:47:09.000Z",
+    "edit_history_tweet_ids": [
+     "1874512700212208018"
+    ],
+    "id": "1874512700212208018",
+    "text": "If you\u2019re out in public today be safe"
+   },
+   {
+    "conversation_id": "1874519199986700777",
+    "created_at": "2025-01-01T18:12:58.000Z",
+    "edit_history_tweet_ids": [
+     "1874519199986700777"
+    ],
+    "id": "1874519199986700777",
+    "text": "My fellow southerners are eating spinach and black-eyed peas today!"
+   },
+   {
+    "conversation_id": "1874505147424104657",
+    "created_at": "2025-01-01T17:48:20.000Z",
+    "edit_history_tweet_ids": [
+     "1874513000570454197"
+    ],
+    "id": "1874513000570454197",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1874505385979343310",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs Where did you hear that?"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1874515518553501696"
+     ]
+    },
+    "conversation_id": "1874515579954172247",
+    "created_at": "2025-01-01T17:58:35.000Z",
+    "edit_history_tweet_ids": [
+     "1874515579954172247"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/saGbowsvSx",
+       "end": 157,
+       "expanded_url": "https://x.com/BNODesk/status/1874515579954172247/photo/1",
+       "media_key": "3_1874515518553501696",
+       "start": 134,
+       "url": "https://t.co/saGbowsvSx"
+      }
+     ]
+    },
+    "id": "1874515579954172247",
+    "text": "Shamsud Din Jabbar, the suspect in the New Orleans terror attack, grew up in Texas and served in the U.S. military for 10 years - NYP https://t.co/saGbowsvSx"
+   },
+   {
+    "conversation_id": "1874505147424104657",
+    "created_at": "2025-01-01T17:17:08.000Z",
+    "edit_history_tweet_ids": [
+     "1874505147424104657"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/disclosetv/sta\u2026",
+       "end": 144,
+       "expanded_url": "https://twitter.com/disclosetv/status/1874503671540834793",
+       "start": 121,
+       "url": "https://t.co/rxbJdhygHO"
+      }
+     ]
+    },
+    "id": "1874505147424104657",
+    "referenced_tweets": [
+     {
+      "id": "1874503671540834793",
+      "type": "quoted"
+     }
+    ],
+    "text": "Everyone involved in the borders being wide open leading to terrorists like this to slip in needs to be held accountable https://t.co/rxbJdhygHO"
+   }
+  ],
+  "users": [
+   {
+    "id": "1866280893209362432",
+    "name": "TIO ABADOM",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1866281114588893184/QUffz83__normal.jpg",
+    "username": "AbadomTio",
+    "verified": false
+   },
+   {
+    "id": "763094579491008512",
+    "name": "Eric Daugherty",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1946702115037908992/NU6Ro1bl_normal.jpg",
+    "username": "EricLDaugh",
+    "verified": false
+   },
+   {
+    "id": "717847958432124929",
+    "name": "Washingtons ghost",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2087329693418627073/WvgWHgFz_normal.jpg",
+    "username": "washghost1",
+    "verified": false
+   },
+   {
+    "id": "15212187",
+    "name": "Benny Johnson",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2117726643758170112/815JQOOz_normal.jpg",
+    "username": "bennyjohnson",
+    "verified": false
+   },
+   {
+    "id": "1446465174",
+    "name": "aka",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1817037550311342080/Jgzezhg0_normal.jpg",
+    "username": "akafaceUS",
+    "verified": false
+   },
+   {
+    "id": "1389913567671975937",
+    "name": "DogeDesigner",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_normal.jpg",
+    "username": "cb_doge",
+    "verified": false
+   },
+   {
+    "id": "871855953397809153",
+    "name": "Just Puzzled!",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1863450837034442752/qOoUGy3o_normal.jpg",
+    "username": "DarthLamia",
+    "verified": false
+   },
+   {
+    "id": "58579942",
+    "name": "Matt Gaetz",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1832034268077338625/v_sJ7qw8_normal.jpg",
+    "username": "mattgaetz",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1874575124634214830",
+  "next_token": "b26v89c19zqg8o3frr6sc530g0zvu72xx57znniuw47zx",
+  "oldest_id": "1874505385979343310",
+  "result_count": 25
+ }
+}

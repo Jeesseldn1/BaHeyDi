@@ -1,0 +1,434 @@
+{
+ "data": [
+  {
+   "author_id": "585344456",
+   "created_at": "2026-12-10T23:07:56.000Z",
+   "edit_history_tweet_ids": [
+    "2131164039976034440"
+   ],
+   "id": "2131164039976034440",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 20,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130716105316642937",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Your hint says all five characters of 9vw04 appear twice in the private-key example. Do both occurrences appear in the final WIF, or in an intermediate sequence that is later transformed into the WIF?",
+   "url": "https://x.com/ByteBoss_/status/2131164039976034440"
+  },
+  {
+   "author_id": "1134842180214767617",
+   "created_at": "2026-12-09T15:48:27.000Z",
+   "edit_history_tweet_ids": [
+    "2130691050633298237"
+   ],
+   "id": "2130691050633298237",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 5,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2126384850781475133",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @solver1998 One yes/no, nothing else: is the 0 in `9vw04` meant to stay as a literal zero, or does it stand for something else?\n\nbase58 has no zero, so it can't be literal inside a WIF \u2014 but you said it appears as is, then that it's technically not correct. That one character is what",
+   "url": "https://x.com/openvalley112/status/2130691050633298237"
+  },
+  {
+   "author_id": "1716479654284931072",
+   "created_at": "2026-12-09T01:38:51.000Z",
+   "edit_history_tweet_ids": [
+    "2130477242425745628"
+   ],
+   "id": "2130477242425745628",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 101,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130391382930112544",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX 9vw04, once the right characters are selected from the grid, is the key read directly (base58\u2192WIF), or do the selected numbers pass through an operation (sum/mod/hash) first? Just which one, not the answer.",
+   "url": "https://x.com/LordOrynt/status/2130477242425745628"
+  },
+  {
+   "author_id": "1326524003088011264",
+   "created_at": "2026-12-09T01:36:23.000Z",
+   "edit_history_tweet_ids": [
+    "2130476619504685414"
+   ],
+   "id": "2130476619504685414",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 121,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130391382930112544",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @GemfinderOfX On 9vw04: the address never spent, so the public key isn't exposed. How can \"baby step giant step\" apply? Is BSGS literal here, or just a hint about structure? \ud83d\ude4f",
+   "url": "https://x.com/MrPopTom/status/2130476619504685414"
+  },
+  {
+   "author_id": "1326524003088011264",
+   "created_at": "2026-12-09T01:16:01.000Z",
+   "edit_history_tweet_ids": [
+    "2130471494014886339"
+   ],
+   "id": "2130471494014886339",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 107,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @GemfinderOfX On 9vw04: the address never spent, so the public key isn't exposed. How can \"baby step giant step\" apply? Is BSGS literal here, or just a hint about structure? \ud83d\ude4f",
+   "url": "https://x.com/MrPopTom/status/2130471494014886339"
+  },
+  {
+   "author_id": "1430961053714821123",
+   "created_at": "2026-12-08T20:35:08.000Z",
+   "edit_history_tweet_ids": [
+    "2130400809145745897"
+   ],
+   "id": "2130400809145745897",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 288,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130391382930112544",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX I have 2 questions please \ud83d\ude4f \n\nWhen you say the 0 in 9vw04 appears unchanged in the WIF, do you mean the final, wallet-importable WIF or an intermediate representation?\u201d Standard Base58Check WIF cannot contain 0.\n\nIs ******9vw04********************9vw04 an actual positional",
+   "url": "https://x.com/mouthwash_eth/status/2130400809145745897"
+  },
+  {
+   "author_id": "2129739202669498369",
+   "created_at": "2026-12-07T05:27:02.000Z",
+   "edit_history_tweet_ids": [
+    "2129809890101338292"
+   ],
+   "id": "2129809890101338292",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 35,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Hi, working on your 9vw04 puzzle. Verified the 525-digit grid and WIF frame, ran BSGS, no match. Am I on the right track with the grid-to-WIF mapping, or is the 36-char mask a range plus offset? Any hint appreciated. https://t.co/Ak36s54rxW",
+   "url": "https://x.com/deadbuglabz/status/2129809890101338292"
+  },
+  {
+   "author_id": "2129739202669498369",
+   "created_at": "2026-12-07T04:30:08.000Z",
+   "edit_history_tweet_ids": [
+    "2129795571020091838"
+   ],
+   "id": "2129795571020091838",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 24,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2129434625110122604",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Working on your 9vw04 puzzle. Verified the 525-digit grid, ran BSGS, tested Kryo's methods, Atbash, skips, ranges \u2014 all closed, 0 hits. Am I on the right track with the grid-to-WIF mapping, or is the mask a format demo? Any hint to move forward?",
+   "url": "https://x.com/deadbuglabz/status/2129795571020091838"
+  },
+  {
+   "author_id": "585344456",
+   "created_at": "2026-12-06T02:23:55.000Z",
+   "edit_history_tweet_ids": [
+    "2129401421489672247"
+   ],
+   "id": "2129401421489672247",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 72,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2126384850781475133",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @solver1998 @GemfinderOfX 9vw04, once the right characters are selected from the grid, is the key read directly (base58\u2192WIF), or do the selected numbers pass through an operation (sum/mod/hash) first? Just which one, not the answer.",
+   "url": "https://x.com/ByteBoss_/status/2129401421489672247"
+  },
+  {
+   "author_id": "1756355234673360896",
+   "created_at": "2026-12-05T17:15:41.000Z",
+   "edit_history_tweet_ids": [
+    "2129263454108471505"
+   ],
+   "id": "2129263454108471505",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 258,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @GemfinderOfX  please release 4-5 first private key, we need to know if we run in the right track \"9vw04\" And rainbows isnt enough.",
+   "url": "https://x.com/solver1998/status/2129263454108471505"
+  },
+  {
+   "author_id": "585344456",
+   "created_at": "2026-12-05T02:25:53.000Z",
+   "edit_history_tweet_ids": [
+    "2129039527608201710"
+   ],
+   "id": "2129039527608201710",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 263,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @GemfinderOfX 9vw04, once the right characters are selected from the grid, is the key read directly (base58\u2192WIF), or do the selected numbers pass through an operation (sum/mod/hash) first? Just which one, not the answer.",
+   "url": "https://x.com/ByteBoss_/status/2129039527608201710"
+  },
+  {
+   "author_id": "3432302308",
+   "created_at": "2026-12-02T02:49:22.000Z",
+   "edit_history_tweet_ids": [
+    "2127958272703640022"
+   ],
+   "id": "2127958272703640022",
+   "in_reply_to_user_id": "2111017450338668544",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 38,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2113915040512319954",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@kaban4s @GemfinderOfX 9vw04 with 0 (zero).",
+   "url": "https://x.com/nossAAposta/status/2127958272703640022"
+  },
+  {
+   "author_id": "2125569161757691904",
+   "created_at": "2026-12-01T12:28:16.000Z",
+   "edit_history_tweet_ids": [
+    "2127741569562210644"
+   ],
+   "id": "2127741569562210644",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 48,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX 9vw04 isn't meant to be taken at face value in Base58\u2014we tested linear/2D/mirror skips, rainbow spectrum sorting, modular pair-to-Base58/hex mappings, and SHA-256 chains against the public key, yet still hit a wall.",
+   "url": "https://x.com/sajowl/status/2127741569562210644"
+  },
+  {
+   "author_id": "1756355234673360896",
+   "created_at": "2026-12-01T08:41:43.000Z",
+   "edit_history_tweet_ids": [
+    "2127684556958630283"
+   ],
+   "id": "2127684556958630283",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 307,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX The point of this challenge is to find 2x of 9vw04 in the sequence, then brute force the upper and lower case letters, and also determine the decimal number to replace 0, give some private key char other than 9vw04.",
+   "url": "https://x.com/solver1998/status/2127684556958630283"
+  },
+  {
+   "author_id": "3432302308",
+   "created_at": "2026-11-30T18:40:50.000Z",
+   "edit_history_tweet_ids": [
+    "2127472939872510014"
+   ],
+   "id": "2127472939872510014",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 75,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2027938957112279215",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @canvitis 21 rows, 25 columns visible; 5 rows and 1 column hidden. 9vw04 appears twice. Is the reading based on combining rows or columns, Fibonacci, primes, fixed jumps (x,x), paired jumps (x,y repeated), alternating jumps (x,y,z), or Battleship-style patterns?",
+   "url": "https://x.com/nossAAposta/status/2127472939872510014"
+  }
+ ],
+ "includes": {
+  "users": [
+   {
+    "id": "585344456",
+    "name": "ByteBoss",
+    "username": "ByteBoss_"
+   },
+   {
+    "id": "1134842180214767617",
+    "name": "SME1001",
+    "username": "openvalley112"
+   },
+   {
+    "id": "1716479654284931072",
+    "name": "Lord Orynt \ud83e\udde0",
+    "username": "LordOrynt"
+   },
+   {
+    "id": "1326524003088011264",
+    "name": "Mr. Pop Tom \u2615\ufe0f",
+    "username": "MrPopTom"
+   },
+   {
+    "id": "1430961053714821123",
+    "name": "Mouthwash BIP-347",
+    "username": "mouthwash_eth"
+   },
+   {
+    "id": "2129739202669498369",
+    "name": "Trevor clover",
+    "username": "deadbuglabz"
+   },
+   {
+    "id": "1756355234673360896",
+    "name": "puzzle solver",
+    "username": "solver1998"
+   },
+   {
+    "id": "3432302308",
+    "name": "Nossa Aposta",
+    "username": "nossAAposta"
+   },
+   {
+    "id": "2125569161757691904",
+    "name": "sajjad",
+    "username": "sajowl"
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2131164039976034440",
+  "next_token": "b26v89c19zqg8o3juzoya9nysbkugk3fzqof7vhy1nukd",
+  "oldest_id": "2127472939872510014",
+  "result_count": 15
+ }
+}

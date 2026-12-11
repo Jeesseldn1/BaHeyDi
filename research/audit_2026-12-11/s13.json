@@ -1,0 +1,1338 @@
+{
+ "data": [
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-01T21:55:12.000Z",
+   "edit_history_tweet_ids": [
+    "1874575124634214830"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1866280893209362432",
+      "start": 0,
+      "username": "AbadomTio"
+     }
+    ]
+   },
+   "id": "1874575124634214830",
+   "in_reply_to_user_id": "1866280893209362432",
+   "referenced_tweets": [
+    {
+     "id": "1873472134531657868",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@AbadomTio All the clues are in the post\u2026 you just aren\u2019t looking hard enough.",
+   "url": "https://x.com/i/status/1874575124634214830"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-01T21:55:07.000Z",
+   "edit_history_tweet_ids": [
+    "1874575103230652759"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1706167039985950720",
+      "start": 0,
+      "username": "onyxdeveloper"
+     }
+    ]
+   },
+   "id": "1874575103230652759",
+   "in_reply_to_user_id": "1706167039985950720",
+   "referenced_tweets": [
+    {
+     "id": "1874123080173572393",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@onyxdeveloper All the clues are in the post\u2026 you just aren\u2019t looking hard enough.",
+   "url": "https://x.com/i/status/1874575103230652759"
+  },
+  {
+   "conversation_id": "1870339328716775554",
+   "created_at": "2024-12-21T05:23:39.000Z",
+   "edit_history_tweet_ids": [
+    "1870339328716775554"
+   ],
+   "id": "1870339328716775554",
+   "text": "Goodnight x. Good luck with my puzzle!",
+   "url": "https://x.com/i/status/1870339328716775554"
+  },
+  {
+   "conversation_id": "1870323202640994420",
+   "created_at": "2024-12-21T04:20:13.000Z",
+   "edit_history_tweet_ids": [
+    "1870323364075622751"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "357312062",
+      "start": 0,
+      "username": "Bitcoin"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/irrationallibs\u2026",
+      "end": 32,
+      "expanded_url": "https://x.com/irrationallibs/status/1870319691295764655?s=46&t=RMswAvnM0L0sCm2Y14nzIg",
+      "start": 9,
+      "url": "https://t.co/bHt3wFCMY8"
+     }
+    ]
+   },
+   "id": "1870323364075622751",
+   "in_reply_to_user_id": "357312062",
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "quoted"
+    },
+    {
+     "id": "1870323202640994420",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Bitcoin https://t.co/bHt3wFCMY8",
+   "url": "https://x.com/i/status/1870323364075622751"
+  },
+  {
+   "conversation_id": "1870322055234605566",
+   "created_at": "2024-12-21T04:15:37.000Z",
+   "edit_history_tweet_ids": [
+    "1870322206443725218"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "3376321847",
+      "start": 0,
+      "username": "iluminatibot"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/irrationallibs\u2026",
+      "end": 37,
+      "expanded_url": "https://x.com/irrationallibs/status/1870319691295764655?s=46&t=RMswAvnM0L0sCm2Y14nzIg",
+      "start": 14,
+      "url": "https://t.co/bHt3wFDkNG"
+     }
+    ]
+   },
+   "id": "1870322206443725218",
+   "in_reply_to_user_id": "3376321847",
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "quoted"
+    },
+    {
+     "id": "1870322055234605566",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@iluminatibot https://t.co/bHt3wFDkNG\n\nTry and solve it",
+   "url": "https://x.com/i/status/1870322206443725218"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1870319686455283713"
+    ]
+   },
+   "conversation_id": "1870319691295764655",
+   "created_at": "2024-12-21T04:05:37.000Z",
+   "edit_history_tweet_ids": [
+    "1870319691295764655"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ma1yVphKzN",
+      "end": 298,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1870319691295764655/photo/1",
+      "media_key": "3_1870319686455283713",
+      "start": 275,
+      "url": "https://t.co/ma1yVphKzN"
+     }
+    ]
+   },
+   "id": "1870319691295764655",
+   "note_tweet": {
+    "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing proof of funds. 9vw04\n\nbc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+   },
+   "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing https://t.co/ma1yVphKzN",
+   "url": "https://x.com/i/status/1870319691295764655"
+  },
+  {
+   "conversation_id": "1869525971738448205",
+   "created_at": "2024-12-18T23:32:42.000Z",
+   "edit_history_tweet_ids": [
+    "1869526230170833404"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1326229737551912960",
+      "start": 0,
+      "username": "libsoftiktok"
+     },
+     {
+      "end": 29,
+      "id": "40927068",
+      "start": 14,
+      "username": "CincyChildrens"
+     }
+    ]
+   },
+   "id": "1869526230170833404",
+   "in_reply_to_user_id": "1326229737551912960",
+   "referenced_tweets": [
+    {
+     "id": "1869525971738448205",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@libsoftiktok @CincyChildrens Lock them up throw away the key and forget it happened",
+   "url": "https://x.com/i/status/1869526230170833404"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1868892406461988864"
+    ]
+   },
+   "conversation_id": "1868892409943540140",
+   "created_at": "2024-12-17T05:34:07.000Z",
+   "edit_history_tweet_ids": [
+    "1868892409943540140"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/QFTwPzJSGN",
+      "end": 81,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1868892409943540140/photo/1",
+      "media_key": "3_1868892406461988864",
+      "start": 58,
+      "url": "https://t.co/QFTwPzJSGN"
+     }
+    ]
+   },
+   "id": "1868892409943540140",
+   "text": "Welp make this post viral for me when I get back please \ud83e\udd72 https://t.co/QFTwPzJSGN",
+   "url": "https://x.com/i/status/1868892409943540140"
+  },
+  {
+   "conversation_id": "1868477625318154665",
+   "created_at": "2024-12-16T02:05:55.000Z",
+   "edit_history_tweet_ids": [
+    "1868477625318154665"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1700585081000120321",
+      "start": 3,
+      "username": "pembie000ind"
+     }
+    ]
+   },
+   "id": "1868477625318154665",
+   "referenced_tweets": [
+    {
+     "id": "1868476614306382025",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @pembie000ind: GIVEAWAY ALERT!\ud83d\udce2\ud83d\udd34we havent done a giveaway for quite some time so i feel its only right to kick off the last one of the y\u2026",
+   "url": "https://x.com/i/status/1868477625318154665"
+  },
+  {
+   "conversation_id": "1867667408435240977",
+   "created_at": "2024-12-13T21:30:27.000Z",
+   "edit_history_tweet_ids": [
+    "1867683525497172424"
+   ],
+   "id": "1867683525497172424",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1867667408435240977",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat Some people get trapped and have 0 clue and this goes to show \ud83d\ude2d",
+   "url": "https://x.com/i/status/1867683525497172424"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1867257601127268352"
+    ]
+   },
+   "conversation_id": "1867257605351256456",
+   "created_at": "2024-12-12T17:17:59.000Z",
+   "edit_history_tweet_ids": [
+    "1867257605351256456"
+   ],
+   "entities": {
+    "hashtags": [
+     {
+      "end": 201,
+      "start": 193,
+      "tag": "Bitcoin"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/OHA9VIYxbh",
+      "end": 225,
+      "expanded_url": "https://x.com/Patriot_MAGA2/status/1867257605351256456/photo/1",
+      "media_key": "3_1867257601127268352",
+      "start": 202,
+      "url": "https://t.co/OHA9VIYxbh"
+     }
+    ]
+   },
+   "id": "1867257605351256456",
+   "text": "More than 2 years ago I made the biggest decision of going all into bitcoin. It has been a blessing holding through everything and seeing it hit $100k from being $16k.\nNever sell your bitcoin! #Bitcoin https://t.co/OHA9VIYxbh",
+   "url": "https://x.com/i/status/1867257605351256456"
+  },
+  {
+   "conversation_id": "1867245949631771105",
+   "created_at": "2024-12-12T16:31:59.000Z",
+   "edit_history_tweet_ids": [
+    "1867246029130862593"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1501011281528119296",
+      "start": 0,
+      "username": "despxwned"
+     }
+    ]
+   },
+   "id": "1867246029130862593",
+   "in_reply_to_user_id": "1501011281528119296",
+   "referenced_tweets": [
+    {
+     "id": "1867245949631771105",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@despxwned Bitcoin",
+   "url": "https://x.com/i/status/1867246029130862593"
+  },
+  {
+   "conversation_id": "1867219209446666486",
+   "created_at": "2024-12-12T14:45:43.000Z",
+   "edit_history_tweet_ids": [
+    "1867219285023637878"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "1389913567671975937",
+      "start": 0,
+      "username": "cb_doge"
+     }
+    ]
+   },
+   "id": "1867219285023637878",
+   "in_reply_to_user_id": "1389913567671975937",
+   "referenced_tweets": [
+    {
+     "id": "1867219209446666486",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@cb_doge BITCOIN TO $200k",
+   "url": "https://x.com/i/status/1867219285023637878"
+  },
+  {
+   "conversation_id": "1867061698571669625",
+   "created_at": "2024-12-12T04:19:49.000Z",
+   "edit_history_tweet_ids": [
+    "1867061770290176226"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "357312062",
+      "start": 0,
+      "username": "Bitcoin"
+     }
+    ]
+   },
+   "id": "1867061770290176226",
+   "in_reply_to_user_id": "357312062",
+   "referenced_tweets": [
+    {
+     "id": "1867061698571669625",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Bitcoin Unstoppable",
+   "url": "https://x.com/i/status/1867061770290176226"
+  },
+  {
+   "conversation_id": "1867024521875931463",
+   "created_at": "2024-12-12T01:52:32.000Z",
+   "edit_history_tweet_ids": [
+    "1867024706810925296"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "357312062",
+      "start": 0,
+      "username": "Bitcoin"
+     }
+    ]
+   },
+   "id": "1867024706810925296",
+   "in_reply_to_user_id": "357312062",
+   "referenced_tweets": [
+    {
+     "id": "1867024521875931463",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Bitcoin Bitcoin will never be",
+   "url": "https://x.com/i/status/1867024706810925296"
+  },
+  {
+   "conversation_id": "1866980715302105510",
+   "created_at": "2024-12-11T22:58:50.000Z",
+   "edit_history_tweet_ids": [
+    "1866980995070591431"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1099579684981944320",
+      "start": 0,
+      "username": "WallStreetApes"
+     }
+    ]
+   },
+   "id": "1866980995070591431",
+   "in_reply_to_user_id": "1099579684981944320",
+   "referenced_tweets": [
+    {
+     "id": "1866980715302105510",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@WallStreetApes Lock them up and throw away the key",
+   "url": "https://x.com/i/status/1866980995070591431"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1866945317121224704"
+    ]
+   },
+   "conversation_id": "1866220160228655365",
+   "created_at": "2024-12-11T20:37:05.000Z",
+   "edit_history_tweet_ids": [
+    "1866945322175566113"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/vj9XvJf58D",
+      "end": 57,
+      "expanded_url": "https://x.com/Patriot_MAGA2/status/1866945322175566113/photo/1",
+      "media_key": "3_1866945317121224704",
+      "start": 34,
+      "url": "https://t.co/vj9XvJf58D"
+     }
+    ]
+   },
+   "id": "1866945322175566113",
+   "in_reply_to_user_id": "1478800308889395208",
+   "referenced_tweets": [
+    {
+     "id": "1866944312212168876",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Post from his sister\u2019s instagram. https://t.co/vj9XvJf58D",
+   "url": "https://x.com/i/status/1866945322175566113"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_1866868204712202240"
+    ]
+   },
+   "conversation_id": "1866868297674920015",
+   "created_at": "2024-12-11T15:31:01.000Z",
+   "edit_history_tweet_ids": [
+    "1866868297674920015"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/HKcgtmfs0b",
+      "end": 84,
+      "expanded_url": "https://x.com/Patriot_MAGA2/status/1866868297674920015/video/1",
+      "media_key": "13_1866868204712202240",
+      "start": 61,
+      "url": "https://t.co/HKcgtmfs0b"
+     }
+    ]
+   },
+   "id": "1866868297674920015",
+   "text": "Let\u2019s go take From homeless people and then post it online ! https://t.co/HKcgtmfs0b",
+   "url": "https://x.com/i/status/1866868297674920015"
+  },
+  {
+   "conversation_id": "1866132086673088922",
+   "created_at": "2024-12-09T14:45:35.000Z",
+   "edit_history_tweet_ids": [
+    "1866132086673088922"
+   ],
+   "id": "1866132086673088922",
+   "text": "Bitcoin to $106,822 in 3 days",
+   "url": "https://x.com/i/status/1866132086673088922"
+  },
+  {
+   "conversation_id": "1865516671055573248",
+   "created_at": "2024-12-07T22:01:05.000Z",
+   "edit_history_tweet_ids": [
+    "1865516908495392862"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "877807935493033984",
+      "start": 0,
+      "username": "binance"
+     }
+    ]
+   },
+   "id": "1865516908495392862",
+   "in_reply_to_user_id": "877807935493033984",
+   "referenced_tweets": [
+    {
+     "id": "1865516671055573248",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@binance We love Bitcoin",
+   "url": "https://x.com/i/status/1865516908495392862"
+  },
+  {
+   "conversation_id": "1865418353067913386",
+   "created_at": "2024-12-07T15:29:27.000Z",
+   "edit_history_tweet_ids": [
+    "1865418353067913386"
+   ],
+   "id": "1865418353067913386",
+   "text": "Post schedule going forward\u2b07\ufe0f\n\nMonday Wednesday and Friday you will see a couple treads of crazy videos. Some NSFW the other days will be shit post. Stay tuned to see some crazy stuff\u2026",
+   "url": "https://x.com/i/status/1865418353067913386"
+  },
+  {
+   "conversation_id": "1864371266536210466",
+   "created_at": "2024-12-04T18:09:18.000Z",
+   "edit_history_tweet_ids": [
+    "1864371417682260071"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "763094579491008512",
+      "start": 0,
+      "username": "EricLDaugh"
+     }
+    ]
+   },
+   "id": "1864371417682260071",
+   "in_reply_to_user_id": "763094579491008512",
+   "referenced_tweets": [
+    {
+     "id": "1864371266536210466",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@EricLDaugh Bitcoin to $200,000",
+   "url": "https://x.com/i/status/1864371417682260071"
+  },
+  {
+   "conversation_id": "1864061008987267419",
+   "created_at": "2024-12-03T21:36:10.000Z",
+   "edit_history_tweet_ids": [
+    "1864061087236432260"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 7,
+      "id": "244647486",
+      "start": 0,
+      "username": "saylor"
+     }
+    ]
+   },
+   "id": "1864061087236432260",
+   "in_reply_to_user_id": "244647486",
+   "referenced_tweets": [
+    {
+     "id": "1864061008987267419",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@saylor Absolutely Bitcoin will change the world",
+   "url": "https://x.com/i/status/1864061087236432260"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1863978074166992896"
+    ]
+   },
+   "conversation_id": "1863978078084759955",
+   "created_at": "2024-12-03T16:06:19.000Z",
+   "edit_history_tweet_ids": [
+    "1863978078084759955"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/5ZjkeBRSC0",
+      "end": 219,
+      "expanded_url": "https://x.com/Patriot_MAGA2/status/1863978078084759955/photo/1",
+      "media_key": "3_1863978074166992896",
+      "start": 196,
+      "url": "https://t.co/5ZjkeBRSC0"
+     }
+    ]
+   },
+   "id": "1863978078084759955",
+   "text": "President Yoon Suk Yeol's unexpected declaration of martial law has led to a significant crash in South Korea's crypto market, with Bitcoin experiencing a 30% price decline on the Upbit exchange. https://t.co/5ZjkeBRSC0",
+   "url": "https://x.com/i/status/1863978078084759955"
+  },
+  {
+   "conversation_id": "1863394495355630023",
+   "created_at": "2024-12-02T01:27:39.000Z",
+   "edit_history_tweet_ids": [
+    "1863394567309160691"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "357312062",
+      "start": 0,
+      "username": "Bitcoin"
+     }
+    ]
+   },
+   "id": "1863394567309160691",
+   "in_reply_to_user_id": "357312062",
+   "referenced_tweets": [
+    {
+     "id": "1863394495355630023",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Bitcoin Soon baby 100k",
+   "url": "https://x.com/i/status/1863394567309160691"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [1706167039985950720].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1706167039985950720",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1706167039985950720"
+  },
+  {
+   "detail": "User has been suspended: [1501011281528119296].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1501011281528119296",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1501011281528119296"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1874123080173572393].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1874123080173572393",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874123080173572393"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1870322055234605566].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1870322055234605566",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1870322055234605566"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1867245949631771105].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1867245949631771105",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1867245949631771105"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_1870319686455283713",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg"
+   },
+   {
+    "media_key": "3_1868892406461988864",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Ge-jveqXgAApU3y.jpg"
+   },
+   {
+    "media_key": "3_1867257601127268352",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GenU5SNWwAAYboR.jpg"
+   },
+   {
+    "media_key": "3_1866945317121224704",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Gei439oW8AAr2iQ.jpg"
+   },
+   {
+    "media_key": "13_1866868204712202240",
+    "type": "video"
+   },
+   {
+    "media_key": "3_1863978074166992896",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Gd4uLsPXIAAdb-a.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-29T20:52:18.000Z",
+    "edit_history_tweet_ids": [
+     "1873472134531657868"
+    ],
+    "id": "1873472134531657868",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs It's impossible to solve this without a tip he just wants followers with this post I myself don't follow this shit"
+   },
+   {
+    "conversation_id": "1870323202640994420",
+    "created_at": "2024-12-21T04:19:35.000Z",
+    "edit_history_tweet_ids": [
+     "1870323202640994420"
+    ],
+    "entities": {
+     "cashtags": [
+      {
+       "end": 32,
+       "start": 28,
+       "tag": "BTC"
+      },
+      {
+       "end": 37,
+       "start": 33,
+       "tag": "USD"
+      }
+     ],
+     "hashtags": [
+      {
+       "end": 20,
+       "start": 12,
+       "tag": "Bitcoin"
+      },
+      {
+       "end": 26,
+       "start": 22,
+       "tag": "BTC"
+      }
+     ]
+    },
+    "id": "1870323202640994420",
+    "text": "$97,504.99\n\n#Bitcoin  #BTC  $BTC $USD"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1870319686455283713"
+     ]
+    },
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-21T04:05:37.000Z",
+    "edit_history_tweet_ids": [
+     "1870319691295764655"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/ma1yVphKzN",
+       "end": 298,
+       "expanded_url": "https://x.com/IrrationalLibs/status/1870319691295764655/photo/1",
+       "media_key": "3_1870319686455283713",
+       "start": 275,
+       "url": "https://t.co/ma1yVphKzN"
+      }
+     ]
+    },
+    "id": "1870319691295764655",
+    "note_tweet": {
+     "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing proof of funds. 9vw04\n\nbc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+    },
+    "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing https://t.co/ma1yVphKzN"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1869525691928109057",
+      "3_1869525755341807616"
+     ]
+    },
+    "conversation_id": "1869525971738448205",
+    "created_at": "2024-12-18T23:31:40.000Z",
+    "edit_history_tweet_ids": [
+     "1869525971738448205"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 44,
+       "id": "40927068",
+       "start": 29,
+       "username": "CincyChildrens"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/yhW2RxJSmh",
+       "end": 304,
+       "expanded_url": "https://x.com/libsoftiktok/status/1869525971738448205/photo/1",
+       "media_key": "3_1869525691928109057",
+       "start": 281,
+       "url": "https://t.co/yhW2RxJSmh"
+      },
+      {
+       "display_url": "pic.x.com/yhW2RxJSmh",
+       "end": 304,
+       "expanded_url": "https://x.com/libsoftiktok/status/1869525971738448205/photo/2",
+       "media_key": "3_1869525755341807616",
+       "start": 281,
+       "url": "https://t.co/yhW2RxJSmh"
+      }
+     ]
+    },
+    "id": "1869525971738448205",
+    "note_tweet": {
+     "entities": {
+      "mentions": [
+       {
+        "end": 44,
+        "id": "40927068",
+        "start": 29,
+        "username": "CincyChildrens"
+       },
+       {
+        "end": 386,
+        "id": "40927068",
+        "start": 371,
+        "username": "CincyChildrens"
+       }
+      ]
+     },
+     "text": "SCOOP: Dr. Lee Ann Conard of @CincyChildrens is emailing families informing them that they are moving the Hypermobility Clinic into the Department of Adolescent and Transition Medicine, the same department that oversees child gender transitions.\n\nDr. Lee Ann Conard was previously exposed for giving doctors training on how to secretly ask kids if they\u2019re trans.\n\nWhy is @CincyChildrens moving children with hypermobility disorders into the department that oversees transgender treatments?"
+    },
+    "text": "SCOOP: Dr. Lee Ann Conard of @CincyChildrens is emailing families informing them that they are moving the Hypermobility Clinic into the Department of Adolescent and Transition Medicine, the same department that oversees child gender transitions.\n\nDr. Lee Ann Conard was previously https://t.co/yhW2RxJSmh"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1868474805449564160"
+     ]
+    },
+    "conversation_id": "1868476614306382025",
+    "created_at": "2024-12-16T02:01:54.000Z",
+    "edit_history_tweet_ids": [
+     "1868476614306382025"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/7dEQjL6BpY",
+       "end": 298,
+       "expanded_url": "https://x.com/pembie000ind/status/1868476614306382025/photo/1",
+       "media_key": "3_1868474805449564160",
+       "start": 275,
+       "url": "https://t.co/7dEQjL6BpY"
+      }
+     ]
+    },
+    "id": "1868476614306382025",
+    "note_tweet": {
+     "entities": {
+      "mentions": [
+       {
+        "end": 755,
+        "id": "1761133776338403328",
+        "start": 741,
+        "username": "RustyForks491"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "pembletonandsons.com",
+        "end": 739,
+        "expanded_url": "http://pembletonandsons.com",
+        "start": 716,
+        "url": "https://t.co/U4Pe7FLc1M"
+       }
+      ]
+     },
+     "text": "GIVEAWAY ALERT!\ud83d\udce2\ud83d\udd34we havent done a giveaway for quite some time so i feel its only right to kick off the last one of the year for Christmas! for this one we have 10 sloppy seconds kits we want to send out to 10 random winners (1 kit per person), these kits contain 2 style of safeties and a disconnector that is a pull and release style, which makes this fire upon pull as well as release for your ar15! this will make either the perfect stocking stuffer or one heck of a gift to yourself! to enter simply like and share this post, must be 18+ to enter and reside within the united states, winners will be chosen 12/20/24 at 12pm cst. for a look at our site and some of our new products we offer come check us out at https://t.co/U4Pe7FLc1M!\n@RustyForks491"
+    },
+    "text": "GIVEAWAY ALERT!\ud83d\udce2\ud83d\udd34we havent done a giveaway for quite some time so i feel its only right to kick off the last one of the year for Christmas! for this one we have 10 sloppy seconds kits we want to send out to 10 random winners (1 kit per person), these kits contain 2 style of https://t.co/7dEQjL6BpY"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_1867667356148752384"
+     ]
+    },
+    "conversation_id": "1867667408435240977",
+    "created_at": "2024-12-13T20:26:24.000Z",
+    "edit_history_tweet_ids": [
+     "1867667408435240977"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/BDMHTWZ0OS",
+       "end": 62,
+       "expanded_url": "https://x.com/hartgoat/status/1867667408435240977/video/1",
+       "media_key": "13_1867667356148752384",
+       "start": 39,
+       "url": "https://t.co/BDMHTWZ0OS"
+      }
+     ]
+    },
+    "id": "1867667408435240977",
+    "text": "Financing for 283 months is diabolical https://t.co/BDMHTWZ0OS"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "7_1867218653298470913"
+     ],
+     "media_source_tweet_id": [
+      "1867218895368495241"
+     ]
+    },
+    "conversation_id": "1867219209446666486",
+    "created_at": "2024-12-12T14:45:25.000Z",
+    "edit_history_tweet_ids": [
+     "1867219209446666486"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/L3iItoBnfs",
+       "end": 177,
+       "expanded_url": "https://x.com/EricLDaugh/status/1867218895368495241/video/1",
+       "media_key": "7_1867218653298470913",
+       "start": 154,
+       "url": "https://t.co/L3iItoBnfs"
+      }
+     ]
+    },
+    "id": "1867219209446666486",
+    "text": "\ud83d\udea8DONALD TRUMP: We're gonna do something great with crypto. We don't want China, or anybody else - others are embracing it, and we want to be the head.\"\n\n https://t.co/L3iItoBnfs"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1867061532938698752"
+     ]
+    },
+    "conversation_id": "1867061698571669625",
+    "created_at": "2024-12-12T04:19:31.000Z",
+    "edit_history_tweet_ids": [
+     "1867061698571669625"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/3j0XXwLrUu",
+       "end": 74,
+       "expanded_url": "https://x.com/Bitcoin/status/1867061698571669625/photo/1",
+       "media_key": "3_1867061532938698752",
+       "start": 51,
+       "url": "https://t.co/3j0XXwLrUu"
+      }
+     ]
+    },
+    "id": "1867061698571669625",
+    "text": "$100,891.\n$1,998,122,271,117 market cap.\nStill #1. https://t.co/3j0XXwLrUu"
+   },
+   {
+    "conversation_id": "1867024521875931463",
+    "created_at": "2024-12-12T01:51:48.000Z",
+    "edit_history_tweet_ids": [
+     "1867024521875931463"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/SpeakerJohnson\u2026",
+       "end": 78,
+       "expanded_url": "https://twitter.com/SpeakerJohnson/status/1866879385846026553",
+       "start": 55,
+       "url": "https://t.co/DfaHuf7kYR"
+      }
+     ]
+    },
+    "id": "1867024521875931463",
+    "referenced_tweets": [
+     {
+      "id": "1866879385846026553",
+      "type": "quoted"
+     }
+    ],
+    "text": "But the Bitcoiners and crypto industry get debanked. \ud83d\ude44 https://t.co/DfaHuf7kYR"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "7_1866927195240763392"
+     ],
+     "media_source_tweet_id": [
+      "1866928457537540508"
+     ]
+    },
+    "conversation_id": "1866980715302105510",
+    "created_at": "2024-12-11T22:57:44.000Z",
+    "edit_history_tweet_ids": [
+     "1866980715302105510"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/j46sVeCL7x",
+       "end": 280,
+       "expanded_url": "https://x.com/JamesOKeefeIII/status/1866928457537540508/video/1",
+       "media_key": "7_1866927195240763392",
+       "start": 257,
+       "url": "https://t.co/j46sVeCL7x"
+      }
+     ]
+    },
+    "id": "1866980715302105510",
+    "text": "James O\u2019Keefe undercover footage confirming FEMA ignoring Hurricane Helene victims\n\n\u201cThe very federal employees claiming to be helping never even laid eyes on the devastation firsthand\u2014 Majority of staff deployed to North Carolina hasn't been to Asheville\u201d\nhttps://t.co/j46sVeCL7x"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1866944307078348801"
+     ]
+    },
+    "conversation_id": "1866220160228655365",
+    "created_at": "2024-12-11T20:33:04.000Z",
+    "edit_history_tweet_ids": [
+     "1866944312212168876"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/Z59o9ZdPqD",
+       "end": 63,
+       "expanded_url": "https://x.com/Patriot_MAGA2/status/1866944312212168876/photo/1",
+       "media_key": "3_1866944307078348801",
+       "start": 40,
+       "url": "https://t.co/Z59o9ZdPqD"
+      }
+     ]
+    },
+    "id": "1866944312212168876",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1866869448076038334",
+      "type": "replied_to"
+     }
+    ],
+    "text": "His Instagram before it was taken down. https://t.co/Z59o9ZdPqD"
+   },
+   {
+    "conversation_id": "1865516671055573248",
+    "created_at": "2024-12-07T22:00:08.000Z",
+    "edit_history_tweet_ids": [
+     "1865516671055573248"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "description": "Cross margin uses your full account balance as collateral. Isolated margin limits risk to one position. Learn the key differences and how each mode works.",
+       "display_url": "academy.binance.com/en/articles/wh\u2026",
+       "end": 170,
+       "expanded_url": "https://academy.binance.com/en/articles/what-are-isolated-margin-and-cross-margin-in-crypto-trading",
+       "images": [
+        {
+         "height": 900,
+         "url": "https://pbs.twimg.com/news_img/2112033931084300288/qbvRdggt?format=jpg&name=orig",
+         "width": 1600
+        },
+        {
+         "height": 150,
+         "url": "https://pbs.twimg.com/news_img/2112033931084300288/qbvRdggt?format=jpg&name=150x150",
+         "width": 150
+        }
+       ],
+       "start": 147,
+       "status": 200,
+       "title": "What Are Isolated Margin and Cross Margin in Crypto Trading? | Binance Academy",
+       "unwound_url": "https://www.binance.com/en/academy/articles/what-are-isolated-margin-and-cross-margin-in-crypto-trading",
+       "url": "https://t.co/bCM70RdXRz"
+      }
+     ]
+    },
+    "id": "1865516671055573248",
+    "text": "Isolated vs. Cross Margin\u2014do you know which one suits you?\n\nIt\u2019s all about your strategy, risk, and how you trade.\n\nLearn more and trade smarter \ud83d\udc47\nhttps://t.co/bCM70RdXRz"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "7_1864370832828514305",
+      "3_1864370885500575744"
+     ]
+    },
+    "conversation_id": "1864371266536210466",
+    "created_at": "2024-12-04T18:08:42.000Z",
+    "edit_history_tweet_ids": [
+     "1864371266536210466"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/FXQDdKL6eb",
+       "end": 297,
+       "expanded_url": "https://x.com/EricLDaugh/status/1864371266536210466/video/1",
+       "media_key": "7_1864370832828514305",
+       "start": 274,
+       "url": "https://t.co/FXQDdKL6eb"
+      },
+      {
+       "display_url": "pic.x.com/FXQDdKL6eb",
+       "end": 297,
+       "expanded_url": "https://x.com/EricLDaugh/status/1864371266536210466/photo/2",
+       "media_key": "3_1864370885500575744",
+       "start": 274,
+       "url": "https://t.co/FXQDdKL6eb"
+      }
+     ]
+    },
+    "id": "1864371266536210466",
+    "note_tweet": {
+     "text": "\ud83d\udea8 BREAKING: President Trump has named pro-crypto libertarian Paul Atkins as SEC chairman.\n\nTrump not only promised a libertarian in his administration, but to ensure crypto is protected. He's following through on that promise now.\n\n\"Paul is a proven leader for common sense regulations. He believes in the promise of robust, innovative capital markets that are responsive to the needs of Investors, & that provide capital to make our Economy the best in the World. He also recognizes that digital assets & other innovations are crucial to Making America Greater than Ever Before.\""
+    },
+    "text": "\ud83d\udea8 BREAKING: President Trump has named pro-crypto libertarian Paul Atkins as SEC chairman.\n\nTrump not only promised a libertarian in his administration, but to ensure crypto is protected. He's following through on that promise now.\n\n\"Paul is a proven leader for common sense https://t.co/FXQDdKL6eb"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1864060064178262016"
+     ]
+    },
+    "conversation_id": "1864061008987267419",
+    "created_at": "2024-12-03T21:35:51.000Z",
+    "edit_history_tweet_ids": [
+     "1864061008987267419"
+    ],
+    "entities": {
+     "hashtags": [
+      {
+       "end": 45,
+       "start": 37,
+       "tag": "Bitcoin"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/fpPOnGDenm",
+       "end": 69,
+       "expanded_url": "https://x.com/saylor/status/1864061008987267419/photo/1",
+       "media_key": "3_1864060064178262016",
+       "start": 46,
+       "url": "https://t.co/fpPOnGDenm"
+      }
+     ]
+    },
+    "id": "1864061008987267419",
+    "text": "The Deal of the Century is Trump Max #Bitcoin https://t.co/fpPOnGDenm"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1863394492214136832"
+     ]
+    },
+    "conversation_id": "1863394495355630023",
+    "created_at": "2024-12-02T01:27:22.000Z",
+    "edit_history_tweet_ids": [
+     "1863394495355630023"
+    ],
+    "entities": {
+     "hashtags": [
+      {
+       "end": 8,
+       "start": 0,
+       "tag": "Bitcoin"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/PNQ5LnLaee",
+       "end": 32,
+       "expanded_url": "https://x.com/Bitcoin/status/1863394495355630023/photo/1",
+       "media_key": "3_1863394492214136832",
+       "start": 9,
+       "url": "https://t.co/PNQ5LnLaee"
+      }
+     ]
+    },
+    "id": "1863394495355630023",
+    "text": "#Bitcoin https://t.co/PNQ5LnLaee"
+   }
+  ],
+  "users": [
+   {
+    "id": "1866280893209362432",
+    "name": "TIO ABADOM",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1866281114588893184/QUffz83__normal.jpg",
+    "username": "AbadomTio",
+    "verified": false
+   },
+   {
+    "id": "357312062",
+    "name": "Bitcoin",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/421692600446619648/dWAbC2wg_normal.jpeg",
+    "username": "Bitcoin",
+    "verified": false
+   },
+   {
+    "id": "3376321847",
+    "name": "illuminatibot",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1969369509070061568/CJpAK3Ky_normal.jpg",
+    "username": "iluminatibot",
+    "verified": false
+   },
+   {
+    "id": "1326229737551912960",
+    "name": "Libs of TikTok",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1489097242321428482/sQSUN_M6_normal.jpg",
+    "username": "libsoftiktok",
+    "verified": false
+   },
+   {
+    "id": "717847958432124929",
+    "name": "Washingtons ghost",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2087329693418627073/WvgWHgFz_normal.jpg",
+    "username": "washghost1",
+    "verified": false
+   },
+   {
+    "id": "1389913567671975937",
+    "name": "DogeDesigner",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_normal.jpg",
+    "username": "cb_doge",
+    "verified": false
+   },
+   {
+    "id": "1099579684981944320",
+    "name": "Wall Street Apes",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1593753619148382208/YYzzCs6C_normal.jpg",
+    "username": "WallStreetApes",
+    "verified": false,
+    "withheld": {
+     "country_codes": [
+      "IN"
+     ]
+    }
+   },
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129362204160122880/oEaWMDYr_normal.jpg",
+    "username": "GemfinderOfX",
+    "verified": false
+   },
+   {
+    "id": "877807935493033984",
+    "name": "Binance",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1940131561103347712/f5y2qENu_normal.jpg",
+    "username": "binance",
+    "verified": true
+   },
+   {
+    "id": "763094579491008512",
+    "name": "Eric Daugherty",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1946702115037908992/NU6Ro1bl_normal.jpg",
+    "username": "EricLDaugh",
+    "verified": false
+   },
+   {
+    "id": "244647486",
+    "name": "Michael Saylor",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1485632175932383235/8t0DGo6V_normal.jpg",
+    "username": "saylor",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1874575124634214830",
+  "next_token": "b26v89c19zqg8o3frr3s4z948ff1lkjquj3lrfmbdw325",
+  "oldest_id": "1863394567309160691",
+  "result_count": 25
+ }
+}

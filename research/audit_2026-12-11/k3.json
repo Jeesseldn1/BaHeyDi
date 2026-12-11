@@ -1,0 +1,478 @@
+{
+ "data": [
+  {
+   "author_id": "1430961053714821123",
+   "conversation_id": "2130391382930112544",
+   "created_at": "2026-12-08T23:37:04.000Z",
+   "edit_history_post_ids": [
+    "2130446596181524958"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2130446596181524958",
+   "referenced_tweets": [
+    {
+     "id": "2130427801325154716",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Is the rainbow table meant to look up a hash of text extracted from the post, or the Bitcoin address/public-key hash?",
+   "url": "https://x.com/mouthwash_eth/status/2130446596181524958"
+  },
+  {
+   "author_id": "1815142207243915264",
+   "conversation_id": "2130433759522791891",
+   "created_at": "2026-12-08T23:57:32.000Z",
+   "edit_history_post_ids": [
+    "2130451745952207168"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2130451745952207168",
+   "referenced_tweets": [
+    {
+     "id": "2130433759522791891",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX thought that it's a joke and i still think that it is.\n\ncan you share the wallet addy?",
+   "url": "https://x.com/Alcyone_x/status/2130451745952207168"
+  },
+  {
+   "author_id": "1892625214145454080",
+   "conversation_id": "2130391382930112544",
+   "created_at": "2026-12-08T22:11:18.000Z",
+   "edit_history_post_ids": [
+    "2130425011232227667"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2130425011232227667",
+   "referenced_tweets": [
+    {
+     "id": "2130391382930112544",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Working puzzle",
+   "url": "https://x.com/canvitis/status/2130425011232227667"
+  },
+  {
+   "author_id": "1815142207243915264",
+   "conversation_id": "2130433759522791891",
+   "created_at": "2026-12-09T05:14:09.000Z",
+   "edit_history_post_ids": [
+    "2130531422809080029"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2130531422809080029",
+   "referenced_tweets": [
+    {
+     "id": "2130463478624473333",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX well, impressive .\n\nthanks",
+   "url": "https://x.com/Alcyone_x/status/2130531422809080029"
+  },
+  {
+   "author_id": "892714000085118976",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2024-12-21T22:09:49.000Z",
+   "edit_history_post_ids": [
+    "1870592536424653218"
+   ],
+   "id": "1870592536424653218",
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@IrrationalLibs Unfortunately I know that if I stay heads-down solving this, someone else will solve it more quickly anyway. \nAwesome giveaway though.",
+   "url": "https://x.com/BinaryBarkode/status/1870592536424653218"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-21T11:07:06.000Z",
+   "edit_history_post_ids": [
+    "2124097263236788405"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     },
+     {
+      "end": 24,
+      "id": "585344456",
+      "start": 14,
+      "username": "ByteBoss_"
+     }
+    ]
+   },
+   "id": "2124097263236788405",
+   "referenced_tweets": [
+    {
+     "id": "2124012727668748461",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX @ByteBoss_ I\u2019m still here working. Thanks.",
+   "url": "https://x.com/nossAAposta/status/2124097263236788405"
+  },
+  {
+   "author_id": "3432302308",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-16T10:31:37.000Z",
+   "edit_history_post_ids": [
+    "2122276397712343140"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1478800308889395208",
+      "start": 0,
+      "username": "GemfinderOfX"
+     }
+    ]
+   },
+   "id": "2122276397712343140",
+   "referenced_tweets": [
+    {
+     "id": "2122181658984284485",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GemfinderOfX Thank you for responding.\ud83d\udc8e",
+   "url": "https://x.com/nossAAposta/status/2122276397712343140"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_2130433752803483648",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZDSNe1aoAAZnst.jpg"
+   },
+   {
+    "media_key": "3_1870319686455283713",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg"
+   },
+   {
+    "media_key": "3_2124012725181485057",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HXoCUe7aEAEzJMi.jpg"
+   },
+   {
+    "media_key": "16_2122181652659265536",
+    "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXOA-CObYAADAp2.jpg",
+    "type": "animated_gif",
+    "variants": [
+     {
+      "bit_rate": 0,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/tweet_video/HXOA-CObYAADAp2.mp4"
+     }
+    ]
+   }
+  ],
+  "posts": [
+   {
+    "author_id": "1478800308889395208",
+    "conversation_id": "2130391382930112544",
+    "created_at": "2026-12-08T22:22:23.000Z",
+    "edit_history_post_ids": [
+     "2130427801325154716"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 14,
+       "id": "1430961053714821123",
+       "start": 0,
+       "username": "mouthwash_eth"
+      }
+     ]
+    },
+    "id": "2130427801325154716",
+    "referenced_tweets": [
+     {
+      "id": "2130400809145745897",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@mouthwash_eth Rainbow table my friend \ud83d\ude0a"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2130433752803483648"
+     ]
+    },
+    "author_id": "1478800308889395208",
+    "conversation_id": "2130433759522791891",
+    "created_at": "2026-12-08T22:46:04.000Z",
+    "edit_history_post_ids": [
+     "2130433759522791891"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/q7OXai7iX6",
+       "end": 23,
+       "expanded_url": "https://x.com/GemfinderOfX/status/2130433759522791891/photo/1",
+       "media_key": "3_2130433752803483648",
+       "start": 0,
+       "url": "https://t.co/q7OXai7iX6"
+      }
+     ]
+    },
+    "id": "2130433759522791891",
+    "text": "https://t.co/q7OXai7iX6"
+   },
+   {
+    "author_id": "1478800308889395208",
+    "conversation_id": "2130391382930112544",
+    "created_at": "2026-12-08T19:57:41.000Z",
+    "edit_history_post_ids": [
+     "2130391382930112544"
+    ],
+    "id": "2130391382930112544",
+    "text": "A few of you guys are making good headway on the puzzle!"
+   },
+   {
+    "author_id": "1478800308889395208",
+    "conversation_id": "2130433759522791891",
+    "created_at": "2026-12-09T00:44:10.000Z",
+    "edit_history_post_ids": [
+     "2130463478624473333"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "1815142207243915264",
+       "start": 0,
+       "username": "Alcyone_x"
+      }
+     ],
+     "urls": [
+      {
+       "description": "Gem Finder's 9vw04 Puzzle description, solution and private key",
+       "display_url": "privatekeys.pw/puzzles/9vw04",
+       "end": 34,
+       "expanded_url": "https://privatekeys.pw/puzzles/9vw04",
+       "images": [
+        {
+         "height": 1224,
+         "url": "https://pbs.twimg.com/news_img/2130463526917750784/FKNyaywo?format=jpg&name=orig",
+         "width": 1155
+        },
+        {
+         "height": 150,
+         "url": "https://pbs.twimg.com/news_img/2130463526917750784/FKNyaywo?format=jpg&name=150x150",
+         "width": 150
+        }
+       ],
+       "start": 11,
+       "status": 200,
+       "title": "Gem Finder's 9vw04 Puzzle - Private Keys Directory",
+       "unwound_url": "https://privatekeys.pw/puzzles/9vw04",
+       "url": "https://t.co/pOOddxP64B"
+      }
+     ]
+    },
+    "id": "2130463478624473333",
+    "referenced_tweets": [
+     {
+      "id": "2130451745952207168",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@Alcyone_x https://t.co/pOOddxP64B"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1870319686455283713"
+     ]
+    },
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-21T04:05:37.000Z",
+    "edit_history_post_ids": [
+     "1870319691295764655"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/ma1yVphKzN",
+       "end": 298,
+       "expanded_url": "https://x.com/IrrationalLibs/status/1870319691295764655/photo/1",
+       "media_key": "3_1870319686455283713",
+       "start": 275,
+       "url": "https://t.co/ma1yVphKzN"
+      }
+     ]
+    },
+    "id": "1870319691295764655",
+    "note_tweet": {
+     "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing proof of funds. 9vw04\n\nbc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+    },
+    "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing https://t.co/ma1yVphKzN"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2124012725181485057"
+     ]
+    },
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-21T05:31:11.000Z",
+    "edit_history_post_ids": [
+     "2124012727668748461"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "585344456",
+       "start": 0,
+       "username": "ByteBoss_"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/FIfHbHtGBs",
+       "end": 302,
+       "expanded_url": "https://x.com/GemfinderOfX/status/2124012727668748461/photo/1",
+       "media_key": "3_2124012725181485057",
+       "start": 279,
+       "url": "https://t.co/FIfHbHtGBs"
+      }
+     ]
+    },
+    "id": "2124012727668748461",
+    "referenced_tweets": [
+     {
+      "id": "2123974851635335172",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@ByteBoss_ Yes you are correct, it\u2019s meant to be a puzzle remember? I\u2019ve given a lot of clues and 1 person was really close. Everything I\u2019ve said and wrote has a reason even if technically not \u201ccorrect\u201d\n\nThe main idea of this is not taking things at face value. \n\nBest of luck \ud83d\udcaa https://t.co/FIfHbHtGBs"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "16_2122181652659265536"
+     ]
+    },
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-16T04:15:10.000Z",
+    "edit_history_post_ids": [
+     "2122181658984284485"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 12,
+       "id": "3432302308",
+       "start": 0,
+       "username": "nossAAposta"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/C6ZhL7d4Hd",
+       "end": 36,
+       "expanded_url": "https://x.com/GemfinderOfX/status/2122181658984284485/photo/1",
+       "media_key": "16_2122181652659265536",
+       "start": 13,
+       "url": "https://t.co/C6ZhL7d4Hd"
+      }
+     ]
+    },
+    "id": "2122181658984284485",
+    "referenced_tweets": [
+     {
+      "id": "2122154129866871108",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@nossAAposta https://t.co/C6ZhL7d4Hd"
+   }
+  ],
+  "users": [
+   {
+    "id": "1430961053714821123",
+    "name": "Mouthwash BIP-347",
+    "username": "mouthwash_eth"
+   },
+   {
+    "id": "1815142207243915264",
+    "name": "Alcyone",
+    "username": "Alcyone_x"
+   },
+   {
+    "id": "1892625214145454080",
+    "name": "Kilidius",
+    "username": "canvitis"
+   },
+   {
+    "id": "892714000085118976",
+    "name": "\u30d0\u30fc\u30b3\u30fc\u30c9",
+    "username": "BinaryBarkode"
+   },
+   {
+    "id": "3432302308",
+    "name": "Nossa Aposta",
+    "username": "nossAAposta"
+   }
+  ]
+ },
+ "meta": {
+  "result_count": 7
+ }
+}

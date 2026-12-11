@@ -1,0 +1,118 @@
+{
+ "data": [
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021972670804635706",
+   "created_at": "2026-02-12T15:40:25.000Z",
+   "edit_history_tweet_ids": [
+    "2021972670804635706"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/MidhatMike/sta\u2026",
+      "end": 114,
+      "expanded_url": "https://twitter.com/MidhatMike/status/2021970528152826149",
+      "start": 91,
+      "url": "https://t.co/rvfof8W1Rh"
+     }
+    ]
+   },
+   "id": "2021972670804635706",
+   "referenced_tweets": [
+    {
+     "id": "2021970528152826149",
+     "type": "quoted"
+    }
+   ],
+   "text": "Don\u2019t be this guy \n\nYou see a dip on a good coin you buy it.\n\nSimple concept, simple money https://t.co/rvfof8W1Rh",
+   "url": "https://x.com/GemfinderOfX/status/2021972670804635706"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021953350590509446",
+   "created_at": "2026-02-12T14:23:39.000Z",
+   "edit_history_tweet_ids": [
+    "2021953350590509446"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 9,
+      "start": 0,
+      "tag": "fartcoin"
+     }
+    ]
+   },
+   "id": "2021953350590509446",
+   "text": "$fartcoin  still looks like it has a little more juice in it. Watching for entry and expecting 0.34 soon",
+   "url": "https://x.com/GemfinderOfX/status/2021953350590509446"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021838484688785723",
+   "created_at": "2026-02-12T06:47:13.000Z",
+   "edit_history_tweet_ids": [
+    "2021838484688785723"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 30,
+      "start": 23,
+      "tag": "soluna"
+     }
+    ]
+   },
+   "id": "2021838484688785723",
+   "text": "Keep bag working folks $soluna",
+   "url": "https://x.com/GemfinderOfX/status/2021838484688785723"
+  }
+ ],
+ "includes": {
+  "tweets": [
+   {
+    "author_id": "3256159465",
+    "conversation_id": "2021970438738653244",
+    "created_at": "2026-02-12T15:31:54.000Z",
+    "edit_history_tweet_ids": [
+     "2021970528152826149"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2021970528152826149",
+    "text": "@GemfinderOfX Ill load more at 400k c u there"
+   }
+  ],
+  "users": [
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129362204160122880/oEaWMDYr_normal.jpg",
+    "username": "GemfinderOfX",
+    "verified": false
+   },
+   {
+    "id": "3256159465",
+    "name": "middy",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2044155552599814144/JUJgSUeP_normal.jpg",
+    "username": "MidhatMike",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2021972670804635706",
+  "next_token": "b26v89c19zqg8o3jueehfrzt6z55ukmmvq7mrdxhb8j99",
+  "oldest_id": "2021838484688785723",
+  "result_count": 3
+ }
+}

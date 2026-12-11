@@ -1,0 +1,900 @@
+{
+ "data": [
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2021827663070216649",
+   "created_at": "2026-02-12T06:04:13.000Z",
+   "edit_history_post_ids": [
+    "2021827663070216649"
+   ],
+   "id": "2021827663070216649",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 240,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "repost_count": 0
+   },
+   "text": "I just managed to brute force a bitcoin private key\u2026\n\nI will provide proof later in a much longer thread. \n\nI wish I was kidding but I\u2019m not, I did not know this was possible",
+   "url": "https://x.com/GemfinderOfX/status/2021827663070216649"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-03-01T02:33:16.000Z",
+   "edit_history_post_ids": [
+    "2027935170003931610"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1892625214145454080",
+      "start": 0,
+      "username": "canvitis"
+     }
+    ]
+   },
+   "id": "2027935170003931610",
+   "in_reply_to_user_id": "1892625214145454080",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 467,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2027933832020631999",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@canvitis Okay you have been very persistent and I admire that I will reply with a clue for you!",
+   "url": "https://x.com/GemfinderOfX/status/2027935170003931610"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2074540721798000640"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2074521829272637582",
+   "created_at": "2026-07-07T17:07:07.000Z",
+   "edit_history_post_ids": [
+    "2074540727653314593"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "2069534327021453313",
+      "start": 0,
+      "username": "G3MALERT"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/zRxPBfNNhT",
+      "end": 62,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2074540727653314593/photo/1",
+      "media_key": "16_2074540721798000640",
+      "start": 39,
+      "url": "https://t.co/zRxPBfNNhT"
+     }
+    ]
+   },
+   "id": "2074540727653314593",
+   "in_reply_to_user_id": "2069534327021453313",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 97,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2074521829272637582",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@G3MALERT There is another gem finder\u2026 https://t.co/zRxPBfNNhT",
+   "url": "https://x.com/GemfinderOfX/status/2074540727653314593"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2126384843839918081"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-27T18:37:09.000Z",
+   "edit_history_post_ids": [
+    "2126384850781475133"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1756355234673360896",
+      "start": 0,
+      "username": "solver1998"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/RPd8I6oiYn",
+      "end": 35,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2126384850781475133/photo/1",
+      "media_key": "16_2126384843839918081",
+      "start": 12,
+      "url": "https://t.co/RPd8I6oiYn"
+     }
+    ]
+   },
+   "id": "2126384850781475133",
+   "in_reply_to_user_id": "1756355234673360896",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 1368,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 9,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2126348631272018331",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@solver1998 https://t.co/RPd8I6oiYn",
+   "url": "https://x.com/GemfinderOfX/status/2126384850781475133"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2127289818061455360"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2127289821093904490",
+   "created_at": "2026-11-30T06:33:11.000Z",
+   "edit_history_post_ids": [
+    "2127289821093904490"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/tk0tVcZk6G",
+      "end": 42,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2127289821093904490/photo/1",
+      "media_key": "3_2127289818061455360",
+      "start": 19,
+      "url": "https://t.co/tk0tVcZk6G"
+     },
+     {
+      "display_url": "x.com/howlingnein/st\u2026",
+      "end": 66,
+      "expanded_url": "https://twitter.com/howlingnein/status/2127222447250526623",
+      "start": 43,
+      "url": "https://t.co/sDrRpsu5jI"
+     }
+    ]
+   },
+   "id": "2127289821093904490",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 443,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2127222447250526623",
+     "type": "quoted"
+    }
+   ],
+   "text": "I\u2019m a dying breed\u2026 https://t.co/tk0tVcZk6G https://t.co/sDrRpsu5jI",
+   "url": "https://x.com/GemfinderOfX/status/2127289821093904490"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2130433752803483648"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2130433759522791891",
+   "created_at": "2026-12-08T22:46:04.000Z",
+   "edit_history_post_ids": [
+    "2130433759522791891"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/q7OXai7iX6",
+      "end": 23,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2130433759522791891/photo/1",
+      "media_key": "3_2130433752803483648",
+      "start": 0,
+      "url": "https://t.co/q7OXai7iX6"
+     }
+    ]
+   },
+   "id": "2130433759522791891",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 687,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 5,
+    "repost_count": 0
+   },
+   "text": "https://t.co/q7OXai7iX6",
+   "url": "https://x.com/GemfinderOfX/status/2130433759522791891"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2130680002459099240",
+   "created_at": "2026-12-09T15:04:33.000Z",
+   "edit_history_post_ids": [
+    "2130680002459099240"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "x.com/bulltheoryio/s\u2026",
+      "end": 135,
+      "expanded_url": "https://twitter.com/bulltheoryio/status/2130629082840977891",
+      "start": 112,
+      "url": "https://t.co/BqpvTOawvv"
+     }
+    ]
+   },
+   "id": "2130680002459099240",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 200,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130629082840977891",
+     "type": "quoted"
+    }
+   ],
+   "text": "Won\u2019t happen in our lifetime or the next, by then Bitcoin will have been post-quantum for a while on top of it. https://t.co/BqpvTOawvv",
+   "url": "https://x.com/GemfinderOfX/status/2130680002459099240"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2129362923269316615",
+   "created_at": "2026-12-05T23:50:57.000Z",
+   "edit_history_post_ids": [
+    "2129362923269316615"
+   ],
+   "id": "2129362923269316615",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 509,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "repost_count": 0
+   },
+   "text": "Bitcoin is under attack by so much misinformation currently. I remember going through this many times over, this time we have very aggressive buyers \u201csaylor\u201d etc who have lost their belief in the system. \n\nBitcoin never dies",
+   "url": "https://x.com/GemfinderOfX/status/2129362923269316615"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_1875977917383032832"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-05T18:49:25.000Z",
+   "edit_history_post_ids": [
+    "1875977923926372683"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1871136108832047104",
+      "start": 0,
+      "username": "ape_reunionn"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/clzmJWqQRk",
+      "end": 37,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1875977923926372683/photo/1",
+      "media_key": "16_1875977917383032832",
+      "start": 14,
+      "url": "https://t.co/clzmJWqQRk"
+     }
+    ]
+   },
+   "id": "1875977923926372683",
+   "in_reply_to_user_id": "1871136108832047104",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2008,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1875975539150008450",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@ape_reunionn https://t.co/clzmJWqQRk",
+   "url": "https://x.com/GemfinderOfX/status/1875977923926372683"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-05T03:01:41.000Z",
+   "edit_history_post_ids": [
+    "1875739419355050448"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1706167039985950720",
+      "start": 0,
+      "username": "onyxdeveloper"
+     },
+     {
+      "end": 24,
+      "id": "185004271",
+      "start": 15,
+      "username": "m_marcel"
+     },
+     {
+      "end": 39,
+      "id": "1875587439030616064",
+      "start": 25,
+      "username": "Aureli0Sant0s"
+     }
+    ]
+   },
+   "id": "1875739419355050448",
+   "in_reply_to_user_id": "1706167039985950720",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 623,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1875738504552182044",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@onyxdeveloper @m_marcel @Aureli0Sant0s $2000 is a lot. So no help. But I like your number sequence definitely worth of $2000 sooner or later\u2026",
+   "url": "https://x.com/GemfinderOfX/status/1875739419355050448"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1878634183385666013",
+   "created_at": "2025-01-13T02:44:27.000Z",
+   "edit_history_post_ids": [
+    "1878634183385666013"
+   ],
+   "id": "1878634183385666013",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "repost_count": 8
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "reposted"
+    }
+   ],
+   "text": "RT @IrrationalLibs: Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you\u2026",
+   "url": "https://x.com/GemfinderOfX/status/1878634183385666013"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2024-12-22T16:19:36.000Z",
+   "edit_history_post_ids": [
+    "1870866790752141328"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "846914195635482624",
+      "start": 0,
+      "username": "Whogundoit"
+     }
+    ]
+   },
+   "id": "1870866790752141328",
+   "in_reply_to_user_id": "846914195635482624",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 4686,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 3,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870513652517978144",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Whogundoit I don\u2019t really like rainbows.",
+   "url": "https://x.com/GemfinderOfX/status/1870866790752141328"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2125092859632287745"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-24T05:03:15.000Z",
+   "edit_history_post_ids": [
+    "2125092863038124541"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/JMfUOl2OiX",
+      "end": 122,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2125092863038124541/photo/1",
+      "media_key": "3_2125092859632287745",
+      "start": 99,
+      "url": "https://t.co/JMfUOl2OiX"
+     }
+    ]
+   },
+   "id": "2125092863038124541",
+   "in_reply_to_user_id": "1478800308889395208",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 2251,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 7,
+    "repost_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Good luck to all of you still working on this. I\u2019ve seen a handful of you guys making some leeway. https://t.co/JMfUOl2OiX",
+   "url": "https://x.com/GemfinderOfX/status/2125092863038124541"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2130391382930112544",
+   "created_at": "2026-12-08T19:57:41.000Z",
+   "edit_history_post_ids": [
+    "2130391382930112544"
+   ],
+   "id": "2130391382930112544",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 854,
+    "like_count": 7,
+    "quote_count": 0,
+    "reply_count": 10,
+    "repost_count": 0
+   },
+   "text": "A few of you guys are making good headway on the puzzle!",
+   "url": "https://x.com/GemfinderOfX/status/2130391382930112544"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [1706167039985950720].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1706167039985950720",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1706167039985950720"
+  },
+  {
+   "detail": "User has been suspended: [846914195635482624].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "846914195635482624",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "846914195635482624"
+  },
+  {
+   "detail": "Could not find post with referenced_tweets.id: [2074521829272637582].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2074521829272637582",
+   "resource_type": "post",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2074521829272637582"
+  },
+  {
+   "detail": "Could not find post with referenced_tweets.id: [1875975539150008450].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1875975539150008450",
+   "resource_type": "post",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1875975539150008450"
+  },
+  {
+   "detail": "Could not find post with referenced_tweets.id: [1875738504552182044].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1875738504552182044",
+   "resource_type": "post",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1875738504552182044"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Post with referenced_tweets.id: [1870513652517978144].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1870513652517978144",
+   "resource_type": "post",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1870513652517978144"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "16_2074540721798000640",
+    "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HMo_y4raMAAWc1M.jpg",
+    "type": "animated_gif",
+    "variants": [
+     {
+      "bit_rate": 0,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/tweet_video/HMo_y4raMAAWc1M.mp4"
+     }
+    ]
+   },
+   {
+    "media_key": "16_2126384843839918081",
+    "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYJvv9jaUAEd5Ac.jpg",
+    "type": "animated_gif",
+    "variants": [
+     {
+      "bit_rate": 0,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/tweet_video/HYJvv9jaUAEd5Ac.mp4"
+     }
+    ]
+   },
+   {
+    "media_key": "3_2127289818061455360",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HYWm0ZPbwAAkMGd.jpg"
+   },
+   {
+    "media_key": "3_2130433752803483648",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZDSNe1aoAAZnst.jpg"
+   },
+   {
+    "media_key": "3_2130629008727719936",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZGDy31bwAA_YPf.jpg"
+   },
+   {
+    "media_key": "3_2130629008710828032",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZGDy3xaAAAtUYv.jpg"
+   },
+   {
+    "media_key": "16_1875977917383032832",
+    "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/GgjP-fwXwAAfX18.jpg",
+    "type": "animated_gif",
+    "variants": [
+     {
+      "bit_rate": 0,
+      "content_type": "video/mp4",
+      "url": "https://video.twimg.com/tweet_video/GgjP-fwXwAAfX18.mp4"
+     }
+    ]
+   },
+   {
+    "media_key": "3_1870319686455283713",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg"
+   },
+   {
+    "media_key": "3_2125092859632287745",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HX3YslUaAAE5Viu.jpg"
+   }
+  ],
+  "posts": [
+   {
+    "author_id": "1892625214145454080",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-03-01T02:27:57.000Z",
+    "edit_history_post_ids": [
+     "2027933832020631999"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2027933832020631999",
+    "in_reply_to_user_id": "1478800308889395208",
+    "public_metrics": {
+     "bookmark_count": 1,
+     "impression_count": 2620,
+     "like_count": 1,
+     "quote_count": 0,
+     "reply_count": 2,
+     "repost_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Decrypting your genius is the real challenge here. Give us a sign! Challenge 9vw04"
+   },
+   {
+    "author_id": "1756355234673360896",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-27T16:13:13.000Z",
+    "edit_history_post_ids": [
+     "2126348631272018331"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2126348631272018331",
+    "in_reply_to_user_id": "1478800308889395208",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 1224,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 2,
+     "repost_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX 0 meaning maybe 1 decimal base58 char, but how 9vw04 appear in the WIF since there isnt lower case in the grid."
+   },
+   {
+    "author_id": "2080231261855985664",
+    "conversation_id": "2127220691875553611",
+    "created_at": "2026-11-30T02:05:27.000Z",
+    "edit_history_post_ids": [
+     "2127222447250526623"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "2091384488903270400",
+       "start": 0,
+       "username": "actualdrater"
+      }
+     ],
+     "urls": [
+      {
+       "description": "Explore the world's largest database of name meanings & distributions; and locate your ancestors in genealogical records ordered by place.",
+       "display_url": "forebears.io",
+       "end": 37,
+       "expanded_url": "https://forebears.io/",
+       "images": [
+        {
+         "height": 486,
+         "url": "https://pbs.twimg.com/news_img/2131212553606807552/l1vT2Acp?format=jpg&name=orig",
+         "width": 890
+        },
+        {
+         "height": 150,
+         "url": "https://pbs.twimg.com/news_img/2131212553606807552/l1vT2Acp?format=jpg&name=150x150",
+         "width": 150
+        }
+       ],
+       "start": 14,
+       "status": 200,
+       "title": "Forebears Names & Genealogy",
+       "unwound_url": "https://forebears.io/",
+       "url": "https://t.co/pQgUftl3bs"
+      }
+     ]
+    },
+    "id": "2127222447250526623",
+    "in_reply_to_user_id": "2091384488903270400",
+    "public_metrics": {
+     "bookmark_count": 3761,
+     "impression_count": 3052804,
+     "like_count": 1029,
+     "quote_count": 902,
+     "reply_count": 51,
+     "repost_count": 61
+    },
+    "referenced_tweets": [
+     {
+      "id": "2127222356586205560",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@actualdrater https://t.co/pQgUftl3bs"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2130629008727719936",
+      "3_2130629008710828032"
+     ]
+    },
+    "author_id": "815942827968495616",
+    "conversation_id": "2130629082840977891",
+    "created_at": "2026-12-09T11:42:13.000Z",
+    "edit_history_post_ids": [
+     "2130629082840977891"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/7hpeaPpL68",
+       "end": 302,
+       "expanded_url": "https://x.com/BullTheoryio/status/2130629082840977891/photo/1",
+       "media_key": "3_2130629008727719936",
+       "start": 279,
+       "url": "https://t.co/7hpeaPpL68"
+      },
+      {
+       "display_url": "pic.x.com/7hpeaPpL68",
+       "end": 302,
+       "expanded_url": "https://x.com/BullTheoryio/status/2130629082840977891/photo/2",
+       "media_key": "3_2130629008710828032",
+       "start": 279,
+       "url": "https://t.co/7hpeaPpL68"
+      }
+     ]
+    },
+    "id": "2130629082840977891",
+    "public_metrics": {
+     "bookmark_count": 439,
+     "impression_count": 313407,
+     "like_count": 4304,
+     "quote_count": 147,
+     "reply_count": 211,
+     "repost_count": 527
+    },
+    "text": "BREAKING: Google says it would take 13 future quantum computers working together just to crack a single Bitcoin private key in about 21 seconds.\n\nGoogle's most advanced quantum chip today has just 105 qubits. A practical attack on Bitcoin's ECC would need hundreds of thousands. https://t.co/7hpeaPpL68"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1870319686455283713"
+     ]
+    },
+    "author_id": "1478800308889395208",
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-21T04:05:37.000Z",
+    "edit_history_post_ids": [
+     "1870319691295764655"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/ma1yVphKzN",
+       "end": 298,
+       "expanded_url": "https://x.com/IrrationalLibs/status/1870319691295764655/photo/1",
+       "media_key": "3_1870319686455283713",
+       "start": 275,
+       "url": "https://t.co/ma1yVphKzN"
+      }
+     ]
+    },
+    "id": "1870319691295764655",
+    "note_tweet": {
+     "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing proof of funds. 9vw04\n\nbc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+    },
+    "public_metrics": {
+     "bookmark_count": 87,
+     "impression_count": 41785,
+     "like_count": 63,
+     "quote_count": 2,
+     "reply_count": 136,
+     "repost_count": 8
+    },
+    "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing https://t.co/ma1yVphKzN"
+   }
+  ],
+  "users": [
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "username": "GemfinderOfX"
+   },
+   {
+    "id": "1892625214145454080",
+    "name": "Kilidius",
+    "username": "canvitis"
+   },
+   {
+    "id": "2069534327021453313",
+    "name": "GEM",
+    "username": "G3MALERT"
+   },
+   {
+    "id": "1756355234673360896",
+    "name": "puzzle solver",
+    "username": "solver1998"
+   },
+   {
+    "id": "2080231261855985664"
+   },
+   {
+    "id": "815942827968495616"
+   },
+   {
+    "id": "1871136108832047104",
+    "name": "ape reunion",
+    "username": "ape_reunionn"
+   }
+  ]
+ },
+ "meta": {
+  "result_count": 14
+ }
+}

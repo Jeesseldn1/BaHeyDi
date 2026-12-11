@@ -1,0 +1,844 @@
+{
+ "data": [
+  {
+   "created_at": "2025-02-27T23:00:14.000Z",
+   "edit_history_tweet_ids": [
+    "1895247600045154340"
+   ],
+   "id": "1895247600045154340",
+   "in_reply_to_user_id": "43775786",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 391,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1895247543157567888",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@stoolpresidente greeed",
+   "url": "https://x.com/i/status/1895247600045154340"
+  },
+  {
+   "created_at": "2025-02-23T15:43:11.000Z",
+   "edit_history_tweet_ids": [
+    "1893688062007300098"
+   ],
+   "id": "1893688062007300098",
+   "in_reply_to_user_id": "67469426",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 174,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1893687999902232806",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@dotkrueger Drop the CA then bro",
+   "url": "https://x.com/i/status/1893688062007300098"
+  },
+  {
+   "created_at": "2025-02-23T04:36:10.000Z",
+   "edit_history_tweet_ids": [
+    "1893520201330647377"
+   ],
+   "id": "1893520201330647377",
+   "in_reply_to_user_id": "44196397",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 70,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1893519081971589141",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@elonmusk Did you know GROK made a meme coin bro \ud83d\ude2d?",
+   "url": "https://x.com/i/status/1893520201330647377"
+  },
+  {
+   "created_at": "2025-02-22T21:01:04.000Z",
+   "edit_history_tweet_ids": [
+    "1893405673037127783"
+   ],
+   "id": "1893405673037127783",
+   "in_reply_to_user_id": "1881854465424457728",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 87,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1893390554479677556",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Kipcto Agreed but you need to stay active to make it happen",
+   "url": "https://x.com/i/status/1893405673037127783"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1893136757706948608"
+    ]
+   },
+   "created_at": "2025-02-22T03:15:59.000Z",
+   "edit_history_tweet_ids": [
+    "1893137633020436844"
+   ],
+   "id": "1893137633020436844",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 13
+   },
+   "referenced_tweets": [
+    {
+     "id": "1893136782205821218",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @SickOfAllRugs: An all american classic https://t.co/Gy4QI7ccVU",
+   "url": "https://x.com/i/status/1893137633020436844"
+  },
+  {
+   "created_at": "2025-02-21T21:22:25.000Z",
+   "edit_history_tweet_ids": [
+    "1893048656577609774"
+   ],
+   "id": "1893048656577609774",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 122,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@An0nymousCrypt0 One clipped people lol",
+   "url": "https://x.com/i/status/1893048656577609774"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1890805442051211264"
+    ]
+   },
+   "created_at": "2025-02-15T23:16:56.000Z",
+   "edit_history_tweet_ids": [
+    "1890903148945887380"
+   ],
+   "id": "1890903148945887380",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 0,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2783
+   },
+   "referenced_tweets": [
+    {
+     "id": "1890805446430150737",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @BRICSinfo: JUST IN: Adolf Hitler X account has an official government verification checkmark. https://t.co/2M1hSnJr0c",
+   "url": "https://x.com/i/status/1890903148945887380"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1889796139957747712"
+    ]
+   },
+   "created_at": "2025-02-12T21:58:06.000Z",
+   "edit_history_tweet_ids": [
+    "1889796143921369326"
+   ],
+   "id": "1889796143921369326",
+   "in_reply_to_user_id": "1214731728524197888",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 277,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1889785561872732658",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@9trevv Wigga                         Nigga\n\nI\u2019ll buy $NIGGA with that one sol https://t.co/a7qhpZEwoy",
+   "url": "https://x.com/i/status/1889796143921369326"
+  },
+  {
+   "created_at": "2025-02-10T06:16:46.000Z",
+   "edit_history_tweet_ids": [
+    "1888834476819808329"
+   ],
+   "id": "1888834476819808329",
+   "in_reply_to_user_id": "44196397",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 173,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1888834302999220318",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@elonmusk Fuck CONGO STUPID RUG",
+   "url": "https://x.com/i/status/1888834476819808329"
+  },
+  {
+   "created_at": "2025-02-06T00:41:47.000Z",
+   "edit_history_tweet_ids": [
+    "1887300620786581948"
+   ],
+   "id": "1887300620786581948",
+   "in_reply_to_user_id": "67469426",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 383,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1887299576178123257",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@dotkrueger @markjeffrey 2cGik7WdJJKMj5p8gjhXECQwQwz4SDkv8b9wbDQUpump post it so people stop buying scam coins",
+   "url": "https://x.com/i/status/1887300620786581948"
+  },
+  {
+   "created_at": "2025-02-06T00:37:26.000Z",
+   "edit_history_tweet_ids": [
+    "1887299529407594784"
+   ],
+   "id": "1887299529407594784",
+   "in_reply_to_user_id": "67469426",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 469,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 6,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1887296565150195959",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@dotkrueger 2cGik7WdJJKMj5p8gjhXECQwQwz4SDkv8b9wbDQUpump\n\nThis is real meme tank CA",
+   "url": "https://x.com/i/status/1887299529407594784"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_1885897447110807553"
+    ]
+   },
+   "created_at": "2025-02-02T03:46:05.000Z",
+   "edit_history_tweet_ids": [
+    "1885897452857008358"
+   ],
+   "id": "1885897452857008358",
+   "in_reply_to_user_id": "1135931330804559872",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 150,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1885896625496752363",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@P1PP3S40 @CoinbaseProsol As soon as some poor soul buys \ud83d\ude2d\ud83d\ude4f\ud83c\udffc https://t.co/DJBllsDLV3",
+   "url": "https://x.com/i/status/1885897452857008358"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_1885888489822322688"
+    ]
+   },
+   "created_at": "2025-02-02T03:10:30.000Z",
+   "edit_history_tweet_ids": [
+    "1885888495492948273"
+   ],
+   "id": "1885888495492948273",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 182,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@CoinbaseProsol https://t.co/fCoeft3bYI",
+   "url": "https://x.com/i/status/1885888495492948273"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_1885864579735179264"
+    ]
+   },
+   "created_at": "2025-02-02T01:35:29.000Z",
+   "edit_history_tweet_ids": [
+    "1885864585280012480"
+   ],
+   "id": "1885864585280012480",
+   "in_reply_to_user_id": "1885517756017094656",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 263,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1885847075637584007",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@realcoinbasesol \ud83d\ude10 https://t.co/voFX2kNrRL",
+   "url": "https://x.com/i/status/1885864585280012480"
+  },
+  {
+   "created_at": "2025-01-24T02:20:36.000Z",
+   "edit_history_tweet_ids": [
+    "1882614449456157181"
+   ],
+   "id": "1882614449456157181",
+   "in_reply_to_user_id": "1875698265297154048",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 124,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 1
+   },
+   "referenced_tweets": [
+    {
+     "id": "1882612250810388906",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@CTFatigue @frankdegods Absolutely",
+   "url": "https://x.com/i/status/1882614449456157181"
+  },
+  {
+   "created_at": "2025-01-23T22:54:11.000Z",
+   "edit_history_tweet_ids": [
+    "1882562503479333070"
+   ],
+   "id": "1882562503479333070",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 250,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@ndassolanacto Huge",
+   "url": "https://x.com/i/status/1882562503479333070"
+  },
+  {
+   "created_at": "2025-01-23T21:20:03.000Z",
+   "edit_history_tweet_ids": [
+    "1882538814151049604"
+   ],
+   "id": "1882538814151049604",
+   "in_reply_to_user_id": "1818726633039384576",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 125,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1882538741811843246",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Deceptive_X Rug imo",
+   "url": "https://x.com/i/status/1882538814151049604"
+  },
+  {
+   "created_at": "2025-01-23T20:55:33.000Z",
+   "edit_history_tweet_ids": [
+    "1882532646041141326"
+   ],
+   "id": "1882532646041141326",
+   "in_reply_to_user_id": "1827015077465108483",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 126,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "1882532495205523932",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@BoyMoon33 @Deceptive_X 50/50",
+   "url": "https://x.com/i/status/1882532646041141326"
+  },
+  {
+   "created_at": "2025-01-23T17:51:12.000Z",
+   "edit_history_tweet_ids": [
+    "1882486253641519502"
+   ],
+   "id": "1882486253641519502",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 129,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@WishOnSol Pump this shit",
+   "url": "https://x.com/i/status/1882486253641519502"
+  },
+  {
+   "created_at": "2025-01-23T17:35:49.000Z",
+   "edit_history_tweet_ids": [
+    "1882482383594910135"
+   ],
+   "id": "1882482383594910135",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 378,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@WishOnSol BRWV3DQr7Wxcm6fFkHrfKcFkvo78xroan71aVQNMxRd2",
+   "url": "https://x.com/i/status/1882482383594910135"
+  },
+  {
+   "created_at": "2025-01-22T01:11:19.000Z",
+   "edit_history_tweet_ids": [
+    "1881872239123202129"
+   ],
+   "id": "1881872239123202129",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 366,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@NicholasSt19626 50 M eow \ud83d\udc40\ud83d\udc40 $fifty",
+   "url": "https://x.com/i/status/1881872239123202129"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [1881854465424457728].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1881854465424457728",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1881854465424457728"
+  },
+  {
+   "detail": "User has been suspended: [1885517756017094656].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1885517756017094656",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1885517756017094656"
+  },
+  {
+   "detail": "User has been suspended: [1827015077465108483].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1827015077465108483",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1827015077465108483"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1893390554479677556].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1893390554479677556",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1893390554479677556"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1889785561872732658].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1889785561872732658",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1889785561872732658"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1885847075637584007].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1885847075637584007",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1885847075637584007"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1882612250810388906].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1882612250810388906",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1882612250810388906"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1882538741811843246].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1882538741811843246",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1882538741811843246"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1882532495205523932].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1882532495205523932",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1882532495205523932"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_1893136757706948608",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GkXF2dJbgAAb9uN.png"
+   },
+   {
+    "media_key": "3_1890805442051211264",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Gj19iBjWgAAFuxE.jpg"
+   },
+   {
+    "media_key": "3_1889796139957747712",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Gjnnk6QWAAAFIoR.jpg"
+   },
+   {
+    "media_key": "16_1885897447110807553",
+    "type": "animated_gif"
+   },
+   {
+    "media_key": "16_1885888489822322688",
+    "type": "animated_gif"
+   },
+   {
+    "media_key": "16_1885864579735179264",
+    "type": "animated_gif"
+   }
+  ],
+  "tweets": [
+   {
+    "attachments": {
+     "media_keys": [
+      "13_1895216270271787009"
+     ]
+    },
+    "created_at": "2025-02-27T23:00:00.000Z",
+    "edit_history_tweet_ids": [
+     "1895247543157567888"
+    ],
+    "id": "1895247543157567888",
+    "public_metrics": {
+     "bookmark_count": 101,
+     "impression_count": 674233,
+     "like_count": 1957,
+     "quote_count": 18,
+     "reply_count": 343,
+     "retweet_count": 103
+    },
+    "text": "Barstool Pizza Review - PaciDough\u2019s Pizza Joint (Toms River, NJ) https://t.co/Kizzqh2Wj3"
+   },
+   {
+    "created_at": "2025-02-23T15:42:56.000Z",
+    "edit_history_tweet_ids": [
+     "1893687999902232806"
+    ],
+    "id": "1893687999902232806",
+    "public_metrics": {
+     "bookmark_count": 2,
+     "impression_count": 35326,
+     "like_count": 171,
+     "quote_count": 4,
+     "reply_count": 100,
+     "retweet_count": 8
+    },
+    "text": "The world needs more games.\nI want something to do with my Solana."
+   },
+   {
+    "created_at": "2025-02-23T04:31:43.000Z",
+    "edit_history_tweet_ids": [
+     "1893519081971589141"
+    ],
+    "id": "1893519081971589141",
+    "public_metrics": {
+     "bookmark_count": 1347,
+     "impression_count": 33594834,
+     "like_count": 146438,
+     "quote_count": 620,
+     "reply_count": 6923,
+     "retweet_count": 16370
+    },
+    "referenced_tweets": [
+     {
+      "id": "1893518582480601255",
+      "type": "quoted"
+     }
+    ],
+    "text": "Indeed, this takes less than 5 mins https://t.co/N9F53zxfbz"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1893136757706948608"
+     ]
+    },
+    "created_at": "2025-02-22T03:12:36.000Z",
+    "edit_history_tweet_ids": [
+     "1893136782205821218"
+    ],
+    "id": "1893136782205821218",
+    "public_metrics": {
+     "bookmark_count": 1,
+     "impression_count": 26023,
+     "like_count": 76,
+     "quote_count": 0,
+     "reply_count": 22,
+     "retweet_count": 13
+    },
+    "text": "An all american classic https://t.co/Gy4QI7ccVU"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1890805442051211264"
+     ]
+    },
+    "created_at": "2025-02-15T16:48:42.000Z",
+    "edit_history_tweet_ids": [
+     "1890805446430150737"
+    ],
+    "id": "1890805446430150737",
+    "public_metrics": {
+     "bookmark_count": 2472,
+     "impression_count": 2221364,
+     "like_count": 26623,
+     "quote_count": 1008,
+     "reply_count": 1139,
+     "retweet_count": 2783
+    },
+    "text": "JUST IN: Adolf Hitler X account has an official government verification checkmark. https://t.co/2M1hSnJr0c"
+   },
+   {
+    "created_at": "2025-02-10T06:16:05.000Z",
+    "edit_history_tweet_ids": [
+     "1888834302999220318"
+    ],
+    "id": "1888834302999220318",
+    "public_metrics": {
+     "bookmark_count": 1018,
+     "impression_count": 24732658,
+     "like_count": 99844,
+     "quote_count": 417,
+     "reply_count": 4373,
+     "retweet_count": 16346
+    },
+    "referenced_tweets": [
+     {
+      "id": "1888654156262732023",
+      "type": "quoted"
+     }
+    ],
+    "text": "\ud83e\udd14 https://t.co/Q3JCB2dy7F"
+   },
+   {
+    "created_at": "2025-02-06T00:37:37.000Z",
+    "edit_history_tweet_ids": [
+     "1887299576178123257"
+    ],
+    "id": "1887299576178123257",
+    "public_metrics": {
+     "bookmark_count": 2,
+     "impression_count": 18858,
+     "like_count": 71,
+     "quote_count": 3,
+     "reply_count": 41,
+     "retweet_count": 6
+    },
+    "text": "Mark Jeffery @markjeffrey will join as a meme judge on MEME TANK Friday. He's written two books on Bitcoin and has been hodling since 2013, so it's going to be tough to convince him to buy your token, but ya never know.\n\nActually just kidding. He likes meme coins. See you fri."
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "7_1887295949241823232"
+     ]
+    },
+    "created_at": "2025-02-06T00:25:40.000Z",
+    "edit_history_tweet_ids": [
+     "1887296565150195959"
+    ],
+    "id": "1887296565150195959",
+    "public_metrics": {
+     "bookmark_count": 49,
+     "impression_count": 47763,
+     "like_count": 294,
+     "quote_count": 10,
+     "reply_count": 81,
+     "retweet_count": 23
+    },
+    "text": "New Video.\nBitcoin #1. Solana #2. https://t.co/oWABaYdyp4"
+   },
+   {
+    "created_at": "2025-02-02T03:42:48.000Z",
+    "edit_history_tweet_ids": [
+     "1885896625496752363"
+    ],
+    "id": "1885896625496752363",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 130,
+     "like_count": 2,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 0
+    },
+    "text": "@CoinbaseProsol Full scam"
+   }
+  ],
+  "users": [
+   {
+    "id": "43775786",
+    "name": "Dave Portnoy",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2031028919751573504/m_4Tu1Hv_normal.jpg",
+    "username": "stoolpresidente",
+    "verified": false
+   },
+   {
+    "id": "67469426",
+    "name": "Fred Krueger",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1890773958217039873/fs1JeXuj_normal.jpg",
+    "username": "dotkrueger",
+    "verified": false
+   },
+   {
+    "id": "44196397",
+    "name": "Elon Musk",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+    "username": "elonmusk",
+    "verified": false
+   },
+   {
+    "id": "1214731728524197888",
+    "name": "Trevv",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1992386034353528832/arP6jyvt_normal.jpg",
+    "username": "9trevv",
+    "verified": false
+   },
+   {
+    "id": "1135931330804559872",
+    "name": "theARFH",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2115080732125036545/hgTXlpzo_normal.jpg",
+    "username": "P1PP3S40",
+    "verified": false
+   },
+   {
+    "id": "1875698265297154048",
+    "name": "Fatigue \ud83e\udd8d\ud83e\udd8d",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2096217866664349696/fFZ-6ecJ_normal.jpg",
+    "username": "CTFatigue",
+    "verified": false
+   },
+   {
+    "id": "1818726633039384576",
+    "name": "SUN AI",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1884258218714750976/U5oltPcN_normal.jpg",
+    "username": "Chinese_SunAI",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1895247600045154340",
+  "next_token": "b26v89c19zqg8o3frr9quqqnlhtyq2whp14rz6t1fi16l",
+  "oldest_id": "1881872239123202129",
+  "result_count": 21
+ }
+}

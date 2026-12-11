@@ -1,0 +1,1071 @@
+{
+ "data": [
+  {
+   "conversation_id": "2130716105316642937",
+   "created_at": "2026-12-09T17:28:00.000Z",
+   "edit_history_tweet_ids": [
+    "2130716105316642937"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "description": "Gem Finder's 9vw04 Puzzle description, solution and private key",
+      "display_url": "privatekeys.pw/puzzles/9vw04",
+      "end": 87,
+      "expanded_url": "https://privatekeys.pw/puzzles/9vw04",
+      "images": [
+       {
+        "height": 1224,
+        "url": "https://pbs.twimg.com/news_img/2130463526917750784/FKNyaywo?format=jpg&name=orig",
+        "width": 1155
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2130463526917750784/FKNyaywo?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 64,
+      "status": 200,
+      "title": "Gem Finder's 9vw04 Puzzle - Private Keys Directory",
+      "unwound_url": "https://privatekeys.pw/puzzles/9vw04",
+      "url": "https://t.co/pOOddxP64B"
+     }
+    ]
+   },
+   "id": "2130716105316642937",
+   "text": "This is a good starting place if you are attempting my puzzle!\n\nhttps://t.co/pOOddxP64B",
+   "url": "https://x.com/i/status/2130716105316642937"
+  },
+  {
+   "conversation_id": "2130391382930112544",
+   "created_at": "2026-12-09T00:44:56.000Z",
+   "edit_history_tweet_ids": [
+    "2130463673206616566"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1430961053714821123",
+      "start": 0,
+      "username": "mouthwash_eth"
+     }
+    ]
+   },
+   "id": "2130463673206616566",
+   "in_reply_to_user_id": "1430961053714821123",
+   "referenced_tweets": [
+    {
+     "id": "2130446596181524958",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@mouthwash_eth Wouldn\u2019t be much of a puzzle if I said so, you got it a few people are so so close",
+   "url": "https://x.com/i/status/2130463673206616566"
+  },
+  {
+   "conversation_id": "2130391382930112544",
+   "created_at": "2026-12-08T22:22:23.000Z",
+   "edit_history_tweet_ids": [
+    "2130427801325154716"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1430961053714821123",
+      "start": 0,
+      "username": "mouthwash_eth"
+     }
+    ]
+   },
+   "id": "2130427801325154716",
+   "in_reply_to_user_id": "1430961053714821123",
+   "referenced_tweets": [
+    {
+     "id": "2130400809145745897",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@mouthwash_eth Rainbow table my friend \ud83d\ude0a",
+   "url": "https://x.com/i/status/2130427801325154716"
+  },
+  {
+   "conversation_id": "2130391382930112544",
+   "created_at": "2026-12-08T19:57:41.000Z",
+   "edit_history_tweet_ids": [
+    "2130391382930112544"
+   ],
+   "id": "2130391382930112544",
+   "text": "A few of you guys are making good headway on the puzzle!",
+   "url": "https://x.com/i/status/2130391382930112544"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-24T22:29:37.000Z",
+   "edit_history_tweet_ids": [
+    "2125356189613781186"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "3432302308",
+      "start": 0,
+      "username": "nossAAposta"
+     }
+    ]
+   },
+   "id": "2125356189613781186",
+   "in_reply_to_user_id": "3432302308",
+   "referenced_tweets": [
+    {
+     "id": "2125348199900807196",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nossAAposta I\u2019d say a little bit of understanding with math would be helpful (ai can do it if you couldn\u2019t) but the main thing is utility of the repeated hints \u201c\ud83c\udf08\u201d",
+   "url": "https://x.com/i/status/2125356189613781186"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2124012725181485057"
+    ]
+   },
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-21T05:31:11.000Z",
+   "edit_history_tweet_ids": [
+    "2124012727668748461"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "585344456",
+      "start": 0,
+      "username": "ByteBoss_"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/FIfHbHtGBs",
+      "end": 302,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2124012727668748461/photo/1",
+      "media_key": "3_2124012725181485057",
+      "start": 279,
+      "url": "https://t.co/FIfHbHtGBs"
+     }
+    ]
+   },
+   "id": "2124012727668748461",
+   "in_reply_to_user_id": "585344456",
+   "referenced_tweets": [
+    {
+     "id": "2123974851635335172",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@ByteBoss_ Yes you are correct, it\u2019s meant to be a puzzle remember? I\u2019ve given a lot of clues and 1 person was really close. Everything I\u2019ve said and wrote has a reason even if technically not \u201ccorrect\u201d\n\nThe main idea of this is not taking things at face value. \n\nBest of luck \ud83d\udcaa https://t.co/FIfHbHtGBs",
+   "url": "https://x.com/i/status/2124012727668748461"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-11-16T21:08:14.000Z",
+   "edit_history_tweet_ids": [
+    "2122436606015713739"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 8,
+      "id": "705097719019220992",
+      "start": 0,
+      "username": "nukucux"
+     },
+     {
+      "end": 21,
+      "id": "3432302308",
+      "start": 9,
+      "username": "nossAAposta"
+     }
+    ]
+   },
+   "id": "2122436606015713739",
+   "in_reply_to_user_id": "705097719019220992",
+   "referenced_tweets": [
+    {
+     "id": "2122423781939720533",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nukucux @nossAAposta Yes it is a 0 ( zero ) not a \u201co\u201d and yes it appears as is in the WIF",
+   "url": "https://x.com/i/status/2122436606015713739"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2074540721798000640"
+    ]
+   },
+   "conversation_id": "2074521829272637582",
+   "created_at": "2026-07-07T17:07:07.000Z",
+   "edit_history_tweet_ids": [
+    "2074540727653314593"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "2069534327021453313",
+      "start": 0,
+      "username": "G3MALERT"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/zRxPBfNNhT",
+      "end": 62,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2074540727653314593/photo/1",
+      "media_key": "16_2074540721798000640",
+      "start": 39,
+      "url": "https://t.co/zRxPBfNNhT"
+     }
+    ]
+   },
+   "id": "2074540727653314593",
+   "in_reply_to_user_id": "2069534327021453313",
+   "referenced_tweets": [
+    {
+     "id": "2074521829272637582",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@G3MALERT There is another gem finder\u2026 https://t.co/zRxPBfNNhT",
+   "url": "https://x.com/i/status/2074540727653314593"
+  },
+  {
+   "conversation_id": "2071823173621080111",
+   "created_at": "2026-06-30T05:09:10.000Z",
+   "edit_history_tweet_ids": [
+    "2071823336632713230"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "2024679536110292994",
+      "start": 0,
+      "username": "Supermanonchain"
+     }
+    ]
+   },
+   "id": "2071823336632713230",
+   "in_reply_to_user_id": "2024679536110292994",
+   "referenced_tweets": [
+    {
+     "id": "2071823173621080111",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Supermanonchain You put food on my family\u2019s table bro thank you \ud83d\ude4f\ud83c\udffc",
+   "url": "https://x.com/i/status/2071823336632713230"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2070920435802443776",
+     "3_2070920435781488640",
+     "3_2070920435781586944"
+    ]
+   },
+   "conversation_id": "2070920439459885225",
+   "created_at": "2026-06-27T17:21:23.000Z",
+   "edit_history_tweet_ids": [
+    "2070920439459885225"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 38,
+      "start": 33,
+      "tag": "CWIF"
+     },
+     {
+      "end": 239,
+      "start": 234,
+      "tag": "CWIF"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 172,
+      "id": "973261472",
+      "start": 162,
+      "username": "blknoiz06"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/nZcPHdz1OV",
+      "end": 303,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2070920439459885225/photo/1",
+      "media_key": "3_2070920435802443776",
+      "start": 280,
+      "url": "https://t.co/nZcPHdz1OV"
+     },
+     {
+      "display_url": "pic.x.com/nZcPHdz1OV",
+      "end": 303,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2070920439459885225/photo/2",
+      "media_key": "3_2070920435781488640",
+      "start": 280,
+      "url": "https://t.co/nZcPHdz1OV"
+     },
+     {
+      "display_url": "pic.x.com/nZcPHdz1OV",
+      "end": 303,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2070920439459885225/photo/3",
+      "media_key": "3_2070920435781586944",
+      "start": 280,
+      "url": "https://t.co/nZcPHdz1OV"
+     }
+    ]
+   },
+   "id": "2070920439459885225",
+   "note_tweet": {
+    "entities": {
+     "cashtags": [
+      {
+       "end": 38,
+       "start": 33,
+       "tag": "CWIF"
+      },
+      {
+       "end": 239,
+       "start": 234,
+       "tag": "CWIF"
+      },
+      {
+       "end": 427,
+       "start": 418,
+       "tag": "Buttcoin"
+      },
+      {
+       "end": 484,
+       "start": 476,
+       "tag": "Jotchua"
+      },
+      {
+       "end": 573,
+       "start": 568,
+       "tag": "CWIF"
+      }
+     ],
+     "mentions": [
+      {
+       "end": 172,
+       "id": "973261472",
+       "start": 162,
+       "username": "blknoiz06"
+      },
+      {
+       "end": 380,
+       "id": "1918387270245068800",
+       "start": 370,
+       "username": "Suggrnaut"
+      }
+     ]
+    },
+    "text": "The next big runner on Solana is $CWIF why you might ask? Cat wif hat was the earliest pfp cult on the internet, has been seem more on the web than Dog Wif hat \n\n@blknoiz06 asked for a cat coin that will run, so we gave him it the OG $CWIF minted 2 years ago. He has also claimed upwards of $10k from rewards, the catalyst for our coin.\n\nOur CTO lead is none other than @Suggrnaut who showed his due diligence sending $Buttcoin to its highs.\n\nOur charts are looking just like $Jotchua before it take off, your seeing this early for a reason don\u2019t miss out. \n\nJoin the $CWIF team and join the future"
+   },
+   "text": "The next big runner on Solana is $CWIF why you might ask? Cat wif hat was the earliest pfp cult on the internet, has been seem more on the web than Dog Wif hat \n\n@blknoiz06 asked for a cat coin that will run, so we gave him it the OG $CWIF minted 2 years ago. He has also claimed https://t.co/nZcPHdz1OV",
+   "url": "https://x.com/i/status/2070920439459885225"
+  },
+  {
+   "conversation_id": "2070871430191800832",
+   "created_at": "2026-06-27T14:22:15.000Z",
+   "edit_history_tweet_ids": [
+    "2070875359738994830"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 16,
+      "start": 11,
+      "tag": "CWIF"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 10,
+      "id": "973261472",
+      "start": 0,
+      "username": "blknoiz06"
+     }
+    ]
+   },
+   "id": "2070875359738994830",
+   "in_reply_to_user_id": "973261472",
+   "referenced_tweets": [
+    {
+     "id": "2070872043147374602",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@blknoiz06 $CWIF has given you a lot towards this! Help the OG cat wif hat out",
+   "url": "https://x.com/i/status/2070875359738994830"
+  },
+  {
+   "conversation_id": "2070874171777728920",
+   "created_at": "2026-06-27T14:21:07.000Z",
+   "edit_history_tweet_ids": [
+    "2070875073821724714"
+   ],
+   "id": "2070875073821724714",
+   "in_reply_to_user_id": "2069872628261699584",
+   "referenced_tweets": [
+    {
+     "id": "2070874171777728920",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@catwifhatOGSOL First cat wif hat to billions \ud83d\udc8e",
+   "url": "https://x.com/i/status/2070875073821724714"
+  },
+  {
+   "conversation_id": "2070739945333915989",
+   "created_at": "2026-06-27T06:02:50.000Z",
+   "edit_history_tweet_ids": [
+    "2070749679684636783"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "2510926592",
+      "start": 0,
+      "username": "Kingstaccz"
+     }
+    ]
+   },
+   "id": "2070749679684636783",
+   "in_reply_to_user_id": "2510926592",
+   "referenced_tweets": [
+    {
+     "id": "2070739945333915989",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Kingstaccz Be chads and but the OG cat wif hat \n\nB2jVg7mdwzUGDeS63ZMHs6wHKchpTwBwZmuBJUZQEF3q",
+   "url": "https://x.com/i/status/2070749679684636783"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2070610288886403072"
+    ],
+    "media_source_tweet_id": [
+     "2070610415013224811"
+    ]
+   },
+   "conversation_id": "2070635837151477870",
+   "created_at": "2026-06-26T22:30:28.000Z",
+   "edit_history_tweet_ids": [
+    "2070635837151477870"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "2065519198642552832",
+      "start": 3,
+      "username": "ares2_"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/ytYKZLv9Pa",
+      "end": 114,
+      "expanded_url": "https://x.com/ares2_/status/2070610415013224811/video/1",
+      "media_key": "13_2070610288886403072",
+      "start": 91,
+      "url": "https://t.co/ytYKZLv9Pa"
+     }
+    ]
+   },
+   "id": "2070635837151477870",
+   "referenced_tweets": [
+    {
+     "id": "2070610415013224811",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ares2_: cat wif hat will bring the nostalgia meme behavior we\u2019ve been waiting for \n\n\ud83d\udc31\ud83d\udc52 https://t.co/ytYKZLv9Pa",
+   "url": "https://x.com/i/status/2070635837151477870"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2070510246926135296"
+    ],
+    "media_source_tweet_id": [
+     "2070510250231259545"
+    ]
+   },
+   "conversation_id": "2070512551969059272",
+   "created_at": "2026-06-26T14:20:35.000Z",
+   "edit_history_tweet_ids": [
+    "2070512551969059272"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 53,
+      "start": 48,
+      "tag": "CWIF"
+     },
+     {
+      "end": 91,
+      "start": 87,
+      "tag": "WIF"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1918387270245068800",
+      "start": 3,
+      "username": "Suggrnaut"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/3dRqQaWMSD",
+      "end": 135,
+      "expanded_url": "https://x.com/Suggrnaut/status/2070510250231259545/photo/1",
+      "media_key": "3_2070510246926135296",
+      "start": 112,
+      "url": "https://t.co/3dRqQaWMSD"
+     }
+    ]
+   },
+   "id": "2070512551969059272",
+   "referenced_tweets": [
+    {
+     "id": "2070510250231259545",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @Suggrnaut: If you use reverse image search, $CWIF has actually been used more than $WIF across the internet https://t.co/3dRqQaWMSD",
+   "url": "https://x.com/i/status/2070512551969059272"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2026-03-01T02:33:16.000Z",
+   "edit_history_tweet_ids": [
+    "2027935170003931610"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1892625214145454080",
+      "start": 0,
+      "username": "canvitis"
+     }
+    ]
+   },
+   "id": "2027935170003931610",
+   "in_reply_to_user_id": "1892625214145454080",
+   "referenced_tweets": [
+    {
+     "id": "2027933832020631999",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@canvitis Okay you have been very persistent and I admire that I will reply with a clue for you!",
+   "url": "https://x.com/i/status/2027935170003931610"
+  },
+  {
+   "conversation_id": "2021827663070216649",
+   "created_at": "2026-02-12T06:04:13.000Z",
+   "edit_history_tweet_ids": [
+    "2021827663070216649"
+   ],
+   "id": "2021827663070216649",
+   "text": "I just managed to brute force a bitcoin private key\u2026\n\nI will provide proof later in a much longer thread. \n\nI wish I was kidding but I\u2019m not, I did not know this was possible",
+   "url": "https://x.com/i/status/2021827663070216649"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [2024679536110292994].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "2024679536110292994",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2024679536110292994"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [2074521829272637582].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2074521829272637582",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2074521829272637582"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2071823173621080111].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2071823173621080111",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "2071823173621080111"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [2070874171777728920].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2070874171777728920",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2070874171777728920"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_2124012725181485057",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HXoCUe7aEAEzJMi.jpg"
+   },
+   {
+    "media_key": "16_2074540721798000640",
+    "type": "animated_gif"
+   },
+   {
+    "media_key": "3_2070920435802443776",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HL1jKgYaEAA3Wn_.jpg"
+   },
+   {
+    "media_key": "3_2070920435781488640",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HL1jKgTaUAASYld.jpg"
+   },
+   {
+    "media_key": "3_2070920435781586944",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HL1jKgTb0AApEhP.jpg"
+   },
+   {
+    "media_key": "13_2070610288886403072",
+    "type": "video"
+   },
+   {
+    "media_key": "3_2070510246926135296",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HLvuGXvWsAAe9c_.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "conversation_id": "2130391382930112544",
+    "created_at": "2026-12-08T23:37:04.000Z",
+    "edit_history_tweet_ids": [
+     "2130446596181524958"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2130446596181524958",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "2130427801325154716",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Is the rainbow table meant to look up a hash of text extracted from the post, or the Bitcoin address/public-key hash?"
+   },
+   {
+    "conversation_id": "2130391382930112544",
+    "created_at": "2026-12-08T20:35:08.000Z",
+    "edit_history_tweet_ids": [
+     "2130400809145745897"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2130400809145745897",
+    "in_reply_to_user_id": "1478800308889395208",
+    "note_tweet": {
+     "text": "I have 2 questions please \ud83d\ude4f \n\nWhen you say the 0 in 9vw04 appears unchanged in the WIF, do you mean the final, wallet-importable WIF or an intermediate representation?\u201d Standard Base58Check WIF cannot contain 0.\n\nIs ******9vw04********************9vw04 an actual positional template, or only an example showing the token twice?"
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130391382930112544",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX I have 2 questions please \ud83d\ude4f \n\nWhen you say the 0 in 9vw04 appears unchanged in the WIF, do you mean the final, wallet-importable WIF or an intermediate representation?\u201d Standard Base58Check WIF cannot contain 0.\n\nIs ******9vw04********************9vw04 an actual positional"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-24T21:57:52.000Z",
+    "edit_history_tweet_ids": [
+     "2125348199900807196"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2125348199900807196",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "2125092863038124541",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Hi! Tracking your posts in real time to solve the challenge.\nCongrats! Without a direct hint: does this require a technical mindset (dev/math) or riddles/irony?"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-21T03:00:40.000Z",
+    "edit_history_tweet_ids": [
+     "2123974851635335172"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      },
+      {
+       "end": 27,
+       "id": "1478800308889395208",
+       "start": 14,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2123974851635335172",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX @GemfinderOfX The full Base58 alphabet, every character a WIF can contain:\n\n123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz\n\nThere is no 0 in it; it's excluded with O, I and l to avoid confusion. So a WIF cannot literally contain \"9vw04\". How does that square?"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-11-16T20:17:16.000Z",
+    "edit_history_tweet_ids": [
+     "2122423781939720533"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      },
+      {
+       "end": 26,
+       "id": "3432302308",
+       "start": 14,
+       "username": "nossAAposta"
+      }
+     ]
+    },
+    "id": "2122423781939720533",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "2122360237651025956",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX @nossAAposta in \"9vw04\", is the 0 actually a lowercase o, and do those 5 characters appear in the final WIF exactly as written?"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2070872039888502784",
+      "3_2070872039875907584"
+     ]
+    },
+    "conversation_id": "2070871430191800832",
+    "created_at": "2026-06-27T14:09:04.000Z",
+    "edit_history_tweet_ids": [
+     "2070872043147374602"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/0zUk81cgqR",
+       "end": 268,
+       "expanded_url": "https://x.com/blknoiz06/status/2070872043147374602/photo/1",
+       "media_key": "3_2070872039888502784",
+       "start": 245,
+       "url": "https://t.co/0zUk81cgqR"
+      },
+      {
+       "display_url": "pic.x.com/0zUk81cgqR",
+       "end": 268,
+       "expanded_url": "https://x.com/blknoiz06/status/2070872043147374602/photo/2",
+       "media_key": "3_2070872039875907584",
+       "start": 245,
+       "url": "https://t.co/0zUk81cgqR"
+      }
+     ]
+    },
+    "id": "2070872043147374602",
+    "in_reply_to_user_id": "973261472",
+    "referenced_tweets": [
+     {
+      "id": "2070871430191800832",
+      "type": "replied_to"
+     }
+    ],
+    "text": "ive been sent like $200k in a week just off the fee sharing, high confidence a pump airdrop would be trenches stimmy just like jito airdrop was in 2023 &amp; would start solana bull run\n\nthey really need to make a way to claim these in bulk tho https://t.co/0zUk81cgqR"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2070739942074949632"
+     ]
+    },
+    "conversation_id": "2070739945333915989",
+    "created_at": "2026-06-27T05:24:10.000Z",
+    "edit_history_tweet_ids": [
+     "2070739945333915989"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "fomo.family/r/Kingstaccz",
+       "end": 67,
+       "expanded_url": "https://fomo.family/r/Kingstaccz",
+       "start": 44,
+       "unwound_url": "https://fomo.family/r/Kingstaccz",
+       "url": "https://t.co/rveR0UKEft"
+      },
+      {
+       "display_url": "pic.x.com/7h6MCHvMWQ",
+       "end": 91,
+       "expanded_url": "https://x.com/Kingstaccz/status/2070739945333915989/photo/1",
+       "media_key": "3_2070739942074949632",
+       "start": 68,
+       "url": "https://t.co/7h6MCHvMWQ"
+      }
+     ]
+    },
+    "id": "2070739945333915989",
+    "text": "Follow me on fomo I\u2019ll send you some Maybe\n\nhttps://t.co/rveR0UKEft https://t.co/7h6MCHvMWQ"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2070610288886403072"
+     ]
+    },
+    "conversation_id": "2070610415013224811",
+    "created_at": "2026-06-26T20:49:27.000Z",
+    "edit_history_tweet_ids": [
+     "2070610415013224811"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/ytYKZLv9Pa",
+       "end": 102,
+       "expanded_url": "https://x.com/ares2_/status/2070610415013224811/video/1",
+       "media_key": "13_2070610288886403072",
+       "start": 79,
+       "url": "https://t.co/ytYKZLv9Pa"
+      }
+     ]
+    },
+    "id": "2070610415013224811",
+    "text": "cat wif hat will bring the nostalgia meme behavior we\u2019ve been waiting for \n\n\ud83d\udc31\ud83d\udc52 https://t.co/ytYKZLv9Pa"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2070510246926135296",
+      "3_2070510246959722496"
+     ]
+    },
+    "conversation_id": "2070510250231259545",
+    "created_at": "2026-06-26T14:11:26.000Z",
+    "edit_history_tweet_ids": [
+     "2070510250231259545"
+    ],
+    "entities": {
+     "cashtags": [
+      {
+       "end": 38,
+       "start": 33,
+       "tag": "CWIF"
+      },
+      {
+       "end": 76,
+       "start": 72,
+       "tag": "WIF"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/3dRqQaWMSD",
+       "end": 120,
+       "expanded_url": "https://x.com/Suggrnaut/status/2070510250231259545/photo/1",
+       "media_key": "3_2070510246926135296",
+       "start": 97,
+       "url": "https://t.co/3dRqQaWMSD"
+      },
+      {
+       "display_url": "pic.x.com/3dRqQaWMSD",
+       "end": 120,
+       "expanded_url": "https://x.com/Suggrnaut/status/2070510250231259545/photo/2",
+       "media_key": "3_2070510246959722496",
+       "start": 97,
+       "url": "https://t.co/3dRqQaWMSD"
+      }
+     ]
+    },
+    "id": "2070510250231259545",
+    "text": "If you use reverse image search, $CWIF has actually been used more than $WIF across the internet https://t.co/3dRqQaWMSD"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2026-03-01T02:27:57.000Z",
+    "edit_history_tweet_ids": [
+     "2027933832020631999"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      }
+     ]
+    },
+    "id": "2027933832020631999",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Decrypting your genius is the real challenge here. Give us a sign! Challenge 9vw04"
+   }
+  ],
+  "users": [
+   {
+    "id": "1430961053714821123",
+    "name": "Mouthwash BIP-347",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1922385620816613376/30c7PxFU_normal.jpg",
+    "username": "mouthwash_eth",
+    "verified": false
+   },
+   {
+    "id": "3432302308",
+    "name": "Nossa Aposta",
+    "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+    "username": "nossAAposta",
+    "verified": false
+   },
+   {
+    "id": "585344456",
+    "name": "ByteBoss",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1775357095082098688/yMrFUPyf_normal.jpg",
+    "username": "ByteBoss_",
+    "verified": false
+   },
+   {
+    "id": "705097719019220992",
+    "name": "Nuku",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2033827938546946048/1j5GxjFI_normal.jpg",
+    "username": "nukucux",
+    "verified": false
+   },
+   {
+    "id": "2069534327021453313",
+    "name": "GEM",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2071713248135495680/6K4ffmjo_normal.jpg",
+    "username": "G3MALERT",
+    "verified": false
+   },
+   {
+    "id": "973261472",
+    "name": "Ansem \ud83d\udc02\ud83c\udc04\ufe0f",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2120295476029194240/GxsF3s-A_normal.jpg",
+    "username": "blknoiz06",
+    "verified": false
+   },
+   {
+    "id": "2069872628261699584",
+    "name": "BULL",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2116950897464946688/HN4wHiEh_normal.jpg",
+    "username": "delusionalbulll",
+    "verified": false
+   },
+   {
+    "id": "2510926592",
+    "name": "on",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2126514762250891264/-v8wEKAr_normal.jpg",
+    "username": "Kingstaccz",
+    "verified": false
+   },
+   {
+    "id": "1892625214145454080",
+    "name": "Kilidius",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1951458472903712769/v1849Fit_normal.jpg",
+    "username": "canvitis",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2130716105316642937",
+  "next_token": "b26v89c19zqg8o3jueehfpwvhk7w9fhopr5hebr1szurh",
+  "oldest_id": "2021827663070216649",
+  "result_count": 17
+ }
+}

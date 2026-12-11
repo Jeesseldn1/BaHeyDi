@@ -1076,3 +1076,16 @@ Distinction: unlike HYP-001 (lag as a digit predictor), item 30 (fixed-geometry 
 | Totals | 176 traces, 88 unique strings, **528 unique EC, 0 hits** |
 
 **Verdict:** MISS. No `SOLUTION.txt`. The fixed-geometry part does avoid the zero-freeze, but hashes of these traces do not match. The lag-equality filter kills walks within at most 2 steps from these starts, so lag-as-filter does not supply a long selection path.
+
+## 2026-12-11 — Author timeline audit (@GemfinderOfX) — no tests run
+
+Full write-up: `research/author_timeline_audit_2026-12-11.md` (raw public API pages in `research/audit_2026-12-11/`). 520 author posts scanned; 31 in the puzzle thread (22 already logged, 9 newly filed). **No new method clue; stall unchanged.**
+
+Overlooked / under-logged (now in `clues/sources/`):
+- **Dec 8 reply attribution fix.** "Rainbow table my friend 😊" (2130427801325154716) replies to mouthwash_eth's Q1 (is the `0` in the *final* WIF or an *intermediate* representation; is the 36-char mask a positional template or just an example), NOT to the post-text-vs-address-hash question. Q2 got "Wouldn't be much of a puzzle if I said so, you got it a few people are so so close". Interpretation lead only (HOLD): the author's single reply on zero/mask-as-template was the rainbow table. File `gemfinderofx-2026-12-08-2130391382930112544.md`.
+- Jan 5 2025 candy/"taste the rainbow"-style GIF to @ape_reunionn (1875977923926372683), 18 min before the logged `WIF` reply; parent deleted; media saved to `clues/newclue/audit_2026-12-11/`.
+- Jan 5 2025 "$2000 is a lot. So no help. But I like your number sequence…" (1875739419355050448): parent deleted, sequence unrecoverable.
+- Standalone source files for "Your getting very very close" (1875410147432132678), "He's close ngl" (1878632322008010994, with same-session RT + hint-burst timeline), Mar 1 2026 lead-in (2027935170003931610), Nov 27 BINGO GIF context (answers solver1998's zero/lowercase question), Dec 8 diagram + Alcyone_x thread, launch-night promo replies, minor-reply inventory.
+- Checked and dismissed as noise: Nov 30 surname screenshot, Dec 5/Dec 9 opinion/quantum posts, Jul 2026 "another gem finder" meme GIF, Feb 12 2026 "brute force a bitcoin private key" (meme-coin engagement bait with no follow-up), Dec 12 2024 personal Bitcoin post.
+- Third-party corrections: a reply claiming the pubkey is unexposed is wrong (exposed by pre-puzzle spends; our oracle is right); @nossAAposta had already posted the full 26-letter hidden column `SIGFEDCAPNQXLHKJMBORZYWVUT` on 2026-12-02 (= reversed ORDER; matches our model).
+- Limitation: author *originals* 2024-12-01 → 2026-02-11 not paged exhaustively (thread-scoped + keyword searches found nothing there).

@@ -1,0 +1,590 @@
+{
+ "data": [
+  {
+   "conversation_id": "1881869837779321127",
+   "created_at": "2025-01-22T01:06:08.000Z",
+   "edit_history_tweet_ids": [
+    "1881870934321381689"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 23,
+      "start": 17,
+      "tag": "FIFTY"
+     }
+    ]
+   },
+   "id": "1881870934321381689",
+   "text": "@NicholasSt19626 $FIFTY",
+   "url": "https://x.com/i/status/1881870934321381689"
+  },
+  {
+   "conversation_id": "1881869053918429282",
+   "created_at": "2025-01-22T00:59:08.000Z",
+   "edit_history_tweet_ids": [
+    "1881869170339696918"
+   ],
+   "id": "1881869170339696918",
+   "text": "@NicholasSt19626 LFGGG 100x",
+   "url": "https://x.com/i/status/1881869170339696918"
+  },
+  {
+   "conversation_id": "1881866329222721961",
+   "created_at": "2025-01-22T00:55:12.000Z",
+   "edit_history_tweet_ids": [
+    "1881868183180866000"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 34,
+      "start": 28,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 27,
+      "id": "618539620",
+      "start": 17,
+      "username": "IcedKnife"
+     }
+    ]
+   },
+   "id": "1881868183180866000",
+   "text": "@NicholasSt19626 @IcedKnife $FIFTY all the way",
+   "url": "https://x.com/i/status/1881868183180866000"
+  },
+  {
+   "conversation_id": "1881838976069427235",
+   "created_at": "2025-01-21T22:59:22.000Z",
+   "edit_history_tweet_ids": [
+    "1881839029643272335"
+   ],
+   "id": "1881839029643272335",
+   "text": "@NicholasSt19626 Niggas in Paris",
+   "url": "https://x.com/i/status/1881839029643272335"
+  },
+  {
+   "conversation_id": "1881821128030912696",
+   "created_at": "2025-01-21T22:02:09.000Z",
+   "edit_history_tweet_ids": [
+    "1881824630161461520"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 21,
+      "start": 15,
+      "tag": "fifty"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1781414677488029696",
+      "start": 0,
+      "username": "ShifterCrypto"
+     }
+    ]
+   },
+   "id": "1881824630161461520",
+   "in_reply_to_user_id": "1781414677488029696",
+   "referenced_tweets": [
+    {
+     "id": "1881821128030912696",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@ShifterCrypto $fifty only",
+   "url": "https://x.com/i/status/1881824630161461520"
+  },
+  {
+   "conversation_id": "1881815789407465549",
+   "created_at": "2025-01-21T21:30:31.000Z",
+   "edit_history_tweet_ids": [
+    "1881816669108236632"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 24,
+      "start": 18,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1502733964808650754",
+      "start": 0,
+      "username": "SolJakey"
+     },
+     {
+      "end": 17,
+      "id": "951329744804392960",
+      "start": 10,
+      "username": "solana"
+     }
+    ]
+   },
+   "id": "1881816669108236632",
+   "in_reply_to_user_id": "1502733964808650754",
+   "referenced_tweets": [
+    {
+     "id": "1881815789407465549",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@SolJakey @solana $FIFTY BABY",
+   "url": "https://x.com/i/status/1881816669108236632"
+  },
+  {
+   "conversation_id": "1881801441226219893",
+   "created_at": "2025-01-21T20:32:03.000Z",
+   "edit_history_tweet_ids": [
+    "1881801955875688651"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 18,
+      "start": 12,
+      "tag": "fifty"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1355014327988707329",
+      "start": 0,
+      "username": "JakeGagain"
+     }
+    ]
+   },
+   "id": "1881801955875688651",
+   "in_reply_to_user_id": "1355014327988707329",
+   "referenced_tweets": [
+    {
+     "id": "1881801441226219893",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@JakeGagain $fifty",
+   "url": "https://x.com/i/status/1881801955875688651"
+  },
+  {
+   "conversation_id": "1881801441226219893",
+   "created_at": "2025-01-21T20:31:58.000Z",
+   "edit_history_tweet_ids": [
+    "1881801937924051040"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 18,
+      "start": 12,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1355014327988707329",
+      "start": 0,
+      "username": "JakeGagain"
+     }
+    ]
+   },
+   "id": "1881801937924051040",
+   "in_reply_to_user_id": "1355014327988707329",
+   "referenced_tweets": [
+    {
+     "id": "1881801441226219893",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@JakeGagain $FIFTY",
+   "url": "https://x.com/i/status/1881801937924051040"
+  },
+  {
+   "conversation_id": "1881800917563093347",
+   "created_at": "2025-01-21T20:30:54.000Z",
+   "edit_history_tweet_ids": [
+    "1881801666418405879"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 55,
+      "start": 49,
+      "tag": "fifty"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 28,
+      "id": "289395584",
+      "start": 17,
+      "username": "TeTheGamer"
+     }
+    ]
+   },
+   "id": "1881801666418405879",
+   "text": "@NicholasSt19626 @TeTheGamer This man is a beast $fifty",
+   "url": "https://x.com/i/status/1881801666418405879"
+  },
+  {
+   "conversation_id": "1881707766693376132",
+   "created_at": "2025-01-21T18:15:41.000Z",
+   "edit_history_tweet_ids": [
+    "1881767641062543715"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 27,
+      "id": "1268498766887358467",
+      "start": 17,
+      "username": "ollycubes"
+     },
+     {
+      "end": 32,
+      "id": "113259973",
+      "start": 28,
+      "username": "TJR"
+     }
+    ]
+   },
+   "id": "1881767641062543715",
+   "text": "@NicholasSt19626 @ollycubes @TJR Oh he sure does \ud83d\udc40",
+   "url": "https://x.com/i/status/1881767641062543715"
+  },
+  {
+   "conversation_id": "1881756216663355449",
+   "created_at": "2025-01-21T17:30:48.000Z",
+   "edit_history_tweet_ids": [
+    "1881756343226503427"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 42,
+      "start": 36,
+      "tag": "fifty"
+     }
+    ]
+   },
+   "id": "1881756343226503427",
+   "text": "@NicholasSt19626 Absolutely mad man $fifty",
+   "url": "https://x.com/i/status/1881756343226503427"
+  },
+  {
+   "conversation_id": "1881751232307720610",
+   "created_at": "2025-01-21T17:11:32.000Z",
+   "edit_history_tweet_ids": [
+    "1881751494925635737"
+   ],
+   "id": "1881751494925635737",
+   "text": "@NicholasSt19626 Send it to the moon",
+   "url": "https://x.com/i/status/1881751494925635737"
+  },
+  {
+   "conversation_id": "1881751232307720610",
+   "created_at": "2025-01-21T17:11:24.000Z",
+   "edit_history_tweet_ids": [
+    "1881751462142980467"
+   ],
+   "id": "1881751462142980467",
+   "text": "@NicholasSt19626 Holy shit \ud83d\udc40\ud83d\udc40\ud83d\udc40\ud83d\udc40",
+   "url": "https://x.com/i/status/1881751462142980467"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1881743528578994176"
+    ]
+   },
+   "conversation_id": "1881742751219511594",
+   "created_at": "2025-01-21T16:39:54.000Z",
+   "edit_history_tweet_ids": [
+    "1881743532899336390"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ZEGNH86XkJ",
+      "end": 53,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1881743532899336390/photo/1",
+      "media_key": "3_1881743528578994176",
+      "start": 30,
+      "url": "https://t.co/ZEGNH86XkJ"
+     }
+    ]
+   },
+   "id": "1881743532899336390",
+   "text": "@NicholasSt19626 Thank you \ud83d\ude4f\ud83c\udffc https://t.co/ZEGNH86XkJ",
+   "url": "https://x.com/i/status/1881743532899336390"
+  },
+  {
+   "conversation_id": "1881649095628206235",
+   "created_at": "2025-01-21T15:16:08.000Z",
+   "edit_history_tweet_ids": [
+    "1881722452847563122"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1834346574299693057",
+      "start": 0,
+      "username": "Lennoxbgp"
+     },
+     {
+      "end": 26,
+      "id": "1874525141507686400",
+      "start": 11,
+      "username": "cryptobeastsol"
+     },
+     {
+      "end": 40,
+      "id": "1235148742631862273",
+      "start": 27,
+      "username": "WhaleInsider"
+     }
+    ]
+   },
+   "id": "1881722452847563122",
+   "in_reply_to_user_id": "1834346574299693057",
+   "referenced_tweets": [
+    {
+     "id": "1881700189934911782",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Lennoxbgp @cryptobeastsol @WhaleInsider @NicholasSt19626 No problem now send me 40% \ud83d\udc40 jk enjoy the money bro!!",
+   "url": "https://x.com/i/status/1881722452847563122"
+  },
+  {
+   "conversation_id": "1881649095628206235",
+   "created_at": "2025-01-21T13:33:41.000Z",
+   "edit_history_tweet_ids": [
+    "1881696670293098574"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1834346574299693057",
+      "start": 0,
+      "username": "Lennoxbgp"
+     },
+     {
+      "end": 26,
+      "id": "1874525141507686400",
+      "start": 11,
+      "username": "cryptobeastsol"
+     },
+     {
+      "end": 40,
+      "id": "1235148742631862273",
+      "start": 27,
+      "username": "WhaleInsider"
+     }
+    ]
+   },
+   "id": "1881696670293098574",
+   "in_reply_to_user_id": "1834346574299693057",
+   "referenced_tweets": [
+    {
+     "id": "1881694549921456598",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Lennoxbgp @cryptobeastsol @WhaleInsider @NicholasSt19626 Connect your phantom wallet to it and then buy it up bro",
+   "url": "https://x.com/i/status/1881696670293098574"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_1881743528578994176",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Gh1LxPNXUAAlwYT.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1881821123341426688"
+     ]
+    },
+    "conversation_id": "1881821128030912696",
+    "created_at": "2025-01-21T21:48:14.000Z",
+    "edit_history_tweet_ids": [
+     "1881821128030912696"
+    ],
+    "entities": {
+     "cashtags": [
+      {
+       "end": 37,
+       "start": 31,
+       "tag": "BEENZ"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/M0NhLrqbLz",
+       "end": 169,
+       "expanded_url": "https://x.com/ShifterCrypto/status/1881821128030912696/photo/1",
+       "media_key": "3_1881821123341426688",
+       "start": 146,
+       "url": "https://t.co/M0NhLrqbLz"
+      }
+     ]
+    },
+    "id": "1881821128030912696",
+    "text": "All these morons selling their $BEENZ\n\nI am stacking this the most \n\nI love this coin bc they have a GREAT narrative and community \n\n50M is coded https://t.co/M0NhLrqbLz"
+   },
+   {
+    "conversation_id": "1881815789407465549",
+    "created_at": "2025-01-21T21:27:01.000Z",
+    "edit_history_tweet_ids": [
+     "1881815789407465549"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "951329744804392960",
+       "start": 3,
+       "username": "solana"
+      }
+     ]
+    },
+    "id": "1881815789407465549",
+    "text": "Yo @solana \n\nCan I identify as the official SOLANA mascot.\n\nI dont want a salary or pay."
+   },
+   {
+    "conversation_id": "1881801441226219893",
+    "created_at": "2025-01-21T20:30:00.000Z",
+    "edit_history_tweet_ids": [
+     "1881801441226219893"
+    ],
+    "entities": {
+     "cashtags": [
+      {
+       "end": 6,
+       "start": 0,
+       "tag": "TRUMP"
+      }
+     ]
+    },
+    "id": "1881801441226219893",
+    "text": "$TRUMP To 100 Billion. \n\nBelieve It."
+   },
+   {
+    "conversation_id": "1881649095628206235",
+    "created_at": "2025-01-21T13:47:40.000Z",
+    "edit_history_tweet_ids": [
+     "1881700189934911782"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 31,
+       "id": "1874525141507686400",
+       "start": 16,
+       "username": "cryptobeastsol"
+      },
+      {
+       "end": 45,
+       "id": "1235148742631862273",
+       "start": 32,
+       "username": "WhaleInsider"
+      }
+     ]
+    },
+    "id": "1881700189934911782",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1881696670293098574",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs @cryptobeastsol @WhaleInsider @NicholasSt19626 Did It thanks a lot"
+   },
+   {
+    "conversation_id": "1881649095628206235",
+    "created_at": "2025-01-21T13:25:15.000Z",
+    "edit_history_tweet_ids": [
+     "1881694549921456598"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 31,
+       "id": "1874525141507686400",
+       "start": 16,
+       "username": "cryptobeastsol"
+      },
+      {
+       "end": 45,
+       "id": "1235148742631862273",
+       "start": 32,
+       "username": "WhaleInsider"
+      }
+     ]
+    },
+    "id": "1881694549921456598",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1881694490567848332",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs @cryptobeastsol @WhaleInsider @NicholasSt19626 How ?"
+   }
+  ],
+  "users": [
+   {
+    "id": "1781414677488029696",
+    "name": "Crypto Shifter",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1847102757481725952/6FmBz1M9_normal.jpg",
+    "username": "ShifterCrypto",
+    "verified": false
+   },
+   {
+    "id": "1502733964808650754",
+    "name": "Jakey",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129457805673603072/VQe_qr3H_normal.jpg",
+    "username": "SolJakey",
+    "verified": false
+   },
+   {
+    "id": "1355014327988707329",
+    "name": "JAKE",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1806052408726069248/Ox-lEJLE_normal.jpg",
+    "username": "JakeGagain",
+    "verified": false
+   },
+   {
+    "id": "1834346574299693057",
+    "name": "Lennox dorn",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1834346656814317568/X2A0UAag_normal.png",
+    "username": "Lennoxbgp",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1881870934321381689",
+  "next_token": "b26v89c19zqg8o3frr9qumht1sffw4bl9lvh0fhoea4jh",
+  "oldest_id": "1881696670293098574",
+  "result_count": 16
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "data": [
+  {
+   "created_at": "2026-12-11T01:10:01.000Z",
+   "edit_history_tweet_ids": [
+    "2131194763277942921"
+   ],
+   "id": "2131194763277942921",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 95,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "21,000,001",
+   "url": "https://x.com/i/status/2131194763277942921"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2131084862018973697"
+    ]
+   },
+   "created_at": "2026-12-10T17:53:20.000Z",
+   "edit_history_tweet_ids": [
+    "2131084865080848834"
+   ],
+   "id": "2131084865080848834",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 164,
+    "like_count": 4,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "Art this is art. https://t.co/uUipIrvn40",
+   "url": "https://x.com/i/status/2131084865080848834"
+  },
+  {
+   "created_at": "2026-12-09T17:28:00.000Z",
+   "edit_history_tweet_ids": [
+    "2130716105316642937"
+   ],
+   "id": "2130716105316642937",
+   "public_metrics": {
+    "bookmark_count": 10,
+    "impression_count": 1363,
+    "like_count": 5,
+    "quote_count": 0,
+    "reply_count": 4,
+    "retweet_count": 1
+   },
+   "text": "This is a good starting place if you are attempting my puzzle!\n\nhttps://t.co/pOOddxP64B",
+   "url": "https://x.com/i/status/2130716105316642937"
+  },
+  {
+   "created_at": "2026-12-09T15:18:48.000Z",
+   "edit_history_tweet_ids": [
+    "2130683588765188429"
+   ],
+   "id": "2130683588765188429",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 325,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130645536331944150",
+     "type": "quoted"
+    }
+   ],
+   "text": "Block 138,725 ifykyk https://t.co/0x9UG21Zfp",
+   "url": "https://x.com/i/status/2130683588765188429"
+  },
+  {
+   "created_at": "2026-12-09T15:06:38.000Z",
+   "edit_history_tweet_ids": [
+    "2130680526818402387"
+   ],
+   "id": "2130680526818402387",
+   "in_reply_to_user_id": "1815142207243915264",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 113,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130531422809080029",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Alcyone_x No worries",
+   "url": "https://x.com/i/status/2130680526818402387"
+  },
+  {
+   "created_at": "2026-12-09T15:04:33.000Z",
+   "edit_history_tweet_ids": [
+    "2130680002459099240"
+   ],
+   "id": "2130680002459099240",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 200,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130629082840977891",
+     "type": "quoted"
+    }
+   ],
+   "text": "Won\u2019t happen in our lifetime or the next, by then Bitcoin will have been post-quantum for a while on top of it. https://t.co/BqpvTOawvv",
+   "url": "https://x.com/i/status/2130680002459099240"
+  },
+  {
+   "created_at": "2026-12-09T00:44:56.000Z",
+   "edit_history_tweet_ids": [
+    "2130463673206616566"
+   ],
+   "id": "2130463673206616566",
+   "in_reply_to_user_id": "1430961053714821123",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 233,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130446596181524958",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@mouthwash_eth Wouldn\u2019t be much of a puzzle if I said so, you got it a few people are so so close",
+   "url": "https://x.com/i/status/2130463673206616566"
+  },
+  {
+   "created_at": "2026-12-09T00:44:10.000Z",
+   "edit_history_tweet_ids": [
+    "2130463478624473333"
+   ],
+   "id": "2130463478624473333",
+   "in_reply_to_user_id": "1815142207243915264",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 240,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130451745952207168",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Alcyone_x https://t.co/pOOddxP64B",
+   "url": "https://x.com/i/status/2130463478624473333"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2130433752803483648"
+    ]
+   },
+   "created_at": "2026-12-08T22:46:04.000Z",
+   "edit_history_tweet_ids": [
+    "2130433759522791891"
+   ],
+   "id": "2130433759522791891",
+   "public_metrics": {
+    "bookmark_count": 1,
+    "impression_count": 687,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 5,
+    "retweet_count": 0
+   },
+   "text": "https://t.co/q7OXai7iX6",
+   "url": "https://x.com/i/status/2130433759522791891"
+  },
+  {
+   "created_at": "2026-12-08T22:22:32.000Z",
+   "edit_history_tweet_ids": [
+    "2130427835227701381"
+   ],
+   "id": "2130427835227701381",
+   "in_reply_to_user_id": "1892625214145454080",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 185,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130425011232227667",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@canvitis Good luck",
+   "url": "https://x.com/i/status/2130427835227701381"
+  },
+  {
+   "created_at": "2026-12-08T22:22:23.000Z",
+   "edit_history_tweet_ids": [
+    "2130427801325154716"
+   ],
+   "id": "2130427801325154716",
+   "in_reply_to_user_id": "1430961053714821123",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 269,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 2,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2130400809145745897",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@mouthwash_eth Rainbow table my friend \ud83d\ude0a",
+   "url": "https://x.com/i/status/2130427801325154716"
+  },
+  {
+   "created_at": "2026-12-08T19:57:41.000Z",
+   "edit_history_tweet_ids": [
+    "2130391382930112544"
+   ],
+   "id": "2130391382930112544",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 854,
+    "like_count": 7,
+    "quote_count": 0,
+    "reply_count": 10,
+    "retweet_count": 0
+   },
+   "text": "A few of you guys are making good headway on the puzzle!",
+   "url": "https://x.com/i/status/2130391382930112544"
+  },
+  {
+   "created_at": "2026-12-05T23:50:57.000Z",
+   "edit_history_tweet_ids": [
+    "2129362923269316615"
+   ],
+   "id": "2129362923269316615",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 509,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "Bitcoin is under attack by so much misinformation currently. I remember going through this many times over, this time we have very aggressive buyers \u201csaylor\u201d etc who have lost their belief in the system. \n\nBitcoin never dies",
+   "url": "https://x.com/i/status/2129362923269316615"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_2131084862018973697",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZMiZBracAEVh1D.jpg"
+   },
+   {
+    "media_key": "3_2130433752803483648",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HZDSNe1aoAAZnst.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2130645305766899712"
+     ]
+    },
+    "created_at": "2026-12-09T12:47:35.000Z",
+    "edit_history_tweet_ids": [
+     "2130645536331944150"
+    ],
+    "id": "2130645536331944150",
+    "public_metrics": {
+     "bookmark_count": 118,
+     "impression_count": 75662,
+     "like_count": 255,
+     "quote_count": 8,
+     "reply_count": 82,
+     "retweet_count": 17
+    },
+    "text": "Clavicular says he knows who Satoshi is and will reveal him in 2 weeks\n\nHe's not the first one\n\nFrom a cartel boss to Elon Musk, the hunt for Satoshi is wild:\n\n2011: Michael Clear, a 23-year-old cryptography student. The New Yorker thought they'd found Satoshi. He denied it https://t.co/KkczVkeohZ"
+   },
+   {
+    "created_at": "2026-12-09T05:14:09.000Z",
+    "edit_history_tweet_ids": [
+     "2130531422809080029"
+    ],
+    "id": "2130531422809080029",
+    "in_reply_to_user_id": "1478800308889395208",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 144,
+     "like_count": 1,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130463478624473333",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX well, impressive .\n\nthanks"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2130629008727719936",
+      "3_2130629008710828032"
+     ]
+    },
+    "created_at": "2026-12-09T11:42:13.000Z",
+    "edit_history_tweet_ids": [
+     "2130629082840977891"
+    ],
+    "id": "2130629082840977891",
+    "public_metrics": {
+     "bookmark_count": 439,
+     "impression_count": 313398,
+     "like_count": 4304,
+     "quote_count": 147,
+     "reply_count": 211,
+     "retweet_count": 527
+    },
+    "text": "BREAKING: Google says it would take 13 future quantum computers working together just to crack a single Bitcoin private key in about 21 seconds.\n\nGoogle's most advanced quantum chip today has just 105 qubits. A practical attack on Bitcoin's ECC would need hundreds of thousands. https://t.co/7hpeaPpL68"
+   },
+   {
+    "created_at": "2026-12-08T23:37:04.000Z",
+    "edit_history_tweet_ids": [
+     "2130446596181524958"
+    ],
+    "id": "2130446596181524958",
+    "in_reply_to_user_id": "1478800308889395208",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 225,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130427801325154716",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Is the rainbow table meant to look up a hash of text extracted from the post, or the Bitcoin address/public-key hash?"
+   },
+   {
+    "created_at": "2026-12-08T23:57:32.000Z",
+    "edit_history_tweet_ids": [
+     "2130451745952207168"
+    ],
+    "id": "2130451745952207168",
+    "in_reply_to_user_id": "1478800308889395208",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 232,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130433759522791891",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX thought that it's a joke and i still think that it is.\n\ncan you share the wallet addy?"
+   },
+   {
+    "created_at": "2026-12-08T22:11:18.000Z",
+    "edit_history_tweet_ids": [
+     "2130425011232227667"
+    ],
+    "id": "2130425011232227667",
+    "in_reply_to_user_id": "1478800308889395208",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 197,
+     "like_count": 1,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130391382930112544",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX Working puzzle"
+   },
+   {
+    "created_at": "2026-12-08T20:35:08.000Z",
+    "edit_history_tweet_ids": [
+     "2130400809145745897"
+    ],
+    "id": "2130400809145745897",
+    "in_reply_to_user_id": "1478800308889395208",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 288,
+     "like_count": 1,
+     "quote_count": 0,
+     "reply_count": 2,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2130391382930112544",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX I have 2 questions please \ud83d\ude4f \n\nWhen you say the 0 in 9vw04 appears unchanged in the WIF, do you mean the final, wallet-importable WIF or an intermediate representation?\u201d Standard Base58Check WIF cannot contain 0.\n\nIs ******9vw04********************9vw04 an actual positional"
+   }
+  ],
+  "users": [
+   {
+    "id": "1815142207243915264",
+    "name": "Alcyone",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2012303225148362752/IH3VVMMK_normal.jpg",
+    "username": "Alcyone_x",
+    "verified": false
+   },
+   {
+    "id": "1430961053714821123",
+    "name": "Mouthwash BIP-347",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1922385620816613376/30c7PxFU_normal.jpg",
+    "username": "mouthwash_eth",
+    "verified": false
+   },
+   {
+    "id": "1892625214145454080",
+    "name": "Kilidius",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1951458472903712769/v1849Fit_normal.jpg",
+    "username": "canvitis",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2131194763277942921",
+  "next_token": "b26v89c19zqg8o3juzoz4iqtoo8ohx4d8pnsgr0xbae0t",
+  "oldest_id": "2129362923269316615",
+  "result_count": 13
+ }
+}

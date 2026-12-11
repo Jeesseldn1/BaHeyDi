@@ -1,0 +1,885 @@
+{
+ "data": [
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881694213613699288",
+   "created_at": "2025-01-21T13:25:14.000Z",
+   "edit_history_tweet_ids": [
+    "1881694546981159070"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 21,
+      "start": 15,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 14,
+      "id": "166751745",
+      "start": 0,
+      "username": "RyanAFournier"
+     }
+    ]
+   },
+   "id": "1881694546981159070",
+   "in_reply_to_user_id": "166751745",
+   "referenced_tweets": [
+    {
+     "id": "1881694213613699288",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@RyanAFournier $FIFTY",
+   "url": "https://x.com/GemfinderOfX/status/1881694546981159070"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881649095628206235",
+   "created_at": "2025-01-21T13:25:01.000Z",
+   "edit_history_tweet_ids": [
+    "1881694490567848332"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1834346574299693057",
+      "start": 0,
+      "username": "Lennoxbgp"
+     },
+     {
+      "end": 26,
+      "id": "1874525141507686400",
+      "start": 11,
+      "username": "cryptobeastsol"
+     },
+     {
+      "end": 40,
+      "id": "1235148742631862273",
+      "start": 27,
+      "username": "WhaleInsider"
+     }
+    ],
+    "urls": [
+     {
+      "description": "Pump.fun is the fairest way to launch and trade memecoins on Solana. Coins are instantly tradable on a transparent bonding curve \u2014 no liquidity to seed, no presales, no team allocations.",
+      "display_url": "pump.fun",
+      "end": 92,
+      "expanded_url": "http://pump.fun",
+      "images": [
+       {
+        "height": 537,
+        "url": "https://pbs.twimg.com/news_img/2129702136493518848/tdFLchQh?format=jpg&name=orig",
+        "width": 1024
+       },
+       {
+        "height": 150,
+        "url": "https://pbs.twimg.com/news_img/2129702136493518848/tdFLchQh?format=jpg&name=150x150",
+        "width": 150
+       }
+      ],
+      "start": 69,
+      "status": 200,
+      "title": "Pump.fun \u2014 Launch and trade memecoins on Solana",
+      "unwound_url": "https://pump.fun/",
+      "url": "https://t.co/G959pFTFrq"
+     }
+    ]
+   },
+   "id": "1881694490567848332",
+   "in_reply_to_user_id": "1834346574299693057",
+   "referenced_tweets": [
+    {
+     "id": "1881690678100730211",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Lennoxbgp @cryptobeastsol @WhaleInsider @NicholasSt19626 Go through https://t.co/G959pFTFrq",
+   "url": "https://x.com/GemfinderOfX/status/1881694490567848332"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881692686346002790",
+   "created_at": "2025-01-21T13:18:27.000Z",
+   "edit_history_tweet_ids": [
+    "1881692836690837917"
+   ],
+   "id": "1881692836690837917",
+   "text": "@NicholasSt19626 Let\u2019s goooooo",
+   "url": "https://x.com/GemfinderOfX/status/1881692836690837917"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881649095628206235",
+   "created_at": "2025-01-21T13:00:12.000Z",
+   "edit_history_tweet_ids": [
+    "1881688245928632701"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 53,
+      "start": 47,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1874525141507686400",
+      "start": 0,
+      "username": "cryptobeastsol"
+     },
+     {
+      "end": 29,
+      "id": "1235148742631862273",
+      "start": 16,
+      "username": "WhaleInsider"
+     }
+    ]
+   },
+   "id": "1881688245928632701",
+   "in_reply_to_user_id": "1874525141507686400",
+   "referenced_tweets": [
+    {
+     "id": "1881687886439096504",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@cryptobeastsol @WhaleInsider @NicholasSt19626 $FIFTY WILL BE GENERATIONAL WEALTH",
+   "url": "https://x.com/GemfinderOfX/status/1881688245928632701"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881676720690065597",
+   "created_at": "2025-01-21T12:36:55.000Z",
+   "edit_history_tweet_ids": [
+    "1881682387010220256"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 22,
+      "start": 16,
+      "tag": "fifty"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1874525141507686400",
+      "start": 0,
+      "username": "cryptobeastsol"
+     }
+    ]
+   },
+   "id": "1881682387010220256",
+   "in_reply_to_user_id": "1874525141507686400",
+   "referenced_tweets": [
+    {
+     "id": "1881676720690065597",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@cryptobeastsol $fifty",
+   "url": "https://x.com/GemfinderOfX/status/1881682387010220256"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881676720690065597",
+   "created_at": "2025-01-21T12:32:49.000Z",
+   "edit_history_tweet_ids": [
+    "1881681352845820084"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 22,
+      "start": 16,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1874525141507686400",
+      "start": 0,
+      "username": "cryptobeastsol"
+     }
+    ]
+   },
+   "id": "1881681352845820084",
+   "in_reply_to_user_id": "1874525141507686400",
+   "referenced_tweets": [
+    {
+     "id": "1881676720690065597",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@cryptobeastsol $FIFTY",
+   "url": "https://x.com/GemfinderOfX/status/1881681352845820084"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881679685622645141",
+   "created_at": "2025-01-21T12:28:39.000Z",
+   "edit_history_tweet_ids": [
+    "1881680304043385030"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 21,
+      "start": 15,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 14,
+      "id": "166751745",
+      "start": 0,
+      "username": "RyanAFournier"
+     }
+    ]
+   },
+   "id": "1881680304043385030",
+   "in_reply_to_user_id": "166751745",
+   "referenced_tweets": [
+    {
+     "id": "1881679685622645141",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@RyanAFournier $FIFTY is even wilder",
+   "url": "https://x.com/GemfinderOfX/status/1881680304043385030"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881664079728984423",
+   "created_at": "2025-01-21T11:28:25.000Z",
+   "edit_history_tweet_ids": [
+    "1881665147716120898"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 15,
+      "start": 9,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 8,
+      "id": "1024699964071522305",
+      "start": 0,
+      "username": "moonpay"
+     }
+    ]
+   },
+   "id": "1881665147716120898",
+   "in_reply_to_user_id": "1024699964071522305",
+   "referenced_tweets": [
+    {
+     "id": "1881664079728984423",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@moonpay $FIFTY GM",
+   "url": "https://x.com/GemfinderOfX/status/1881665147716120898"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881648451361837059",
+   "created_at": "2025-01-21T10:25:06.000Z",
+   "edit_history_tweet_ids": [
+    "1881649212016013383"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 15,
+      "start": 9,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 8,
+      "id": "357312062",
+      "start": 0,
+      "username": "Bitcoin"
+     }
+    ]
+   },
+   "id": "1881649212016013383",
+   "in_reply_to_user_id": "357312062",
+   "referenced_tweets": [
+    {
+     "id": "1881648451361837059",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Bitcoin $FIFTY",
+   "url": "https://x.com/GemfinderOfX/status/1881649212016013383"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881647975681974447",
+   "created_at": "2025-01-21T10:24:54.000Z",
+   "edit_history_tweet_ids": [
+    "1881649162439258409"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 21,
+      "start": 15,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 14,
+      "id": "166751745",
+      "start": 0,
+      "username": "RyanAFournier"
+     }
+    ]
+   },
+   "id": "1881649162439258409",
+   "in_reply_to_user_id": "166751745",
+   "referenced_tweets": [
+    {
+     "id": "1881647975681974447",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@RyanAFournier $FIFTY this won\u2019t get you rugged like TikTok coin",
+   "url": "https://x.com/GemfinderOfX/status/1881649162439258409"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881639957124829434",
+   "created_at": "2025-01-21T09:50:28.000Z",
+   "edit_history_tweet_ids": [
+    "1881640499368600050"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 21,
+      "start": 15,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1723654725378215936",
+      "start": 0,
+      "username": "SajwaniCrypto"
+     }
+    ]
+   },
+   "id": "1881640499368600050",
+   "in_reply_to_user_id": "1723654725378215936",
+   "referenced_tweets": [
+    {
+     "id": "1881639957124829434",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@SajwaniCrypto $FIFTY",
+   "url": "https://x.com/GemfinderOfX/status/1881640499368600050"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881638210826355102",
+   "created_at": "2025-01-21T09:50:06.000Z",
+   "edit_history_tweet_ids": [
+    "1881640406498361416"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 23,
+      "start": 17,
+      "tag": "FIFTY"
+     }
+    ]
+   },
+   "id": "1881640406498361416",
+   "in_reply_to_user_id": "1833441729703227392",
+   "referenced_tweets": [
+    {
+     "id": "1881638210826355102",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@barronmemeonsol $FIFTY",
+   "url": "https://x.com/GemfinderOfX/status/1881640406498361416"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881632957569626507",
+   "created_at": "2025-01-21T09:49:31.000Z",
+   "edit_history_tweet_ids": [
+    "1881640259018260547"
+   ],
+   "id": "1881640259018260547",
+   "text": "@NicholasSt19626 Awesome shit bro",
+   "url": "https://x.com/GemfinderOfX/status/1881640259018260547"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881637044373581839",
+   "created_at": "2025-01-21T09:39:35.000Z",
+   "edit_history_tweet_ids": [
+    "1881637757220737077"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 15,
+      "start": 9,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 8,
+      "id": "1389913567671975937",
+      "start": 0,
+      "username": "cb_doge"
+     }
+    ]
+   },
+   "id": "1881637757220737077",
+   "in_reply_to_user_id": "1389913567671975937",
+   "referenced_tweets": [
+    {
+     "id": "1881637044373581839",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@cb_doge $FIFTY",
+   "url": "https://x.com/GemfinderOfX/status/1881637757220737077"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881637671451365835",
+   "created_at": "2025-01-21T09:39:14.000Z",
+   "edit_history_tweet_ids": [
+    "1881637671451365835"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 6,
+      "start": 0,
+      "tag": "FIFTY"
+     }
+    ]
+   },
+   "id": "1881637671451365835",
+   "text": "$FIFTY is easily a 1000x",
+   "url": "https://x.com/GemfinderOfX/status/1881637671451365835"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881634340125429805",
+   "created_at": "2025-01-21T09:35:55.000Z",
+   "edit_history_tweet_ids": [
+    "1881636834180243580"
+   ],
+   "entities": {
+    "cashtags": [
+     {
+      "end": 20,
+      "start": 14,
+      "tag": "FIFTY"
+     }
+    ],
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1235148742631862273",
+      "start": 0,
+      "username": "WhaleInsider"
+     }
+    ]
+   },
+   "id": "1881636834180243580",
+   "in_reply_to_user_id": "1235148742631862273",
+   "referenced_tweets": [
+    {
+     "id": "1881634340125429805",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@WhaleInsider $FIFTY is the new fad bro easiest 1000x",
+   "url": "https://x.com/GemfinderOfX/status/1881636834180243580"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "1881615227864936887",
+   "created_at": "2025-01-21T08:10:03.000Z",
+   "edit_history_tweet_ids": [
+    "1881615227864936887"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "t.co/AC15vTrerl",
+      "end": 54,
+      "expanded_url": "https://t.co/AC15vTrerl",
+      "start": 31,
+      "url": "https://t.co/AC15vTrerl"
+     }
+    ]
+   },
+   "id": "1881615227864936887",
+   "referenced_tweets": [
+    {
+     "id": "1881605611970064401",
+     "type": "quoted"
+    }
+   ],
+   "text": "Fuck it we ride already up 80% https://t.co/AC15vTrerl",
+   "url": "https://x.com/GemfinderOfX/status/1881615227864936887"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [1874525141507686400].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1874525141507686400",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874525141507686400"
+  },
+  {
+   "detail": "User has been suspended: [1874525141507686400].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1874525141507686400",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874525141507686400"
+  },
+  {
+   "detail": "User has been suspended: [1874525141507686400].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1874525141507686400",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874525141507686400"
+  },
+  {
+   "detail": "User has been suspended: [1723654725378215936].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1723654725378215936",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1723654725378215936"
+  },
+  {
+   "detail": "User has been suspended: [1833441729703227392].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1833441729703227392",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1833441729703227392"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1881687886439096504].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1881687886439096504",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1881687886439096504"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1881676720690065597].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1881676720690065597",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1881676720690065597"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1881676720690065597].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1881676720690065597",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1881676720690065597"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1881639957124829434].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1881639957124829434",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1881639957124829434"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1881638210826355102].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1881638210826355102",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1881638210826355102"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1881605611970064401].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1881605611970064401",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1881605611970064401"
+  }
+ ],
+ "includes": {
+  "tweets": [
+   {
+    "author_id": "166751745",
+    "conversation_id": "1881694213613699288",
+    "created_at": "2025-01-21T13:23:55.000Z",
+    "edit_history_tweet_ids": [
+     "1881694213613699288"
+    ],
+    "id": "1881694213613699288",
+    "text": "If the Mayor of Washington DC is defying Presidential pardons, wouldn\u2019t that make them eligible to be arrested themselves?"
+   },
+   {
+    "author_id": "1834346574299693057",
+    "conversation_id": "1881649095628206235",
+    "created_at": "2025-01-21T13:09:52.000Z",
+    "edit_history_tweet_ids": [
+     "1881690678100730211"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 31,
+       "id": "1874525141507686400",
+       "start": 16,
+       "username": "cryptobeastsol"
+      },
+      {
+       "end": 45,
+       "id": "1235148742631862273",
+       "start": 32,
+       "username": "WhaleInsider"
+      }
+     ]
+    },
+    "id": "1881690678100730211",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1881688245928632701",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs @cryptobeastsol @WhaleInsider @NicholasSt19626 Can\u2019t swap it into sol why ? Phantom says can\u2019t swap"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1881679682610909185"
+     ]
+    },
+    "author_id": "166751745",
+    "conversation_id": "1881679685622645141",
+    "created_at": "2025-01-21T12:26:11.000Z",
+    "edit_history_tweet_ids": [
+     "1881679685622645141"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/sVYXKwA762",
+       "end": 46,
+       "expanded_url": "https://x.com/RyanAFournier/status/1881679685622645141/photo/1",
+       "media_key": "3_1881679682610909185",
+       "start": 23,
+       "url": "https://t.co/sVYXKwA762"
+      }
+     ]
+    },
+    "id": "1881679685622645141",
+    "text": "This is actually wild\u2026 https://t.co/sVYXKwA762"
+   },
+   {
+    "author_id": "1024699964071522305",
+    "conversation_id": "1881664079728984423",
+    "created_at": "2025-01-21T11:24:10.000Z",
+    "edit_history_tweet_ids": [
+     "1881664079728984423"
+    ],
+    "id": "1881664079728984423",
+    "text": "gm!"
+   },
+   {
+    "author_id": "357312062",
+    "conversation_id": "1881648451361837059",
+    "created_at": "2025-01-21T10:22:04.000Z",
+    "edit_history_tweet_ids": [
+     "1881648451361837059"
+    ],
+    "id": "1881648451361837059",
+    "text": "\u20ac99,298.84"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1881647972766654464"
+     ]
+    },
+    "author_id": "166751745",
+    "conversation_id": "1881647975681974447",
+    "created_at": "2025-01-21T10:20:11.000Z",
+    "edit_history_tweet_ids": [
+     "1881647975681974447"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/Go5Y9k0IGv",
+       "end": 44,
+       "expanded_url": "https://x.com/RyanAFournier/status/1881647975681974447/photo/1",
+       "media_key": "3_1881647972766654464",
+       "start": 21,
+       "url": "https://t.co/Go5Y9k0IGv"
+      }
+     ]
+    },
+    "id": "1881647975681974447",
+    "text": "Oh this is too good\u2026 https://t.co/Go5Y9k0IGv"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1881637035485904896"
+     ]
+    },
+    "author_id": "1389913567671975937",
+    "conversation_id": "1881637044373581839",
+    "created_at": "2025-01-21T09:36:45.000Z",
+    "edit_history_tweet_ids": [
+     "1881637044373581839"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/OOtSBZ2Nhh",
+       "end": 133,
+       "expanded_url": "https://x.com/cb_doge/status/1881637044373581839/photo/1",
+       "media_key": "3_1881637035485904896",
+       "start": 110,
+       "url": "https://t.co/OOtSBZ2Nhh"
+      }
+     ]
+    },
+    "id": "1881637044373581839",
+    "text": "BREAKING: Elon Musk has surpassed 213 million followers. He is the most followed and interacted account on \ud835\udd4f. https://t.co/OOtSBZ2Nhh"
+   },
+   {
+    "author_id": "1235148742631862273",
+    "conversation_id": "1881634340125429805",
+    "created_at": "2025-01-21T09:26:00.000Z",
+    "edit_history_tweet_ids": [
+     "1881634340125429805"
+    ],
+    "entities": {
+     "cashtags": [
+      {
+       "end": 6,
+       "start": 0,
+       "tag": "TRUMP"
+      }
+     ]
+    },
+    "id": "1881634340125429805",
+    "text": "$TRUMP is looking good today.\n\nDo you understand?"
+   }
+  ],
+  "users": [
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129362204160122880/oEaWMDYr_normal.jpg",
+    "username": "GemfinderOfX",
+    "verified": false
+   },
+   {
+    "id": "166751745",
+    "name": "Ryan Fournier",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1997136884561018880/EiGAD-gD_normal.jpg",
+    "username": "RyanAFournier",
+    "verified": false
+   },
+   {
+    "id": "1834346574299693057",
+    "name": "Lennox dorn",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1834346656814317568/X2A0UAag_normal.png",
+    "username": "Lennoxbgp",
+    "verified": false
+   },
+   {
+    "id": "1024699964071522305",
+    "name": "MoonPay \ud83d\udfe3",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1974903278400872448/XgE1PBG6_normal.jpg",
+    "username": "moonpay",
+    "verified": true
+   },
+   {
+    "id": "357312062",
+    "name": "Bitcoin",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/421692600446619648/dWAbC2wg_normal.jpeg",
+    "username": "Bitcoin",
+    "verified": false
+   },
+   {
+    "id": "1389913567671975937",
+    "name": "DogeDesigner",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_normal.jpg",
+    "username": "cb_doge",
+    "verified": false
+   },
+   {
+    "id": "1235148742631862273",
+    "name": "Whale Insider",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2122659137435623424/NLTdBET7_normal.jpg",
+    "username": "WhaleInsider",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1881694546981159070",
+  "next_token": "b26v89c19zqg8o3frr9qumfeoty75st162ub36n9h867x",
+  "oldest_id": "1881615227864936887",
+  "result_count": 17
+ }
+}

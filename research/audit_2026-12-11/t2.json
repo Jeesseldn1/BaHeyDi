@@ -1,0 +1,222 @@
+{
+ "data": [
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-01T21:55:12.000Z",
+   "edit_history_tweet_ids": [
+    "1874575124634214830"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1866280893209362432",
+      "start": 0,
+      "username": "AbadomTio"
+     }
+    ]
+   },
+   "id": "1874575124634214830",
+   "in_reply_to_user_id": "1866280893209362432",
+   "referenced_tweets": [
+    {
+     "id": "1873472134531657868",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@AbadomTio All the clues are in the post\u2026 you just aren\u2019t looking hard enough.",
+   "url": "https://x.com/i/status/1874575124634214830"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-01T21:55:07.000Z",
+   "edit_history_tweet_ids": [
+    "1874575103230652759"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1706167039985950720",
+      "start": 0,
+      "username": "onyxdeveloper"
+     }
+    ]
+   },
+   "id": "1874575103230652759",
+   "in_reply_to_user_id": "1706167039985950720",
+   "referenced_tweets": [
+    {
+     "id": "1874123080173572393",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@onyxdeveloper All the clues are in the post\u2026 you just aren\u2019t looking hard enough.",
+   "url": "https://x.com/i/status/1874575103230652759"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2024-12-22T16:19:36.000Z",
+   "edit_history_tweet_ids": [
+    "1870866790752141328"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "846914195635482624",
+      "start": 0,
+      "username": "Whogundoit"
+     }
+    ]
+   },
+   "id": "1870866790752141328",
+   "in_reply_to_user_id": "846914195635482624",
+   "referenced_tweets": [
+    {
+     "id": "1870513652517978144",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Whogundoit I don\u2019t really like rainbows.",
+   "url": "https://x.com/i/status/1870866790752141328"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2024-12-22T16:19:09.000Z",
+   "edit_history_tweet_ids": [
+    "1870866678143394242"
+   ],
+   "id": "1870866678143394242",
+   "text": "@MywifesXaccount @hartgoat Fair ahaha",
+   "url": "https://x.com/i/status/1870866678143394242"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2024-12-22T16:19:00.000Z",
+   "edit_history_tweet_ids": [
+    "1870866640230818291"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "892714000085118976",
+      "start": 0,
+      "username": "BinaryBarkode"
+     }
+    ]
+   },
+   "id": "1870866640230818291",
+   "in_reply_to_user_id": "892714000085118976",
+   "referenced_tweets": [
+    {
+     "id": "1870592536424653218",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@BinaryBarkode No worries man!",
+   "url": "https://x.com/i/status/1870866640230818291"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1870319686455283713"
+    ]
+   },
+   "conversation_id": "1870319691295764655",
+   "created_at": "2024-12-21T04:05:37.000Z",
+   "edit_history_tweet_ids": [
+    "1870319691295764655"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ma1yVphKzN",
+      "end": 298,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1870319691295764655/photo/1",
+      "media_key": "3_1870319686455283713",
+      "start": 275,
+      "url": "https://t.co/ma1yVphKzN"
+     }
+    ]
+   },
+   "id": "1870319691295764655",
+   "note_tweet": {
+    "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing proof of funds. 9vw04\n\nbc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+   },
+   "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing https://t.co/ma1yVphKzN",
+   "url": "https://x.com/i/status/1870319691295764655"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [1874123080173572393].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1874123080173572393",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1874123080173572393"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [1870513652517978144].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "1870513652517978144",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "1870513652517978144"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_1870319686455283713",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GfS12G-WUAE_Lt2.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-29T20:52:18.000Z",
+    "edit_history_tweet_ids": [
+     "1873472134531657868"
+    ],
+    "id": "1873472134531657868",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs It's impossible to solve this without a tip he just wants followers with this post I myself don't follow this shit"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-21T22:09:49.000Z",
+    "edit_history_tweet_ids": [
+     "1870592536424653218"
+    ],
+    "id": "1870592536424653218",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs Unfortunately I know that if I stay heads-down solving this, someone else will solve it more quickly anyway. \nAwesome giveaway though."
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1874575124634214830",
+  "next_token": "b26v89c19zqg8o3frr6qnee3fnl08vuyhykjnjugnxit9",
+  "oldest_id": "1870319691295764655",
+  "result_count": 6
+ }
+}

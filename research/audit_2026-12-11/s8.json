@@ -1,0 +1,1282 @@
+{
+ "data": [
+  {
+   "conversation_id": "1879246672859222413",
+   "created_at": "2025-01-14T19:18:16.000Z",
+   "edit_history_tweet_ids": [
+    "1879246672859222413"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "22286602",
+      "start": 3,
+      "username": "GunOwners"
+     }
+    ]
+   },
+   "id": "1879246672859222413",
+   "referenced_tweets": [
+    {
+     "id": "1879245960595021933",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @GunOwners: \ud83d\udea8ATF UPDATE: GOA called the ATF\u2019s bluff, and they walked back their threat\u2014albeit begrudgingly. \n\nThis rogue agency has no r\u2026",
+   "url": "https://x.com/i/status/1879246672859222413"
+  },
+  {
+   "conversation_id": "1879245960595021933",
+   "created_at": "2025-01-14T19:18:13.000Z",
+   "edit_history_tweet_ids": [
+    "1879246660821512598"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "22286602",
+      "start": 0,
+      "username": "GunOwners"
+     }
+    ]
+   },
+   "id": "1879246660821512598",
+   "in_reply_to_user_id": "22286602",
+   "referenced_tweets": [
+    {
+     "id": "1879245960595021933",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GunOwners End the ATF they can\u2019t even make up their minds when it comes to shitting out on 2nd amendment",
+   "url": "https://x.com/i/status/1879246660821512598"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-13T02:48:23.000Z",
+   "edit_history_tweet_ids": [
+    "1878635172754788512"
+   ],
+   "id": "1878635172754788512",
+   "in_reply_to_user_id": "1478800308889395208",
+   "referenced_tweets": [
+    {
+     "id": "1878634169410203733",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Also the last hint.  the spelling is incorrect on purpose \ud83d\ude09",
+   "url": "https://x.com/i/status/1878635172754788512"
+  },
+  {
+   "conversation_id": "1878634183385666013",
+   "created_at": "2025-01-13T02:44:27.000Z",
+   "edit_history_tweet_ids": [
+    "1878634183385666013"
+   ],
+   "id": "1878634183385666013",
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @IrrationalLibs: Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you\u2026",
+   "url": "https://x.com/i/status/1878634183385666013"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-13T02:44:23.000Z",
+   "edit_history_tweet_ids": [
+    "1878634169410203733"
+   ],
+   "id": "1878634169410203733",
+   "in_reply_to_user_id": "1478800308889395208",
+   "note_tweet": {
+    "text": "Some additional hints for you guys. Yes it is a WIF and it may not seem possible but I can assure you that it is 100% possible. \n\nI don\u2019t like rainbows is a hit \n\nAnd another hit was a imagine of Daniel shanks the creator of \u201cbaby step giant step\u201d and trust me that\u2019s very important here"
+   },
+   "referenced_tweets": [
+    {
+     "id": "1870319691295764655",
+     "type": "replied_to"
+    }
+   ],
+   "text": "Some additional hints for you guys. Yes it is a WIF and it may not seem possible but I can assure you that it is 100% possible. \n\nI don\u2019t like rainbows is a hit \n\nAnd another hit was a imagine of Daniel shanks the creator of \u201cbaby step giant step\u201d and trust me that\u2019s very",
+   "url": "https://x.com/i/status/1878634169410203733"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-13T02:37:03.000Z",
+   "edit_history_tweet_ids": [
+    "1878632322008010994"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "1619726255850491904",
+      "start": 0,
+      "username": "mattofdoors"
+     }
+    ]
+   },
+   "id": "1878632322008010994",
+   "in_reply_to_user_id": "1619726255850491904",
+   "referenced_tweets": [
+    {
+     "id": "1878176322972778590",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@mattofdoors He\u2019s close ngl \ud83d\ude02",
+   "url": "https://x.com/i/status/1878632322008010994"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1878216441284947968"
+    ]
+   },
+   "conversation_id": "1878216446620418163",
+   "created_at": "2025-01-11T23:04:31.000Z",
+   "edit_history_tweet_ids": [
+    "1878216446620418163"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/hGNaH7qu60",
+      "end": 54,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1878216446620418163/photo/1",
+      "media_key": "3_1878216441284947968",
+      "start": 31,
+      "url": "https://t.co/hGNaH7qu60"
+     }
+    ]
+   },
+   "id": "1878216446620418163",
+   "text": "Had me in the first half ngl \ud83d\ude2d https://t.co/hGNaH7qu60",
+   "url": "https://x.com/i/status/1878216446620418163"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "7_1878094034658304001"
+    ],
+    "media_source_tweet_id": [
+     "1878094083555525044"
+    ]
+   },
+   "conversation_id": "1878121360993722725",
+   "created_at": "2025-01-11T16:46:40.000Z",
+   "edit_history_tweet_ids": [
+    "1878121360993722725"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1511110094163001353",
+      "start": 3,
+      "username": "trad_west_"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/JhulIPdPQA",
+      "end": 63,
+      "expanded_url": "https://x.com/trad_west_/status/1878094083555525044/video/1",
+      "media_key": "7_1878094034658304001",
+      "start": 40,
+      "url": "https://t.co/JhulIPdPQA"
+     }
+    ]
+   },
+   "id": "1878121360993722725",
+   "referenced_tweets": [
+    {
+     "id": "1878094083555525044",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @trad_west_: God will not be mocked. https://t.co/JhulIPdPQA",
+   "url": "https://x.com/i/status/1878121360993722725"
+  },
+  {
+   "conversation_id": "1877824969092083884",
+   "created_at": "2025-01-10T21:09:49.000Z",
+   "edit_history_tweet_ids": [
+    "1877825194976309676"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1326229737551912960",
+      "start": 0,
+      "username": "libsoftiktok"
+     }
+    ]
+   },
+   "id": "1877825194976309676",
+   "in_reply_to_user_id": "1326229737551912960",
+   "referenced_tweets": [
+    {
+     "id": "1877824969092083884",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@libsoftiktok I mean she knows but doesn\u2019t want to admit it",
+   "url": "https://x.com/i/status/1877825194976309676"
+  },
+  {
+   "conversation_id": "1877796743036743891",
+   "created_at": "2025-01-10T19:17:14.000Z",
+   "edit_history_tweet_ids": [
+    "1877796863165768153"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "44196397",
+      "start": 0,
+      "username": "elonmusk"
+     }
+    ]
+   },
+   "id": "1877796863165768153",
+   "in_reply_to_user_id": "44196397",
+   "referenced_tweets": [
+    {
+     "id": "1877796743036743891",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@elonmusk Always has been with them",
+   "url": "https://x.com/i/status/1877796863165768153"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_1877381290057461760"
+    ],
+    "media_source_tweet_id": [
+     "1877381346428854699"
+    ]
+   },
+   "conversation_id": "1877382452194218304",
+   "created_at": "2025-01-09T15:50:31.000Z",
+   "edit_history_tweet_ids": [
+    "1877382452194218304"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/0hU451WzEw",
+      "end": 70,
+      "expanded_url": "https://x.com/hartgoat/status/1877381346428854699/video/1",
+      "media_key": "13_1877381290057461760",
+      "start": 47,
+      "url": "https://t.co/0hU451WzEw"
+     }
+    ]
+   },
+   "id": "1877382452194218304",
+   "referenced_tweets": [
+    {
+     "id": "1877381346428854699",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @hartgoat: The fire chief looks so defeated https://t.co/0hU451WzEw",
+   "url": "https://x.com/i/status/1877382452194218304"
+  },
+  {
+   "conversation_id": "1877381346428854699",
+   "created_at": "2025-01-09T15:50:29.000Z",
+   "edit_history_tweet_ids": [
+    "1877382445693014214"
+   ],
+   "id": "1877382445693014214",
+   "in_reply_to_user_id": "717847958432124929",
+   "referenced_tweets": [
+    {
+     "id": "1877381346428854699",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hartgoat I would too. You have nothing to help with because your state would rather spend the on drag shows\u2026",
+   "url": "https://x.com/i/status/1877382445693014214"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_1877381537340989440"
+    ]
+   },
+   "conversation_id": "1877381644786483475",
+   "created_at": "2025-01-09T15:47:18.000Z",
+   "edit_history_tweet_ids": [
+    "1877381644786483475"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/Oaep2V11Nn",
+      "end": 108,
+      "expanded_url": "https://x.com/IrrationalLibs/status/1877381644786483475/photo/1",
+      "media_key": "3_1877381537340989440",
+      "start": 85,
+      "url": "https://t.co/Oaep2V11Nn"
+     }
+    ]
+   },
+   "id": "1877381644786483475",
+   "text": "Can\u2019t even laugh with another human these days. Democrats love to have hatred around https://t.co/Oaep2V11Nn",
+   "url": "https://x.com/i/status/1877381644786483475"
+  },
+  {
+   "conversation_id": "1870319691295764655",
+   "created_at": "2025-01-09T15:35:24.000Z",
+   "edit_history_tweet_ids": [
+    "1877378647050338548"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1877225640262553600",
+      "start": 0,
+      "username": "Iwant1BTC"
+     }
+    ]
+   },
+   "id": "1877378647050338548",
+   "in_reply_to_user_id": "1877225640262553600",
+   "referenced_tweets": [
+    {
+     "id": "1877226823299318004",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Iwant1BTC Nope just your Brian and everything in the post",
+   "url": "https://x.com/i/status/1877378647050338548"
+  },
+  {
+   "conversation_id": "1877050006508581350",
+   "created_at": "2025-01-08T17:51:32.000Z",
+   "edit_history_tweet_ids": [
+    "1877050519740416327"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1861463016711065600",
+      "start": 0,
+      "username": "GrandOldTweets"
+     }
+    ]
+   },
+   "id": "1877050519740416327",
+   "in_reply_to_user_id": "1861463016711065600",
+   "referenced_tweets": [
+    {
+     "id": "1877050006508581350",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GrandOldTweets Only thing positive about him was his Covid test even tho it\u2019s a all around that\u2019s the closest we will get",
+   "url": "https://x.com/i/status/1877050519740416327"
+  },
+  {
+   "conversation_id": "1876771271372832845",
+   "created_at": "2025-01-07T23:25:31.000Z",
+   "edit_history_tweet_ids": [
+    "1876772183105495290"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 33,
+      "id": "1355721251180961792",
+      "start": 17,
+      "username": "GuntherEagleman"
+     }
+    ]
+   },
+   "id": "1876772183105495290",
+   "text": "@theofficial_mrx @GuntherEagleman Never has never will",
+   "url": "https://x.com/i/status/1876772183105495290"
+  },
+  {
+   "conversation_id": "1876771271372832845",
+   "created_at": "2025-01-07T23:25:13.000Z",
+   "edit_history_tweet_ids": [
+    "1876772106920251652"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "264119038",
+      "start": 0,
+      "username": "JohnMcCloy"
+     },
+     {
+      "end": 28,
+      "id": "1355721251180961792",
+      "start": 12,
+      "username": "GuntherEagleman"
+     }
+    ]
+   },
+   "id": "1876772106920251652",
+   "in_reply_to_user_id": "264119038",
+   "referenced_tweets": [
+    {
+     "id": "1876771818117214658",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@JohnMcCloy @GuntherEagleman That\u2019s what democrats do best. My gf is a stupid democrat too",
+   "url": "https://x.com/i/status/1876772106920251652"
+  },
+  {
+   "conversation_id": "1876771271372832845",
+   "created_at": "2025-01-07T23:24:52.000Z",
+   "edit_history_tweet_ids": [
+    "1876772019737346374"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "457280183",
+      "start": 0,
+      "username": "anticatlady"
+     },
+     {
+      "end": 29,
+      "id": "1355721251180961792",
+      "start": 13,
+      "username": "GuntherEagleman"
+     }
+    ]
+   },
+   "id": "1876772019737346374",
+   "in_reply_to_user_id": "457280183",
+   "referenced_tweets": [
+    {
+     "id": "1876771404311367692",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@anticatlady @GuntherEagleman They are going to say your lying lmao",
+   "url": "https://x.com/i/status/1876772019737346374"
+  },
+  {
+   "conversation_id": "1876769213500555576",
+   "created_at": "2025-01-07T23:24:33.000Z",
+   "edit_history_tweet_ids": [
+    "1876771937633911242"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "1040418473849937920",
+      "start": 0,
+      "username": "BuskirkUsmc"
+     },
+     {
+      "end": 29,
+      "id": "1221462414744596483",
+      "start": 13,
+      "username": "RpsAgainstTrump"
+     }
+    ]
+   },
+   "id": "1876771937633911242",
+   "in_reply_to_user_id": "1040418473849937920",
+   "referenced_tweets": [
+    {
+     "id": "1876770269500461437",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@BuskirkUsmc @RpsAgainstTrump Mhm loser",
+   "url": "https://x.com/i/status/1876771937633911242"
+  },
+  {
+   "conversation_id": "1876770664163557451",
+   "created_at": "2025-01-07T23:23:18.000Z",
+   "edit_history_tweet_ids": [
+    "1876771624877228293"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1243587170683596801",
+      "start": 0,
+      "username": "ZekeGary2"
+     },
+     {
+      "end": 25,
+      "id": "2342744293",
+      "start": 11,
+      "username": "MarkUltramaga"
+     }
+    ]
+   },
+   "id": "1876771624877228293",
+   "in_reply_to_user_id": "1243587170683596801",
+   "referenced_tweets": [
+    {
+     "id": "1876770664163557451",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@ZekeGary2 @MarkUltramaga It\u2019s even worse than that",
+   "url": "https://x.com/i/status/1876771624877228293"
+  },
+  {
+   "conversation_id": "1876757632536416751",
+   "created_at": "2025-01-07T23:22:54.000Z",
+   "edit_history_tweet_ids": [
+    "1876771521407947238"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1861463016711065600",
+      "start": 0,
+      "username": "GrandOldTweets"
+     },
+     {
+      "end": 30,
+      "id": "457984599",
+      "start": 16,
+      "username": "BreitbartNews"
+     }
+    ]
+   },
+   "id": "1876771521407947238",
+   "in_reply_to_user_id": "1861463016711065600",
+   "referenced_tweets": [
+    {
+     "id": "1876771154200793561",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@GrandOldTweets @BreitbartNews If there was something above first he\u2019d be that",
+   "url": "https://x.com/i/status/1876771521407947238"
+  },
+  {
+   "conversation_id": "1876771156113465667",
+   "created_at": "2025-01-07T23:22:35.000Z",
+   "edit_history_tweet_ids": [
+    "1876771443335201275"
+   ],
+   "id": "1876771443335201275",
+   "text": "@TexanonX He won\u2019t be missed I can promise you that \ud83d\ude02\ud83d\ude02",
+   "url": "https://x.com/i/status/1876771443335201275"
+  },
+  {
+   "conversation_id": "1876771168134262990",
+   "created_at": "2025-01-07T23:22:22.000Z",
+   "edit_history_tweet_ids": [
+    "1876771388809207925"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1293834591275548673",
+      "start": 0,
+      "username": "DB09215406"
+     }
+    ]
+   },
+   "id": "1876771388809207925",
+   "in_reply_to_user_id": "1293834591275548673",
+   "referenced_tweets": [
+    {
+     "id": "1876771168134262990",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@DB09215406 They are all so pressed for absolutely no reason \ud83d\ude02",
+   "url": "https://x.com/i/status/1876771388809207925"
+  },
+  {
+   "conversation_id": "1876771179731509577",
+   "created_at": "2025-01-07T23:22:04.000Z",
+   "edit_history_tweet_ids": [
+    "1876771312695128248"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "3091373190",
+      "start": 0,
+      "username": "Ravious101"
+     }
+    ]
+   },
+   "id": "1876771312695128248",
+   "in_reply_to_user_id": "3091373190",
+   "referenced_tweets": [
+    {
+     "id": "1876771179731509577",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Ravious101 Keep us posted on this please",
+   "url": "https://x.com/i/status/1876771312695128248"
+  },
+  {
+   "conversation_id": "1876770582856892455",
+   "created_at": "2025-01-07T23:21:54.000Z",
+   "edit_history_tweet_ids": [
+    "1876771272459244024"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1493392727593132043",
+      "start": 0,
+      "username": "tyndmbbtnr"
+     },
+     {
+      "end": 32,
+      "id": "1071484733543079936",
+      "start": 25,
+      "username": "Kalshi"
+     }
+    ]
+   },
+   "id": "1876771272459244024",
+   "in_reply_to_user_id": "1493392727593132043",
+   "referenced_tweets": [
+    {
+     "id": "1876771189470732378",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@tyndmbbtnr @TaraBull808 @Kalshi Exactly bro it makes perfect sense",
+   "url": "https://x.com/i/status/1876771272459244024"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_1878216441284947968",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/GhDD5vIWcAAEFpZ.jpg"
+   },
+   {
+    "media_key": "7_1878094034658304001",
+    "type": "video"
+   },
+   {
+    "media_key": "13_1877381290057461760",
+    "type": "video"
+   },
+   {
+    "media_key": "3_1877381537340989440",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/Gg3Mj7kWIAAKApF.jpg"
+   }
+  ],
+  "tweets": [
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1879222340879273985"
+     ]
+    },
+    "conversation_id": "1879245960595021933",
+    "created_at": "2025-01-14T19:15:26.000Z",
+    "edit_history_tweet_ids": [
+     "1879245960595021933"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/wzZsjrdlaQ",
+       "end": 259,
+       "expanded_url": "https://x.com/GunOwners/status/1879245960595021933/photo/1",
+       "media_key": "3_1879222340879273985",
+       "start": 236,
+       "url": "https://t.co/wzZsjrdlaQ"
+      },
+      {
+       "display_url": "x.com/GunOwners/stat\u2026",
+       "end": 283,
+       "expanded_url": "https://twitter.com/GunOwners/status/1877780812134756808",
+       "start": 260,
+       "url": "https://t.co/p3xrdD8ElJ"
+      }
+     ]
+    },
+    "id": "1879245960595021933",
+    "referenced_tweets": [
+     {
+      "id": "1877780812134756808",
+      "type": "quoted"
+     }
+    ],
+    "text": "\ud83d\udea8ATF UPDATE: GOA called the ATF\u2019s bluff, and they walked back their threat\u2014albeit begrudgingly. \n\nThis rogue agency has no respect for the rights of law-abiding Americans, and we will not rest until they have been completely abolished. https://t.co/wzZsjrdlaQ https://t.co/p3xrdD8ElJ"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-13T02:44:23.000Z",
+    "edit_history_tweet_ids": [
+     "1878634169410203733"
+    ],
+    "id": "1878634169410203733",
+    "in_reply_to_user_id": "1478800308889395208",
+    "note_tweet": {
+     "text": "Some additional hints for you guys. Yes it is a WIF and it may not seem possible but I can assure you that it is 100% possible. \n\nI don\u2019t like rainbows is a hit \n\nAnd another hit was a imagine of Daniel shanks the creator of \u201cbaby step giant step\u201d and trust me that\u2019s very important here"
+    },
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "Some additional hints for you guys. Yes it is a WIF and it may not seem possible but I can assure you that it is 100% possible. \n\nI don\u2019t like rainbows is a hit \n\nAnd another hit was a imagine of Daniel shanks the creator of \u201cbaby step giant step\u201d and trust me that\u2019s very"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1870319686455283713"
+     ]
+    },
+    "conversation_id": "1870319691295764655",
+    "created_at": "2024-12-21T04:05:37.000Z",
+    "edit_history_tweet_ids": [
+     "1870319691295764655"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/ma1yVphKzN",
+       "end": 298,
+       "expanded_url": "https://x.com/IrrationalLibs/status/1870319691295764655/photo/1",
+       "media_key": "3_1870319686455283713",
+       "start": 275,
+       "url": "https://t.co/ma1yVphKzN"
+      }
+     ]
+    },
+    "id": "1870319691295764655",
+    "note_tweet": {
+     "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing proof of funds. 9vw04\n\nbc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v"
+    },
+    "text": "Today I wanted to do something special. I\u2019ve been in Bitcoin for many years now. And I\u2019ve loved it. I want to have you all the chance to win 0.02 bitcoin \u2248 $2,000.00 best of luck to you all. Everything for the private key can be found within this message.\n\nAddress\u2b07\ufe0f showing https://t.co/ma1yVphKzN"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-11T20:25:04.000Z",
+    "edit_history_tweet_ids": [
+     "1878176322972778590"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "youtube.com/watch?v=ZVqCO1\u2026",
+       "end": 126,
+       "expanded_url": "https://www.youtube.com/watch?v=ZVqCO1ZCHus",
+       "start": 103,
+       "status": 429,
+       "unwound_url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DZVqCO1ZCHus&q=EgTAhU0QGNOT1dAGIjDKwyU4SH4VBrve-W7Nz4XfpJ4AkTeWdbSlzK_hj1egnbjDcJ90CcULADspbBefZaYyAnJSWgFD",
+       "url": "https://t.co/ZZazjgSUHC"
+      }
+     ]
+    },
+    "id": "1878176322972778590",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs looks like a decent overview of the puzzle here, but unfortunately it's in portuguese: https://t.co/ZZazjgSUHC"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "7_1878094034658304001"
+     ]
+    },
+    "conversation_id": "1878094083555525044",
+    "created_at": "2025-01-11T14:58:17.000Z",
+    "edit_history_tweet_ids": [
+     "1878094083555525044"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/JhulIPdPQA",
+       "end": 47,
+       "expanded_url": "https://x.com/trad_west_/status/1878094083555525044/video/1",
+       "media_key": "7_1878094034658304001",
+       "start": 24,
+       "url": "https://t.co/JhulIPdPQA"
+      }
+     ]
+    },
+    "id": "1878094083555525044",
+    "text": "God will not be mocked. https://t.co/JhulIPdPQA"
+   },
+   {
+    "conversation_id": "1877824969092083884",
+    "created_at": "2025-01-10T21:08:55.000Z",
+    "edit_history_tweet_ids": [
+     "1877824969092083884"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/TylerShasteen/\u2026",
+       "end": 142,
+       "expanded_url": "https://twitter.com/TylerShasteen/status/1877519507008241883",
+       "start": 119,
+       "url": "https://t.co/0JDFgqlXwz"
+      }
+     ]
+    },
+    "id": "1877824969092083884",
+    "referenced_tweets": [
+     {
+      "id": "1877519507008241883",
+      "type": "quoted"
+     }
+    ],
+    "text": "Chicago Mayor Brandon Johnson struggles to find an answer after a student asks: \"Why are you so unpopular?\"  \n\nBrutal. https://t.co/0JDFgqlXwz"
+   },
+   {
+    "conversation_id": "1877796743036743891",
+    "created_at": "2025-01-10T19:16:45.000Z",
+    "edit_history_tweet_ids": [
+     "1877796743036743891"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/daily_romania/\u2026",
+       "end": 43,
+       "expanded_url": "https://twitter.com/daily_romania/status/1877779364261060813",
+       "start": 20,
+       "url": "https://t.co/IIIVlxP0YJ"
+      }
+     ]
+    },
+    "id": "1877796743036743891",
+    "referenced_tweets": [
+     {
+      "id": "1877779364261060813",
+      "type": "quoted"
+     }
+    ],
+    "text": "Tyrannical behavior https://t.co/IIIVlxP0YJ"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_1877381290057461760"
+     ]
+    },
+    "conversation_id": "1877381346428854699",
+    "created_at": "2025-01-09T15:46:07.000Z",
+    "edit_history_tweet_ids": [
+     "1877381346428854699"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/0hU451WzEw",
+       "end": 56,
+       "expanded_url": "https://x.com/hartgoat/status/1877381346428854699/video/1",
+       "media_key": "13_1877381290057461760",
+       "start": 33,
+       "url": "https://t.co/0hU451WzEw"
+      }
+     ]
+    },
+    "id": "1877381346428854699",
+    "text": "The fire chief looks so defeated https://t.co/0hU451WzEw"
+   },
+   {
+    "conversation_id": "1870319691295764655",
+    "created_at": "2025-01-09T05:32:06.000Z",
+    "edit_history_tweet_ids": [
+     "1877226823299318004"
+    ],
+    "id": "1877226823299318004",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "1870319691295764655",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@IrrationalLibs I literally  had to make this new account to communicate in this puzzle :-: \n\nSo, one question, do we need any software and stuff to solve this?? Like any kind of bruteforce script etc?"
+   },
+   {
+    "conversation_id": "1877050006508581350",
+    "created_at": "2025-01-08T17:49:30.000Z",
+    "edit_history_tweet_ids": [
+     "1877050006508581350"
+    ],
+    "id": "1877050006508581350",
+    "text": "Say something positive about Joe Biden."
+   },
+   {
+    "conversation_id": "1876771271372832845",
+    "created_at": "2025-01-07T23:24:04.000Z",
+    "edit_history_tweet_ids": [
+     "1876771818117214658"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 16,
+       "id": "1355721251180961792",
+       "start": 0,
+       "username": "GuntherEagleman"
+      }
+     ]
+    },
+    "id": "1876771818117214658",
+    "in_reply_to_user_id": "1355721251180961792",
+    "referenced_tweets": [
+     {
+      "id": "1876771271372832845",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GuntherEagleman Because that\u2019s all they know..lying.cheating and stealing."
+   },
+   {
+    "conversation_id": "1876771271372832845",
+    "created_at": "2025-01-07T23:22:26.000Z",
+    "edit_history_tweet_ids": [
+     "1876771404311367692"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 16,
+       "id": "1355721251180961792",
+       "start": 0,
+       "username": "GuntherEagleman"
+      }
+     ]
+    },
+    "id": "1876771404311367692",
+    "in_reply_to_user_id": "1355721251180961792",
+    "referenced_tweets": [
+     {
+      "id": "1876771271372832845",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GuntherEagleman They lie because they're Democrats"
+   },
+   {
+    "conversation_id": "1876769213500555576",
+    "created_at": "2025-01-07T23:17:55.000Z",
+    "edit_history_tweet_ids": [
+     "1876770269500461437"
+    ],
+    "entities": {
+     "hashtags": [
+      {
+       "end": 61,
+       "start": 56,
+       "tag": "Maga"
+      }
+     ],
+     "mentions": [
+      {
+       "end": 16,
+       "id": "1221462414744596483",
+       "start": 0,
+       "username": "RpsAgainstTrump"
+      }
+     ]
+    },
+    "id": "1876770269500461437",
+    "in_reply_to_user_id": "1221462414744596483",
+    "referenced_tweets": [
+     {
+      "id": "1876769213500555576",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@RpsAgainstTrump Karma approved for the cleaning of the #Maga infestation in Pacific Palisades. . . \ud83e\udd37"
+   },
+   {
+    "conversation_id": "1876770664163557451",
+    "created_at": "2025-01-07T23:19:29.000Z",
+    "edit_history_tweet_ids": [
+     "1876770664163557451"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/MarkUltramaga/\u2026",
+       "end": 32,
+       "expanded_url": "https://twitter.com/MarkUltramaga/status/1876737118132641814",
+       "start": 9,
+       "url": "https://t.co/ZyVeyyR9b1"
+      }
+     ]
+    },
+    "id": "1876770664163557451",
+    "referenced_tweets": [
+     {
+      "id": "1876737118132641814",
+      "type": "quoted"
+     }
+    ],
+    "text": "Finally! https://t.co/ZyVeyyR9b1"
+   },
+   {
+    "conversation_id": "1876757632536416751",
+    "created_at": "2025-01-07T23:21:26.000Z",
+    "edit_history_tweet_ids": [
+     "1876771154200793561"
+    ],
+    "entities": {
+     "hashtags": [
+      {
+       "end": 31,
+       "start": 24,
+       "tag": "zelena"
+      }
+     ],
+     "mentions": [
+      {
+       "end": 14,
+       "id": "457984599",
+       "start": 0,
+       "username": "BreitbartNews"
+      }
+     ]
+    },
+    "id": "1876771154200793561",
+    "in_reply_to_user_id": "457984599",
+    "referenced_tweets": [
+     {
+      "id": "1876757632536416751",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@BreitbartNews First**\n\n#zelena"
+   },
+   {
+    "conversation_id": "1876771168134262990",
+    "created_at": "2025-01-07T23:21:29.000Z",
+    "edit_history_tweet_ids": [
+     "1876771168134262990"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/GlobeEyeNews/s\u2026",
+       "end": 27,
+       "expanded_url": "https://twitter.com/GlobeEyeNews/status/1876237489339605402",
+       "start": 4,
+       "url": "https://t.co/z9IfaELgFg"
+      }
+     ]
+    },
+    "id": "1876771168134262990",
+    "referenced_tweets": [
+     {
+      "id": "1876237489339605402",
+      "type": "quoted"
+     }
+    ],
+    "text": "\ud83e\udd23\ud83e\udd23\ud83e\udd23 https://t.co/z9IfaELgFg"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_1876771168176263168"
+     ]
+    },
+    "conversation_id": "1876771179731509577",
+    "created_at": "2025-01-07T23:21:32.000Z",
+    "edit_history_tweet_ids": [
+     "1876771179731509577"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/Q6u2CApCIy",
+       "end": 155,
+       "expanded_url": "https://x.com/Ravious101/status/1876771179731509577/photo/1",
+       "media_key": "3_1876771168176263168",
+       "start": 132,
+       "url": "https://t.co/Q6u2CApCIy"
+      }
+     ]
+    },
+    "id": "1876771179731509577",
+    "text": "JUST IN: \ud83c\uddee\ud83c\uddf7 Iranian state media reports that \"in the coming hours, the world will witness unusual scenes and extraordinary events.\" https://t.co/Q6u2CApCIy"
+   },
+   {
+    "conversation_id": "1876770582856892455",
+    "created_at": "2025-01-07T23:21:34.000Z",
+    "edit_history_tweet_ids": [
+     "1876771189470732378"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 20,
+       "id": "1071484733543079936",
+       "start": 13,
+       "username": "Kalshi"
+      }
+     ]
+    },
+    "id": "1876771189470732378",
+    "in_reply_to_user_id": "1374968033265864706",
+    "referenced_tweets": [
+     {
+      "id": "1876770582856892455",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@TaraBull808 @Kalshi Nah but he will leverage it into more access to their natural resources and a possible military presence."
+   }
+  ],
+  "users": [
+   {
+    "id": "22286602",
+    "name": "Gun Owners of America",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2123117289654382592/NSzEpCDH_normal.jpg",
+    "username": "GunOwners",
+    "verified": true
+   },
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129362204160122880/oEaWMDYr_normal.jpg",
+    "username": "GemfinderOfX",
+    "verified": false
+   },
+   {
+    "id": "1619726255850491904",
+    "name": "mattofdoors",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1619727380989239296/3bDeVWdk_normal.jpg",
+    "username": "mattofdoors",
+    "verified": false
+   },
+   {
+    "id": "1326229737551912960",
+    "name": "Libs of TikTok",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1489097242321428482/sQSUN_M6_normal.jpg",
+    "username": "libsoftiktok",
+    "verified": false
+   },
+   {
+    "id": "44196397",
+    "name": "Elon Musk",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+    "username": "elonmusk",
+    "verified": false
+   },
+   {
+    "id": "717847958432124929",
+    "name": "Washingtons ghost",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2087329693418627073/WvgWHgFz_normal.jpg",
+    "username": "washghost1",
+    "verified": false
+   },
+   {
+    "id": "1877225640262553600",
+    "name": "Shaurya",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1877225685623914496/yDQPPJN7_normal.png",
+    "username": "Iwant1BTC",
+    "verified": false
+   },
+   {
+    "id": "1861463016711065600",
+    "name": "Grand Old Tweets \ud83c\uddfa\ud83c\uddf8",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1879760609341747200/nZ8SSMj4_normal.jpg",
+    "username": "GrandOldTweets",
+    "verified": false
+   },
+   {
+    "id": "264119038",
+    "name": "Johnny St.Pete",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/703229624201945088/GyhnQ9bY_normal.jpg",
+    "username": "JohnMcCloy",
+    "verified": false
+   },
+   {
+    "id": "457280183",
+    "name": "Mayson Burch",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1669145934972813312/C7ZvAAXx_normal.jpg",
+    "username": "anticatlady",
+    "verified": false
+   },
+   {
+    "id": "1040418473849937920",
+    "name": "BuskirkUSMC",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1041166452949053441/cxQeqe2c_normal.jpg",
+    "username": "BuskirkUsmc",
+    "verified": false
+   },
+   {
+    "id": "1243587170683596801",
+    "name": "Zeke_gary2",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1607786684627963904/eQflSyed_normal.jpg",
+    "username": "ZekeGary2",
+    "verified": false
+   },
+   {
+    "id": "1293834591275548673",
+    "name": "Capt. D",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2114176206241243137/WqJ6irZR_normal.jpg",
+    "username": "DB09215406",
+    "verified": false
+   },
+   {
+    "id": "3091373190",
+    "name": "Ravious101 \ud83e\udd85\ud83c\uddfa\ud83c\uddf8",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2118114419477508096/gfR9ZjLk_normal.jpg",
+    "username": "Ravious101",
+    "verified": false
+   },
+   {
+    "id": "1493392727593132043",
+    "name": "Tiredofit \ud83e\udd1f\ud83c\udffb",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1861081255875424256/wPt5gV-W_normal.jpg",
+    "username": "tyndmbbtnr",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "1879246672859222413",
+  "next_token": "b26v89c19zqg8o3frr6t6kmfxpu4jz7nky0nh3b2v7059",
+  "oldest_id": "1876771272459244024",
+  "result_count": 25
+ }
+}

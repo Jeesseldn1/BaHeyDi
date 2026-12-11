@@ -1,0 +1,1784 @@
+{
+ "data": [
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2039799776850620416"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2039740102306410706",
+   "created_at": "2026-04-02T20:19:00.000Z",
+   "edit_history_tweet_ids": [
+    "2039799783481819631"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1991623947264356356",
+      "start": 0,
+      "username": "iH8astraea"
+     },
+     {
+      "end": 25,
+      "id": "1554013716949114881",
+      "start": 12,
+      "username": "mothermarika"
+     },
+     {
+      "end": 41,
+      "id": "1716934532367327232",
+      "start": 26,
+      "username": "EverC0met_Weak"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/xjBo6Z8gbE",
+      "end": 65,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2039799783481819631/photo/1",
+      "media_key": "16_2039799776850620416",
+      "start": 42,
+      "url": "https://t.co/xjBo6Z8gbE"
+     }
+    ]
+   },
+   "id": "2039799783481819631",
+   "in_reply_to_user_id": "1991623947264356356",
+   "referenced_tweets": [
+    {
+     "id": "2039794710861001032",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@iH8astraea @mothermarika @EverC0met_Weak https://t.co/xjBo6Z8gbE",
+   "url": "https://x.com/GemfinderOfX/status/2039799783481819631"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "13_2039787571967139840"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2039740102306410706",
+   "created_at": "2026-04-02T19:30:34.000Z",
+   "edit_history_tweet_ids": [
+    "2039787592087175205"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1991623947264356356",
+      "start": 0,
+      "username": "iH8astraea"
+     },
+     {
+      "end": 27,
+      "id": "1716934532367327232",
+      "start": 12,
+      "username": "EverC0met_Weak"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/dAS0nyDXPX",
+      "end": 51,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2039787592087175205/video/1",
+      "media_key": "13_2039787571967139840",
+      "start": 28,
+      "url": "https://t.co/dAS0nyDXPX"
+     }
+    ]
+   },
+   "id": "2039787592087175205",
+   "in_reply_to_user_id": "1991623947264356356",
+   "referenced_tweets": [
+    {
+     "id": "2039785610131439977",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@iH8astraea @EverC0met_Weak https://t.co/dAS0nyDXPX",
+   "url": "https://x.com/GemfinderOfX/status/2039787592087175205"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2036314583166783488"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2036311002526920959",
+   "created_at": "2026-03-24T05:30:04.000Z",
+   "edit_history_tweet_ids": [
+    "2036314585691726125"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 9,
+      "id": "1947688200006209537",
+      "start": 0,
+      "username": "KT17555Q"
+     },
+     {
+      "end": 20,
+      "id": "1449140157903482882",
+      "start": 10,
+      "username": "BRICSinfo"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/TW1WVg9Vsx",
+      "end": 44,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2036314585691726125/photo/1",
+      "media_key": "3_2036314583166783488",
+      "start": 21,
+      "url": "https://t.co/TW1WVg9Vsx"
+     }
+    ]
+   },
+   "id": "2036314585691726125",
+   "in_reply_to_user_id": "1947688200006209537",
+   "referenced_tweets": [
+    {
+     "id": "2036313062312185979",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@KT17555Q @BRICSinfo https://t.co/TW1WVg9Vsx",
+   "url": "https://x.com/GemfinderOfX/status/2036314585691726125"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2035101965492133888"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2035096146012414460",
+   "created_at": "2026-03-20T21:11:34.000Z",
+   "edit_history_tweet_ids": [
+    "2035101969103430078"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 10,
+      "id": "1449140157903482882",
+      "start": 0,
+      "username": "BRICSinfo"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/veGNq9gTk6",
+      "end": 34,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2035101969103430078/photo/1",
+      "media_key": "3_2035101965492133888",
+      "start": 11,
+      "url": "https://t.co/veGNq9gTk6"
+     }
+    ]
+   },
+   "id": "2035101969103430078",
+   "in_reply_to_user_id": "1449140157903482882",
+   "referenced_tweets": [
+    {
+     "id": "2035096146012414460",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@BRICSinfo https://t.co/veGNq9gTk6",
+   "url": "https://x.com/GemfinderOfX/status/2035101969103430078"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2034452725044572251",
+   "created_at": "2026-03-19T02:39:07.000Z",
+   "edit_history_tweet_ids": [
+    "2034459623668011302"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 25,
+      "id": "1247223374717296647",
+      "start": 9,
+      "username": "TheInsiderPaper"
+     }
+    ]
+   },
+   "id": "2034459623668011302",
+   "in_reply_to_user_id": "498691598",
+   "referenced_tweets": [
+    {
+     "id": "2034452905210663124",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@robbg80 @TheInsiderPaper This is by far the goofiest thing ever",
+   "url": "https://x.com/GemfinderOfX/status/2034459623668011302"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2034062491227951579",
+   "created_at": "2026-03-18T00:21:27.000Z",
+   "edit_history_tweet_ids": [
+    "2034062592092876875"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 12,
+      "id": "375721095",
+      "start": 0,
+      "username": "Breaking911"
+     }
+    ]
+   },
+   "id": "2034062592092876875",
+   "in_reply_to_user_id": "375721095",
+   "referenced_tweets": [
+    {
+     "id": "2034062491227951579",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Breaking911 Where my real niggas at ???",
+   "url": "https://x.com/GemfinderOfX/status/2034062592092876875"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2034040723788481008",
+   "created_at": "2026-03-17T23:11:34.000Z",
+   "edit_history_tweet_ids": [
+    "2034045005296505200"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1562936152385982465",
+      "start": 0,
+      "username": "realuniquedoge"
+     },
+     {
+      "end": 27,
+      "id": "15392486",
+      "start": 16,
+      "username": "disclosetv"
+     }
+    ]
+   },
+   "id": "2034045005296505200",
+   "in_reply_to_user_id": "1562936152385982465",
+   "referenced_tweets": [
+    {
+     "id": "2034041537714401390",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@realuniquedoge @disclosetv This is old footage remember we\u2019ve won this war like 3-4 times this week alone bro",
+   "url": "https://x.com/GemfinderOfX/status/2034045005296505200"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2033225259529453951",
+   "created_at": "2026-03-15T16:54:12.000Z",
+   "edit_history_tweet_ids": [
+    "2033225259529453951"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1608459779239706627",
+      "start": 3,
+      "username": "ShadowofEzra"
+     }
+    ]
+   },
+   "id": "2033225259529453951",
+   "referenced_tweets": [
+    {
+     "id": "2033208517390168181",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ShadowofEzra: After Benjamin Netanyahu posted a video showing he is not dead yet, people are now speculating about why his coffee cup,\u2026",
+   "url": "https://x.com/GemfinderOfX/status/2033225259529453951"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2032613285951057920"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2032613289805402311",
+   "created_at": "2026-03-14T00:22:27.000Z",
+   "edit_history_tweet_ids": [
+    "2032613289805402311"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/IrbZw7zHsl",
+      "end": 58,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2032613289805402311/photo/1",
+      "media_key": "3_2032613285951057920",
+      "start": 35,
+      "url": "https://t.co/IrbZw7zHsl"
+     }
+    ]
+   },
+   "id": "2032613289805402311",
+   "text": "Can anyone verify if this is real? https://t.co/IrbZw7zHsl",
+   "url": "https://x.com/GemfinderOfX/status/2032613289805402311"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2032193922311581698"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2032163028314329354",
+   "created_at": "2026-03-12T20:36:03.000Z",
+   "edit_history_tweet_ids": [
+    "2032193929664426469"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1989485780767838209",
+      "start": 0,
+      "username": "CreativeEar6667"
+     },
+     {
+      "end": 32,
+      "id": "1857090042151280640",
+      "start": 17,
+      "username": "nickSfishes315"
+     },
+     {
+      "end": 45,
+      "id": "1519433142817464324",
+      "start": 33,
+      "username": "Jumpinjak13"
+     },
+     {
+      "end": 58,
+      "id": "1487231748517810180",
+      "start": 46,
+      "username": "RevDeadpool"
+     },
+     {
+      "end": 70,
+      "id": "1446932149148344320",
+      "start": 59,
+      "username": "ClownWorld"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/bbGbzAYhLa",
+      "end": 166,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2032193929664426469/photo/1",
+      "media_key": "16_2032193922311581698",
+      "start": 143,
+      "url": "https://t.co/bbGbzAYhLa"
+     }
+    ]
+   },
+   "id": "2032193929664426469",
+   "in_reply_to_user_id": "1989485780767838209",
+   "referenced_tweets": [
+    {
+     "id": "2032192821680115727",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@CreativeEar6667 @nickSfishes315 @Jumpinjak13 @RevDeadpool @ClownWorld Your right ugh so embarrassing I should have been aware of these things https://t.co/bbGbzAYhLa",
+   "url": "https://x.com/GemfinderOfX/status/2032193929664426469"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2032163028314329354",
+   "created_at": "2026-03-12T20:14:35.000Z",
+   "edit_history_tweet_ids": [
+    "2032188525404381490"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1857090042151280640",
+      "start": 0,
+      "username": "nickSfishes315"
+     },
+     {
+      "end": 28,
+      "id": "1519433142817464324",
+      "start": 16,
+      "username": "Jumpinjak13"
+     },
+     {
+      "end": 41,
+      "id": "1487231748517810180",
+      "start": 29,
+      "username": "RevDeadpool"
+     },
+     {
+      "end": 53,
+      "id": "1446932149148344320",
+      "start": 42,
+      "username": "ClownWorld"
+     }
+    ]
+   },
+   "id": "2032188525404381490",
+   "in_reply_to_user_id": "1857090042151280640",
+   "referenced_tweets": [
+    {
+     "id": "2032188041326977151",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nickSfishes315 @Jumpinjak13 @RevDeadpool @ClownWorld If you can give me 1 good reason why it\u2019s beneficial to not have the Epstein clients behind bars or better yet dead. I will shit the fuck up and be a life long trump supporter and get his name tattooed on my head. \n\nJust 1",
+   "url": "https://x.com/GemfinderOfX/status/2032188525404381490"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2032187393277902850"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2032163028314329354",
+   "created_at": "2026-03-12T20:10:06.000Z",
+   "edit_history_tweet_ids": [
+    "2032187399514832925"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 15,
+      "id": "1857090042151280640",
+      "start": 0,
+      "username": "nickSfishes315"
+     },
+     {
+      "end": 28,
+      "id": "1519433142817464324",
+      "start": 16,
+      "username": "Jumpinjak13"
+     },
+     {
+      "end": 41,
+      "id": "1487231748517810180",
+      "start": 29,
+      "username": "RevDeadpool"
+     },
+     {
+      "end": 53,
+      "id": "1446932149148344320",
+      "start": 42,
+      "username": "ClownWorld"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/qpTgayeKnI",
+      "end": 178,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2032187399514832925/photo/1",
+      "media_key": "16_2032187393277902850",
+      "start": 155,
+      "url": "https://t.co/qpTgayeKnI"
+     }
+    ]
+   },
+   "id": "2032187399514832925",
+   "in_reply_to_user_id": "1857090042151280640",
+   "referenced_tweets": [
+    {
+     "id": "2032176332927279330",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@nickSfishes315 @Jumpinjak13 @RevDeadpool @ClownWorld I was pro trump till he started shitting on the USA and it still shocks me how people can\u2019t see this https://t.co/qpTgayeKnI",
+   "url": "https://x.com/GemfinderOfX/status/2032187399514832925"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2031668247083556896",
+   "created_at": "2026-03-11T19:00:41.000Z",
+   "edit_history_tweet_ids": [
+    "2031807541198651781"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1586518866158665728",
+      "start": 0,
+      "username": "InvestFreedom05"
+     },
+     {
+      "end": 24,
+      "id": "1622588070246641666",
+      "start": 17,
+      "username": "AFpost"
+     }
+    ]
+   },
+   "id": "2031807541198651781",
+   "in_reply_to_user_id": "1586518866158665728",
+   "referenced_tweets": [
+    {
+     "id": "2031730128040997329",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@InvestFreedom05 @AFpost Shut up goy\n\n-U.S Government",
+   "url": "https://x.com/GemfinderOfX/status/2031807541198651781"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2031748797269680315",
+   "created_at": "2026-03-11T17:08:38.000Z",
+   "edit_history_tweet_ids": [
+    "2031779344386035835"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 26,
+      "id": "1449140157903482882",
+      "start": 16,
+      "username": "BRICSinfo"
+     }
+    ]
+   },
+   "id": "2031779344386035835",
+   "in_reply_to_user_id": "1910906253444079619",
+   "referenced_tweets": [
+    {
+     "id": "2031762571473080397",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Seymourbutts28 @BRICSinfo This shit is so goofy",
+   "url": "https://x.com/GemfinderOfX/status/2031779344386035835"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2031086568665239552"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2031086601070325947",
+   "created_at": "2026-03-09T19:15:56.000Z",
+   "edit_history_tweet_ids": [
+    "2031086601070325947"
+   ],
+   "entities": {
+    "urls": [
+     {
+      "display_url": "pic.x.com/ScrRX0fBjZ",
+      "end": 23,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2031086601070325947/photo/1",
+      "media_key": "16_2031086568665239552",
+      "start": 0,
+      "url": "https://t.co/ScrRX0fBjZ"
+     },
+     {
+      "display_url": "x.com/visegrad24/sta\u2026",
+      "end": 47,
+      "expanded_url": "https://twitter.com/visegrad24/status/2031081879051379126",
+      "start": 24,
+      "url": "https://t.co/aGS8TyJoVk"
+     }
+    ]
+   },
+   "id": "2031086601070325947",
+   "referenced_tweets": [
+    {
+     "id": "2031081879051379126",
+     "type": "quoted"
+    }
+   ],
+   "text": "https://t.co/ScrRX0fBjZ https://t.co/aGS8TyJoVk",
+   "url": "https://x.com/GemfinderOfX/status/2031086601070325947"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2030984891836387406",
+   "created_at": "2026-03-09T14:02:40.000Z",
+   "edit_history_tweet_ids": [
+    "2031007765804818564"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1670915963359752192",
+      "start": 0,
+      "username": "MomsPostingLs"
+     },
+     {
+      "end": 30,
+      "id": "1586923432968654848",
+      "start": 15,
+      "username": "hayasaka_aryan"
+     }
+    ]
+   },
+   "id": "2031007765804818564",
+   "text": "@MomsPostingLs @hayasaka_aryan How do you not feel betrayed by trump",
+   "url": "https://x.com/GemfinderOfX/status/2031007765804818564"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2031005392042631168"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2031001875110109486",
+   "created_at": "2026-03-09T13:53:15.000Z",
+   "edit_history_tweet_ids": [
+    "2031005394810925161"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 13,
+      "id": "1244543251459301376",
+      "start": 0,
+      "username": "thecavedaddy"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/ikpRhTEwMS",
+      "end": 37,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2031005394810925161/photo/1",
+      "media_key": "3_2031005392042631168",
+      "start": 14,
+      "url": "https://t.co/ikpRhTEwMS"
+     }
+    ]
+   },
+   "id": "2031005394810925161",
+   "in_reply_to_user_id": "1244543251459301376",
+   "referenced_tweets": [
+    {
+     "id": "2031001875110109486",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@thecavedaddy https://t.co/ikpRhTEwMS",
+   "url": "https://x.com/GemfinderOfX/status/2031005394810925161"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2030804484780183951",
+   "created_at": "2026-03-09T00:35:18.000Z",
+   "edit_history_tweet_ids": [
+    "2030804585817006468"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 7,
+      "id": "1622588070246641666",
+      "start": 0,
+      "username": "AFpost"
+     }
+    ]
+   },
+   "id": "2030804585817006468",
+   "text": "@AFpost We aren\u2019t dying for Israel",
+   "url": "https://x.com/GemfinderOfX/status/2030804585817006468"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2030712331769196613",
+   "created_at": "2026-03-08T19:09:23.000Z",
+   "edit_history_tweet_ids": [
+    "2030722565539496193"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 14,
+      "id": "1979632439078367232",
+      "start": 0,
+      "username": "RecondosGhost"
+     },
+     {
+      "end": 27,
+      "id": "1841181851538636806",
+      "start": 15,
+      "username": "InsiderWire"
+     }
+    ]
+   },
+   "id": "2030722565539496193",
+   "in_reply_to_user_id": "1979632439078367232",
+   "referenced_tweets": [
+    {
+     "id": "2030721886066446779",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@RecondosGhost @InsiderWire I just had to say you look like a goof \ud83d\ude2d nothing personal just letting you know",
+   "url": "https://x.com/GemfinderOfX/status/2030722565539496193"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2030387661677187302",
+   "created_at": "2026-03-07T21:09:12.000Z",
+   "edit_history_tweet_ids": [
+    "2030390329996923233"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1712131692247252992",
+      "start": 0,
+      "username": "Mongo_FromKongo"
+     },
+     {
+      "end": 28,
+      "id": "1711931379699625984",
+      "start": 17,
+      "username": "perrrysrep"
+     },
+     {
+      "end": 36,
+      "id": "1622588070246641666",
+      "start": 29,
+      "username": "AFpost"
+     }
+    ]
+   },
+   "id": "2030390329996923233",
+   "in_reply_to_user_id": "1712131692247252992",
+   "referenced_tweets": [
+    {
+     "id": "2030389336814797195",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Mongo_FromKongo @perrrysrep @AFpost Not tried. But will just like they have fucked our country before. Trump sold us out to those fucking people",
+   "url": "https://x.com/GemfinderOfX/status/2030390329996923233"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2029673491537219584"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2029672885455888546",
+   "created_at": "2026-03-05T21:40:45.000Z",
+   "edit_history_tweet_ids": [
+    "2029673495282761748"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 11,
+      "id": "1222773302441148416",
+      "start": 0,
+      "username": "visegrad24"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/PDHcujCr6P",
+      "end": 47,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2029673495282761748/photo/1",
+      "media_key": "3_2029673491537219584",
+      "start": 24,
+      "url": "https://t.co/PDHcujCr6P"
+     }
+    ]
+   },
+   "id": "2029673495282761748",
+   "in_reply_to_user_id": "1222773302441148416",
+   "referenced_tweets": [
+    {
+     "id": "2029672885455888546",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@visegrad24 Fuck Israel https://t.co/PDHcujCr6P",
+   "url": "https://x.com/GemfinderOfX/status/2029673495282761748"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2029668752372158891",
+   "created_at": "2026-03-05T21:23:48.000Z",
+   "edit_history_tweet_ids": [
+    "2029669230774567209"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 7,
+      "id": "1622588070246641666",
+      "start": 0,
+      "username": "AFpost"
+     }
+    ]
+   },
+   "id": "2029669230774567209",
+   "in_reply_to_user_id": "1622588070246641666",
+   "referenced_tweets": [
+    {
+     "id": "2029668752372158891",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@AFpost He\u2019s a loser cuck and scammed the American people",
+   "url": "https://x.com/GemfinderOfX/status/2029669230774567209"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2029264523333366096",
+   "created_at": "2026-03-04T20:54:15.000Z",
+   "edit_history_tweet_ids": [
+    "2029299404252037441"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1990110391276568576",
+      "start": 0,
+      "username": "JoseLop16219769"
+     },
+     {
+      "end": 43,
+      "id": "2571645649",
+      "start": 33,
+      "username": "RadarHits"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "x.com/AFpost/status/\u2026",
+      "end": 158,
+      "expanded_url": "https://twitter.com/AFpost/status/2029297206839406628",
+      "start": 135,
+      "url": "https://t.co/Q5e33wpeaQ"
+     }
+    ]
+   },
+   "id": "2029299404252037441",
+   "in_reply_to_user_id": "1990110391276568576",
+   "referenced_tweets": [
+    {
+     "id": "2029297206839406628",
+     "type": "quoted"
+    },
+    {
+     "id": "2029291526346686482",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@JoseLop16219769 @AntiRageBaiter @RadarHits \u201cFor America\u201d die for a fuck ass country that thinks of Americans as shit. \n\nFucking loser https://t.co/Q5e33wpeaQ",
+   "url": "https://x.com/GemfinderOfX/status/2029299404252037441"
+  },
+  {
+   "author_id": "1478800308889395208",
+   "conversation_id": "2029264523333366096",
+   "created_at": "2026-03-04T20:39:11.000Z",
+   "edit_history_tweet_ids": [
+    "2029295614232805513"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1990110391276568576",
+      "start": 0,
+      "username": "JoseLop16219769"
+     },
+     {
+      "end": 43,
+      "id": "2571645649",
+      "start": 33,
+      "username": "RadarHits"
+     }
+    ]
+   },
+   "id": "2029295614232805513",
+   "in_reply_to_user_id": "1990110391276568576",
+   "referenced_tweets": [
+    {
+     "id": "2029291526346686482",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@JoseLop16219769 @AntiRageBaiter @RadarHits We have wars because people like you obey war happy people",
+   "url": "https://x.com/GemfinderOfX/status/2029295614232805513"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2029288267083071493"
+    ]
+   },
+   "author_id": "1478800308889395208",
+   "conversation_id": "2029264523333366096",
+   "created_at": "2026-03-04T20:10:03.000Z",
+   "edit_history_tweet_ids": [
+    "2029288282035793976"
+   ],
+   "entities": {
+    "mentions": [
+     {
+      "end": 16,
+      "id": "1990110391276568576",
+      "start": 0,
+      "username": "JoseLop16219769"
+     },
+     {
+      "end": 43,
+      "id": "2571645649",
+      "start": 33,
+      "username": "RadarHits"
+     }
+    ],
+    "urls": [
+     {
+      "display_url": "pic.x.com/cUxn2UpTjf",
+      "end": 78,
+      "expanded_url": "https://x.com/GemfinderOfX/status/2029288282035793976/photo/1",
+      "media_key": "16_2029288267083071493",
+      "start": 55,
+      "url": "https://t.co/cUxn2UpTjf"
+     }
+    ]
+   },
+   "id": "2029288282035793976",
+   "in_reply_to_user_id": "1990110391276568576",
+   "referenced_tweets": [
+    {
+     "id": "2029286946531623011",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@JoseLop16219769 @AntiRageBaiter @RadarHits Stupid goy https://t.co/cUxn2UpTjf",
+   "url": "https://x.com/GemfinderOfX/status/2029288282035793976"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "User has been suspended: [1989485780767838209].",
+   "parameter": "in_reply_to_user_id",
+   "resource_id": "1989485780767838209",
+   "resource_type": "user",
+   "title": "Forbidden",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "1989485780767838209"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2034452905210663124].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2034452905210663124",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "2034452905210663124"
+  },
+  {
+   "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2032192821680115727].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2032192821680115727",
+   "resource_type": "tweet",
+   "section": "includes",
+   "title": "Authorization Error",
+   "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+   "value": "2032192821680115727"
+  }
+ ],
+ "includes": {
+  "tweets": [
+   {
+    "author_id": "1991623947264356356",
+    "conversation_id": "2039740102306410706",
+    "created_at": "2026-04-02T19:58:51.000Z",
+    "edit_history_tweet_ids": [
+     "2039794710861001032"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1554013716949114881",
+       "start": 0,
+       "username": "mothermarika"
+      },
+      {
+       "end": 27,
+       "id": "1478800308889395208",
+       "start": 14,
+       "username": "GemfinderOfX"
+      },
+      {
+       "end": 43,
+       "id": "1716934532367327232",
+       "start": 28,
+       "username": "EverC0met_Weak"
+      }
+     ]
+    },
+    "id": "2039794710861001032",
+    "in_reply_to_user_id": "1991623947264356356",
+    "referenced_tweets": [
+     {
+      "id": "2039794440848527585",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@mothermarika @GemfinderOfX @EverC0met_Weak and even then if we're accounting for them even though it would make it's wingspan a lot wider it still wouldn't add to the total area that much"
+   },
+   {
+    "author_id": "1991623947264356356",
+    "conversation_id": "2039740102306410706",
+    "created_at": "2026-04-02T19:22:41.000Z",
+    "edit_history_tweet_ids": [
+     "2039785610131439977"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 15,
+       "id": "1716934532367327232",
+       "start": 0,
+       "username": "EverC0met_Weak"
+      }
+     ]
+    },
+    "id": "2039785610131439977",
+    "in_reply_to_user_id": "1716934532367327232",
+    "referenced_tweets": [
+     {
+      "id": "2039740102306410706",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@EverC0met_Weak but that's not the size of south america?"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2036313054305234944"
+     ]
+    },
+    "author_id": "1947688200006209537",
+    "conversation_id": "2036311002526920959",
+    "created_at": "2026-03-24T05:24:01.000Z",
+    "edit_history_tweet_ids": [
+     "2036313062312185979"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "1449140157903482882",
+       "start": 0,
+       "username": "BRICSinfo"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/yXJeSUjBlE",
+       "end": 34,
+       "expanded_url": "https://x.com/KT17555Q/status/2036313062312185979/photo/1",
+       "media_key": "3_2036313054305234944",
+       "start": 11,
+       "url": "https://t.co/yXJeSUjBlE"
+      }
+     ]
+    },
+    "id": "2036313062312185979",
+    "in_reply_to_user_id": "1449140157903482882",
+    "referenced_tweets": [
+     {
+      "id": "2036311002526920959",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@BRICSinfo https://t.co/yXJeSUjBlE"
+   },
+   {
+    "author_id": "1449140157903482882",
+    "conversation_id": "2035096146012414460",
+    "created_at": "2026-03-20T20:48:26.000Z",
+    "edit_history_tweet_ids": [
+     "2035096146012414460"
+    ],
+    "id": "2035096146012414460",
+    "text": "JUST IN: \ud83c\uddfa\ud83c\uddf8\ud83c\udde8\ud83c\uddf3 US President Trump calls for China and Japan to help reopen the Strait of Hormuz."
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2034007865858658304"
+     ],
+     "media_source_tweet_id": [
+      "2034008155961667590"
+     ]
+    },
+    "author_id": "375721095",
+    "conversation_id": "2034062491227951579",
+    "created_at": "2026-03-18T00:21:03.000Z",
+    "edit_history_tweet_ids": [
+     "2034062491227951579"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/4S7Vku3T6F",
+       "end": 133,
+       "expanded_url": "https://x.com/WBCBaseball/status/2034008155961667590/video/1",
+       "media_key": "13_2034007865858658304",
+       "start": 110,
+       "url": "https://t.co/4S7Vku3T6F"
+      }
+     ]
+    },
+    "id": "2034062491227951579",
+    "text": "ICYMI: Team USA arrived at the WBC Final in GAME-USED United States Men's National Hockey Team jerseys. \ud83c\uddfa\ud83c\uddf8 \n\n https://t.co/4S7Vku3T6F"
+   },
+   {
+    "author_id": "1562936152385982465",
+    "conversation_id": "2034040723788481008",
+    "created_at": "2026-03-17T22:57:47.000Z",
+    "edit_history_tweet_ids": [
+     "2034041537714401390"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 11,
+       "id": "15392486",
+       "start": 0,
+       "username": "disclosetv"
+      }
+     ]
+    },
+    "id": "2034041537714401390",
+    "in_reply_to_user_id": "15392486",
+    "referenced_tweets": [
+     {
+      "id": "2034040723788481008",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@disclosetv I thought Trump said they had no more missiles"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "7_2033208479884713985"
+     ]
+    },
+    "author_id": "1608459779239706627",
+    "conversation_id": "2033208517390168181",
+    "created_at": "2026-03-15T15:47:40.000Z",
+    "edit_history_tweet_ids": [
+     "2033208517390168181"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/DVkUCI4TL3",
+       "end": 245,
+       "expanded_url": "https://x.com/ShadowofEzra/status/2033208517390168181/video/1",
+       "media_key": "7_2033208479884713985",
+       "start": 222,
+       "url": "https://t.co/DVkUCI4TL3"
+      }
+     ]
+    },
+    "id": "2033208517390168181",
+    "text": "After Benjamin Netanyahu posted a video showing he is not dead yet, people are now speculating about why his coffee cup, which was filled to the brim, did not spill when he lifted it.\n\nThis is now being called Coffeegate. https://t.co/DVkUCI4TL3"
+   },
+   {
+    "author_id": "1857090042151280640",
+    "conversation_id": "2032163028314329354",
+    "created_at": "2026-03-12T20:12:39.000Z",
+    "edit_history_tweet_ids": [
+     "2032188041326977151"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      },
+      {
+       "end": 26,
+       "id": "1519433142817464324",
+       "start": 14,
+       "username": "Jumpinjak13"
+      },
+      {
+       "end": 39,
+       "id": "1487231748517810180",
+       "start": 27,
+       "username": "RevDeadpool"
+      },
+      {
+       "end": 51,
+       "id": "1446932149148344320",
+       "start": 40,
+       "username": "ClownWorld"
+      }
+     ]
+    },
+    "id": "2032188041326977151",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "2032187399514832925",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX @Jumpinjak13 @RevDeadpool @ClownWorld You were never promised trump be real. You will never convince us to turn our backs on the man who took a bullet to the dome for this country. You're insane. I can tell already you didnt even vote. LoL."
+   },
+   {
+    "author_id": "1857090042151280640",
+    "conversation_id": "2032163028314329354",
+    "created_at": "2026-03-12T19:26:08.000Z",
+    "edit_history_tweet_ids": [
+     "2032176332927279330"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 12,
+       "id": "1519433142817464324",
+       "start": 0,
+       "username": "Jumpinjak13"
+      },
+      {
+       "end": 25,
+       "id": "1487231748517810180",
+       "start": 13,
+       "username": "RevDeadpool"
+      },
+      {
+       "end": 37,
+       "id": "1446932149148344320",
+       "start": 26,
+       "username": "ClownWorld"
+      }
+     ]
+    },
+    "id": "2032176332927279330",
+    "in_reply_to_user_id": "1519433142817464324",
+    "referenced_tweets": [
+     {
+      "id": "2032173628192641027",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@Jumpinjak13 @RevDeadpool @ClownWorld They wouldnt be losing their minds the way they are if they weren't scared of what's coming. Be real. 3 more years pal."
+   },
+   {
+    "author_id": "1586518866158665728",
+    "conversation_id": "2031668247083556896",
+    "created_at": "2026-03-11T13:53:04.000Z",
+    "edit_history_tweet_ids": [
+     "2031730128040997329"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 7,
+       "id": "1622588070246641666",
+       "start": 0,
+       "username": "AFpost"
+      }
+     ]
+    },
+    "id": "2031730128040997329",
+    "in_reply_to_user_id": "1622588070246641666",
+    "referenced_tweets": [
+     {
+      "id": "2031668247083556896",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@AFpost We keep wasting money on pointless wars while the Average American is drowning financially."
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2031762564506435585"
+     ]
+    },
+    "author_id": "1910906253444079619",
+    "conversation_id": "2031748797269680315",
+    "created_at": "2026-03-11T16:02:00.000Z",
+    "edit_history_tweet_ids": [
+     "2031762571473080397"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 10,
+       "id": "1449140157903482882",
+       "start": 0,
+       "username": "BRICSinfo"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/WihC4XIls1",
+       "end": 77,
+       "expanded_url": "https://x.com/Seymourbutts28/status/2031762571473080397/photo/1",
+       "media_key": "3_2031762564506435585",
+       "start": 54,
+       "url": "https://t.co/WihC4XIls1"
+      }
+     ]
+    },
+    "id": "2031762571473080397",
+    "in_reply_to_user_id": "1449140157903482882",
+    "referenced_tweets": [
+     {
+      "id": "2031748797269680315",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@BRICSinfo I hope Trump gives them the war they seek. https://t.co/WihC4XIls1"
+   },
+   {
+    "author_id": "1222773302441148416",
+    "conversation_id": "2031081879051379126",
+    "created_at": "2026-03-09T18:57:10.000Z",
+    "edit_history_tweet_ids": [
+     "2031081879051379126"
+    ],
+    "id": "2031081879051379126",
+    "text": "BREAKING:\n\nIran fires another round of ballistic missiles at Israel"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2031001871469481984"
+     ]
+    },
+    "author_id": "1244543251459301376",
+    "conversation_id": "2031001875110109486",
+    "created_at": "2026-03-09T13:39:15.000Z",
+    "edit_history_tweet_ids": [
+     "2031001875110109486"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/x3HtA32fGn",
+       "end": 85,
+       "expanded_url": "https://x.com/thecavedaddy/status/2031001875110109486/photo/1",
+       "media_key": "3_2031001871469481984",
+       "start": 62,
+       "url": "https://t.co/x3HtA32fGn"
+      }
+     ]
+    },
+    "id": "2031001875110109486",
+    "text": "Good morning gang. A little groggy this am but we got it done https://t.co/x3HtA32fGn"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "16_2030721880639090688"
+     ]
+    },
+    "author_id": "1979632439078367232",
+    "conversation_id": "2030712331769196613",
+    "created_at": "2026-03-08T19:06:41.000Z",
+    "edit_history_tweet_ids": [
+     "2030721886066446779"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 12,
+       "id": "1841181851538636806",
+       "start": 0,
+       "username": "InsiderWire"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/YTM1TFmjaJ",
+       "end": 70,
+       "expanded_url": "https://x.com/RecondosGhost/status/2030721886066446779/photo/1",
+       "media_key": "16_2030721880639090688",
+       "start": 47,
+       "url": "https://t.co/YTM1TFmjaJ"
+      }
+     ]
+    },
+    "id": "2030721886066446779",
+    "in_reply_to_user_id": "1841181851538636806",
+    "referenced_tweets": [
+     {
+      "id": "2030712331769196613",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@InsiderWire Waiting for the mayor to weigh in https://t.co/YTM1TFmjaJ"
+   },
+   {
+    "author_id": "1712131692247252992",
+    "conversation_id": "2030387661677187302",
+    "created_at": "2026-03-07T21:05:15.000Z",
+    "edit_history_tweet_ids": [
+     "2030389336814797195"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 11,
+       "id": "1711931379699625984",
+       "start": 0,
+       "username": "perrrysrep"
+      },
+      {
+       "end": 19,
+       "id": "1622588070246641666",
+       "start": 12,
+       "username": "AFpost"
+      }
+     ]
+    },
+    "id": "2030389336814797195",
+    "text": "@perrrysrep @AFpost Means israel tried to conduct a terror attack in USA and blame it on Iran"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2029672878694715392"
+     ]
+    },
+    "author_id": "1222773302441148416",
+    "conversation_id": "2029672885455888546",
+    "created_at": "2026-03-05T21:38:20.000Z",
+    "edit_history_tweet_ids": [
+     "2029672885455888546"
+    ],
+    "entities": {
+     "urls": [
+      {
+       "display_url": "pic.x.com/MBF6Ep6VtO",
+       "end": 303,
+       "expanded_url": "https://x.com/visegrad24/status/2029672885455888546/photo/1",
+       "media_key": "3_2029672878694715392",
+       "start": 280,
+       "url": "https://t.co/MBF6Ep6VtO"
+      }
+     ]
+    },
+    "id": "2029672885455888546",
+    "text": "Trump on Tucker:\n\n\u201cTucker has lost his way.\n\nI knew that a long time ago, and he's not MAGA.\u00a0\n\nMAGA is saving our country. MAGA is making our country great again. MAGA is America First, and Tucker is none of those things. And Tucker is really not smart enough to understand that\u201d https://t.co/MBF6Ep6VtO"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2029668748043657216",
+      "3_2029668748031066112"
+     ]
+    },
+    "author_id": "1622588070246641666",
+    "conversation_id": "2029668752372158891",
+    "created_at": "2026-03-05T21:21:54.000Z",
+    "edit_history_tweet_ids": [
+     "2029668752372158891"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 213,
+       "id": "1622588070246641666",
+       "start": 206,
+       "username": "AFpost"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/KWqobrCCfE",
+       "end": 237,
+       "expanded_url": "https://x.com/AFpost/status/2029668752372158891/photo/1",
+       "media_key": "3_2029668748043657216",
+       "start": 214,
+       "url": "https://t.co/KWqobrCCfE"
+      },
+      {
+       "display_url": "pic.x.com/KWqobrCCfE",
+       "end": 237,
+       "expanded_url": "https://x.com/AFpost/status/2029668752372158891/photo/2",
+       "media_key": "3_2029668748031066112",
+       "start": 214,
+       "url": "https://t.co/KWqobrCCfE"
+      }
+     ]
+    },
+    "id": "2029668752372158891",
+    "text": "After backlash, President Trump edited his post championing the \u201ctransgender mutilation\u201d of children with written parental consent, changing it to simply: \u201cno transgender mutilation for children.\u201d\n\nFollow: @AFpost https://t.co/KWqobrCCfE"
+   },
+   {
+    "author_id": "1990110391276568576",
+    "conversation_id": "2029264523333366096",
+    "created_at": "2026-03-04T20:22:56.000Z",
+    "edit_history_tweet_ids": [
+     "2029291526346686482"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 13,
+       "id": "1478800308889395208",
+       "start": 0,
+       "username": "GemfinderOfX"
+      },
+      {
+       "end": 40,
+       "id": "2571645649",
+       "start": 30,
+       "username": "RadarHits"
+      }
+     ]
+    },
+    "id": "2029291526346686482",
+    "in_reply_to_user_id": "1478800308889395208",
+    "referenced_tweets": [
+     {
+      "id": "2029288282035793976",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@GemfinderOfX @AntiRageBaiter @RadarHits And that\u2019s why we have 20 year wars because of idiots like you."
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2029290792439681024"
+     ],
+     "media_source_tweet_id": [
+      "2029291423900528779"
+     ]
+    },
+    "author_id": "1622588070246641666",
+    "conversation_id": "2029297206839406628",
+    "created_at": "2026-03-04T20:45:31.000Z",
+    "edit_history_tweet_ids": [
+     "2029297206839406628"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 189,
+       "id": "1622588070246641666",
+       "start": 182,
+       "username": "AFpost"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "pic.x.com/DiIslb78k0",
+       "end": 214,
+       "expanded_url": "https://x.com/disclosetv/status/2029291423900528779/video/1",
+       "media_key": "13_2029290792439681024",
+       "start": 191,
+       "url": "https://t.co/DiIslb78k0"
+      }
+     ]
+    },
+    "id": "2029297206839406628",
+    "text": "President Trump aknowleged that America struck Iran to defend Israel: \"If we didn't do it first, they would've done it to Israel, and give us a shot if that was possible.\" \n\nFollow: @AFpost \nhttps://t.co/DiIslb78k0"
+   },
+   {
+    "author_id": "1990110391276568576",
+    "conversation_id": "2029264523333366096",
+    "created_at": "2026-03-04T20:04:45.000Z",
+    "edit_history_tweet_ids": [
+     "2029286946531623011"
+    ],
+    "entities": {
+     "mentions": [
+      {
+       "end": 26,
+       "id": "2571645649",
+       "start": 16,
+       "username": "RadarHits"
+      }
+     ]
+    },
+    "id": "2029286946531623011",
+    "in_reply_to_user_id": "1824246345416445954",
+    "referenced_tweets": [
+     {
+      "id": "2029283530803757056",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@AntiRageBaiter @RadarHits You Son is not dying for Israel. Your Son is dying for the security and procurement of US consumption and consumerism (aka Freedom)"
+   }
+  ],
+  "users": [
+   {
+    "id": "1478800308889395208",
+    "name": "Gem Finder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2129362204160122880/oEaWMDYr_normal.jpg",
+    "username": "GemfinderOfX",
+    "verified": false
+   },
+   {
+    "id": "1991623947264356356",
+    "name": "Astraea \ud83e\ude77",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2084449659162955776/JGxodSSy_normal.jpg",
+    "username": "iH8astraea",
+    "verified": false
+   },
+   {
+    "id": "1947688200006209537",
+    "name": "Kevin Teng",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2010033654664441856/AHQ4klge_normal.jpg",
+    "username": "KT17555Q",
+    "verified": false
+   },
+   {
+    "id": "1449140157903482882",
+    "name": "BRICS News",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1926359090973818880/Fp80oxwf_normal.jpg",
+    "username": "BRICSinfo",
+    "verified": true,
+    "withheld": {
+     "country_codes": [
+      "AE"
+     ]
+    }
+   },
+   {
+    "id": "498691598",
+    "name": "Midwest Bob",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2077470091642343424/ZtzrW8vI_normal.jpg",
+    "username": "MidWestBob_",
+    "verified": false
+   },
+   {
+    "id": "375721095",
+    "name": "Breaking911",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/619546088995979264/KuG27bBK_normal.jpg",
+    "username": "Breaking911",
+    "verified": true
+   },
+   {
+    "id": "1562936152385982465",
+    "name": "doge",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1624165352501579776/p9SZJhqS_normal.jpg",
+    "username": "realuniquedoge",
+    "verified": false
+   },
+   {
+    "id": "1608459779239706627",
+    "name": "Shadow of Ezra",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1608460256752926720/ouO0x9-k_normal.jpg",
+    "username": "ShadowofEzra",
+    "verified": false
+   },
+   {
+    "id": "1857090042151280640",
+    "name": "TheRealNRS",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2120666594128879616/JPUzULFa_normal.jpg",
+    "username": "nickSfishes315",
+    "verified": false
+   },
+   {
+    "id": "1586518866158665728",
+    "name": "Patriot Investing \ud83c\uddfa\ud83c\uddf8",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2007134433170628610/xIcO3Rn-_normal.jpg",
+    "username": "InvestFreedom05",
+    "verified": false
+   },
+   {
+    "id": "1910906253444079619",
+    "name": "The Salty Lobster\ud83e\udd9e",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2085533636351180800/md_MkYRF_normal.jpg",
+    "username": "TheSaltyLobstah",
+    "verified": false
+   },
+   {
+    "id": "1222773302441148416",
+    "name": "Visegr\u00e1d 24",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1875625827674591232/OBzjRIZ4_normal.jpg",
+    "username": "visegrad24",
+    "verified": true
+   },
+   {
+    "id": "1244543251459301376",
+    "name": "Caveman \ud83c\uddfa\ud83c\uddf8",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2103952764241887233/q277fPqy_normal.jpg",
+    "username": "thecavedaddy",
+    "verified": false
+   },
+   {
+    "id": "1979632439078367232",
+    "name": "PNW_Recondo",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2054848825374937088/plWqaUOR_normal.jpg",
+    "username": "RecondosGhost",
+    "verified": false
+   },
+   {
+    "id": "1712131692247252992",
+    "name": "Mongo from Kongo",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1712133173872635904/GdyyYWDc_normal.png",
+    "username": "Mongo_FromKongo",
+    "verified": false
+   },
+   {
+    "id": "1622588070246641666",
+    "name": "AF Post",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1623046069109006343/nPSI3ntN_normal.jpg",
+    "username": "AFpost",
+    "verified": false
+   },
+   {
+    "id": "1990110391276568576",
+    "name": "Argenis Fede",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2088156585797603328/bg8ik2Su_normal.jpg",
+    "username": "JoseLop16219769",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2039799783481819631",
+  "next_token": "b26v89c19zqg8o3jueekso4hljtiu5nbgqcyvvu3lycn1",
+  "oldest_id": "2029288282035793976",
+  "result_count": 25
+ }
+}

@@ -1,0 +1,1105 @@
+{
+ "data": [
+  {
+   "created_at": "2026-06-25T23:50:59.000Z",
+   "edit_history_tweet_ids": [
+    "2070293711217668412"
+   ],
+   "id": "2070293711217668412",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 9,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 25
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070283733546971604",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @Suggrnaut: I like this meme: \n\n- first solana:B2jVg7mdwzUGDeS63ZMHs6wHKchpTwBwZmuBJUZQEF3q on Pump Fun (March 2024)\n- real cat photogra\u2026",
+   "url": "https://x.com/i/status/2070293711217668412"
+  },
+  {
+   "created_at": "2026-06-25T20:14:17.000Z",
+   "edit_history_tweet_ids": [
+    "2070239177204273221"
+   ],
+   "id": "2070239177204273221",
+   "in_reply_to_user_id": "2069872628261699584",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 202,
+    "like_count": 6,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070235917558681889",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@catwifhatOGSOL @blknoiz06 @blknoiz06 give this a look over",
+   "url": "https://x.com/i/status/2070239177204273221"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2070195853176754176"
+    ]
+   },
+   "created_at": "2026-06-25T17:27:01.000Z",
+   "edit_history_tweet_ids": [
+    "2070197081650888725"
+   ],
+   "id": "2070197081650888725",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 14,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070195855634710949",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ares2_: this. \n\n$jotchua &lt;&gt; $cwif\n\npatience \n\n\ud83d\udc31\ud83d\udc52 https://t.co/k608gtjuPj",
+   "url": "https://x.com/i/status/2070197081650888725"
+  },
+  {
+   "created_at": "2026-06-25T17:13:14.000Z",
+   "edit_history_tweet_ids": [
+    "2070193615469691274"
+   ],
+   "id": "2070193615469691274",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 14,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070192824960623009",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ares2_: Accumulate when nobody is watching\n\n\ud83d\udc31\ud83d\udc52",
+   "url": "https://x.com/i/status/2070193615469691274"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "3_2070189015429505024"
+    ]
+   },
+   "created_at": "2026-06-25T16:55:29.000Z",
+   "edit_history_tweet_ids": [
+    "2070189145927118978"
+   ],
+   "id": "2070189145927118978",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 13,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 2
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070189018482893184",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @ares2_: gonna be a fun ride \n\nsolana:B2jVg7mdwzUGDeS63ZMHs6wHKchpTwBwZmuBJUZQEF3q \n\n\ud83d\udc31\ud83d\udc52 https://t.co/xLQMJW3f9w",
+   "url": "https://x.com/i/status/2070189145927118978"
+  },
+  {
+   "created_at": "2026-06-25T16:35:45.000Z",
+   "edit_history_tweet_ids": [
+    "2070184181137895483"
+   ],
+   "id": "2070184181137895483",
+   "in_reply_to_user_id": "1852629259770306560",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 50,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2070150602664149203",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Davehunts_007 @chudster69420 @catwifhatOGSOL @Suggrnaut Stupid ass jeet",
+   "url": "https://x.com/i/status/2070184181137895483"
+  },
+  {
+   "created_at": "2026-06-24T15:42:19.000Z",
+   "edit_history_tweet_ids": [
+    "2069808346992107538"
+   ],
+   "id": "2069808346992107538",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 14,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 29
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069807597515833704",
+     "type": "retweeted"
+    }
+   ],
+   "text": "RT @Suggrnaut: It\u2019s very probable that this is the first photo on the internet of any animal wearing a hat/beanie being from 2008\n\nThis isn\u2026",
+   "url": "https://x.com/i/status/2069808346992107538"
+  },
+  {
+   "created_at": "2026-06-24T01:03:13.000Z",
+   "edit_history_tweet_ids": [
+    "2069587111595196716"
+   ],
+   "id": "2069587111595196716",
+   "in_reply_to_user_id": "1730587250700820480",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 101,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069585732356780063",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@world_xyz https://t.co/bwQoVD1OKb\n\nThis one isn\u2019t getting farmed like the one other people are pushing",
+   "url": "https://x.com/i/status/2069587111595196716"
+  },
+  {
+   "created_at": "2026-06-24T00:48:07.000Z",
+   "edit_history_tweet_ids": [
+    "2069583312000266444"
+   ],
+   "id": "2069583312000266444",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 100,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@everthnig @inversebrah @world_xyz Fr",
+   "url": "https://x.com/i/status/2069583312000266444"
+  },
+  {
+   "created_at": "2026-06-23T23:23:29.000Z",
+   "edit_history_tweet_ids": [
+    "2069562012397686935"
+   ],
+   "id": "2069562012397686935",
+   "in_reply_to_user_id": "1730587250700820480",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 100,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069561059157955049",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@world_xyz @mtndao All you saying you don\u2019t know which coin are retards \ud83d\ude2d",
+   "url": "https://x.com/i/status/2069562012397686935"
+  },
+  {
+   "created_at": "2026-06-23T22:37:39.000Z",
+   "edit_history_tweet_ids": [
+    "2069550479596753366"
+   ],
+   "id": "2069550479596753366",
+   "in_reply_to_user_id": "1665447673132990465",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 148,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069550143871832523",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@elsandro @world_xyz How did it feel hitting I million impressions and 1 million Mc ?",
+   "url": "https://x.com/i/status/2069550479596753366"
+  },
+  {
+   "created_at": "2026-06-23T22:20:10.000Z",
+   "edit_history_tweet_ids": [
+    "2069546078274543963"
+   ],
+   "id": "2069546078274543963",
+   "in_reply_to_user_id": "1730587250700820480",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 60,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069543638208561425",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@world_xyz It\u2019s in the logos guys \ud83e\udeea",
+   "url": "https://x.com/i/status/2069546078274543963"
+  },
+  {
+   "created_at": "2026-06-23T22:18:51.000Z",
+   "edit_history_tweet_ids": [
+    "2069545748396748829"
+   ],
+   "id": "2069545748396748829",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 59,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@Jimislostfornow @world_xyz Look at the logos the main one has the same logo the larp doesn\u2019t",
+   "url": "https://x.com/i/status/2069545748396748829"
+  },
+  {
+   "created_at": "2026-06-23T22:16:44.000Z",
+   "edit_history_tweet_ids": [
+    "2069545215128732028"
+   ],
+   "id": "2069545215128732028",
+   "in_reply_to_user_id": "1785430055910563840",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 45,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069544477870678501",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@KawsR310 @cryptokingkongs @world_xyz Nah this one isn\u2019t it",
+   "url": "https://x.com/i/status/2069545215128732028"
+  },
+  {
+   "created_at": "2026-06-23T22:06:17.000Z",
+   "edit_history_tweet_ids": [
+    "2069542587111972956"
+   ],
+   "id": "2069542587111972956",
+   "in_reply_to_user_id": "1379053041995890695",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 92,
+    "like_count": 2,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069540684949049674",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@phantom @world_xyz Ppl just losing money on the 2",
+   "url": "https://x.com/i/status/2069542587111972956"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2069536455282900992"
+    ]
+   },
+   "created_at": "2026-06-23T21:41:57.000Z",
+   "edit_history_tweet_ids": [
+    "2069536461171630084"
+   ],
+   "id": "2069536461171630084",
+   "in_reply_to_user_id": "1730587250700820480",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 434,
+    "like_count": 3,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069536089472106830",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@world_xyz @World https://t.co/FhmUUD6ey2",
+   "url": "https://x.com/i/status/2069536461171630084"
+  },
+  {
+   "attachments": {
+    "media_keys": [
+     "16_2069534858658054145"
+    ]
+   },
+   "created_at": "2026-06-23T21:35:36.000Z",
+   "edit_history_tweet_ids": [
+    "2069534865008234993"
+   ],
+   "id": "2069534865008234993",
+   "in_reply_to_user_id": "1379053041995890695",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 285,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069533524097667217",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@phantom @world_xyz https://t.co/cQ4TDbAZLw",
+   "url": "https://x.com/i/status/2069534865008234993"
+  },
+  {
+   "created_at": "2026-06-23T16:37:45.000Z",
+   "edit_history_tweet_ids": [
+    "2069459906294407680"
+   ],
+   "id": "2069459906294407680",
+   "in_reply_to_user_id": "1586923432968654848",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 66,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069443875400257562",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@hayasaka_aryan https://t.co/oKfhdzl16w",
+   "url": "https://x.com/i/status/2069459906294407680"
+  },
+  {
+   "created_at": "2026-06-23T16:32:31.000Z",
+   "edit_history_tweet_ids": [
+    "2069458590797099264"
+   ],
+   "id": "2069458590797099264",
+   "in_reply_to_user_id": "1161261376846946305",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 66,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2069430577141297659",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@Babygravy9 https://t.co/oKfhdzl16w\n\n$RABBI",
+   "url": "https://x.com/i/status/2069458590797099264"
+  },
+  {
+   "created_at": "2026-05-14T04:26:50.000Z",
+   "edit_history_tweet_ids": [
+    "2054777549880975392",
+    "2054780452540686563"
+   ],
+   "id": "2054780452540686563",
+   "in_reply_to_user_id": "22536055",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 287,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "text": "@AmericanAir at DEN since 9am with my family + a minor. Original flight AA2359 to SJO delayed for maintenance making us miss our connecting flight in Dallas to Costa Rica, rebooked to 11:35pm \u2014 now that one's delayed too. 15 hours in the airport, $12 meal voucher per person, no",
+   "url": "https://x.com/i/status/2054780452540686563"
+  },
+  {
+   "created_at": "2026-05-14T04:15:18.000Z",
+   "edit_history_tweet_ids": [
+    "2054777549880975392",
+    "2054780452540686563"
+   ],
+   "id": "2054777549880975392",
+   "in_reply_to_user_id": "22536055",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 17,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "text": "@AmericanAir at DEN since 9am with my family + a minor. Original flight AA2359 to SJO delayed for maintenance making us miss our connecting flight in Dallas to Costa Rica, rebooked to 11:35pm \u2014 now that one's delayed too. 15 hours in the airport, $12 meal voucher per person, no",
+   "url": "https://x.com/i/status/2054777549880975392"
+  },
+  {
+   "created_at": "2026-05-09T00:34:58.000Z",
+   "edit_history_tweet_ids": [
+    "2052910162990760369"
+   ],
+   "id": "2052910162990760369",
+   "in_reply_to_user_id": "1836005756346191872",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 159,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2052909066926645752",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@ChudTheBuilder Why do you end stream so abruptly?",
+   "url": "https://x.com/i/status/2052910162990760369"
+  },
+  {
+   "created_at": "2026-04-26T01:37:18.000Z",
+   "edit_history_tweet_ids": [
+    "2048214807111938080"
+   ],
+   "id": "2048214807111938080",
+   "in_reply_to_user_id": "1156630918498410496",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 112,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2048214456321380700",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@AtitLike @oohhhgyui68132 @ChudTheBuilder 100%",
+   "url": "https://x.com/i/status/2048214807111938080"
+  },
+  {
+   "created_at": "2026-04-26T01:35:10.000Z",
+   "edit_history_tweet_ids": [
+    "2048214268324306963"
+   ],
+   "id": "2048214268324306963",
+   "in_reply_to_user_id": "1156630918498410496",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 166,
+    "like_count": 0,
+    "quote_count": 0,
+    "reply_count": 1,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2048213875540275534",
+     "type": "replied_to"
+    }
+   ],
+   "text": "@AtitLike @oohhhgyui68132 @ChudTheBuilder I don\u2019t see his kick I think he did get banned",
+   "url": "https://x.com/i/status/2048214268324306963"
+  },
+  {
+   "created_at": "2026-04-26T01:13:31.000Z",
+   "edit_history_tweet_ids": [
+    "2048208821865341233"
+   ],
+   "id": "2048208821865341233",
+   "public_metrics": {
+    "bookmark_count": 0,
+    "impression_count": 418,
+    "like_count": 1,
+    "quote_count": 0,
+    "reply_count": 0,
+    "retweet_count": 0
+   },
+   "referenced_tweets": [
+    {
+     "id": "2048180791356821988",
+     "type": "quoted"
+    }
+   ],
+   "text": "Hm interesting thing to say https://t.co/VZwUurI7yP",
+   "url": "https://x.com/i/status/2048208821865341233"
+  }
+ ],
+ "errors": [
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [2070235917558681889].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2070235917558681889",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2070235917558681889"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [2069443875400257562].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2069443875400257562",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2069443875400257562"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [2048214456321380700].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2048214456321380700",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2048214456321380700"
+  },
+  {
+   "detail": "Could not find tweet with referenced_tweets.id: [2048213875540275534].",
+   "parameter": "referenced_tweets.id",
+   "resource_id": "2048213875540275534",
+   "resource_type": "tweet",
+   "title": "Not Found Error",
+   "type": "https://api.x.com/2/problems/resource-not-found",
+   "value": "2048213875540275534"
+  }
+ ],
+ "includes": {
+  "media": [
+   {
+    "media_key": "3_2070195853176754176",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HLrQKPwWUAAKfI6.jpg"
+   },
+   {
+    "media_key": "3_2070189015429505024",
+    "type": "photo",
+    "url": "https://pbs.twimg.com/media/HLrJ8PKXYAA0ihK.jpg"
+   },
+   {
+    "media_key": "16_2069536455282900992",
+    "type": "animated_gif"
+   },
+   {
+    "media_key": "16_2069534858658054145",
+    "type": "animated_gif"
+   }
+  ],
+  "tweets": [
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2070283730854289408"
+     ]
+    },
+    "created_at": "2026-06-25T23:11:20.000Z",
+    "edit_history_tweet_ids": [
+     "2070283733546971604"
+    ],
+    "id": "2070283733546971604",
+    "public_metrics": {
+     "bookmark_count": 2,
+     "impression_count": 4615,
+     "like_count": 76,
+     "quote_count": 4,
+     "reply_count": 24,
+     "retweet_count": 25
+    },
+    "text": "I like this meme: \n\n- first solana:B2jVg7mdwzUGDeS63ZMHs6wHKchpTwBwZmuBJUZQEF3q on Pump Fun (March 2024)\n- real cat photographed in 2008 \n- viral and used as a pfp from 2008-present \n- PFP cult potential \n- not AI https://t.co/S4lxVE3DXs"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2070195853176754176",
+      "3_2070195853164163074"
+     ]
+    },
+    "created_at": "2026-06-25T17:22:09.000Z",
+    "edit_history_tweet_ids": [
+     "2070195855634710949"
+    ],
+    "id": "2070195855634710949",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 616,
+     "like_count": 29,
+     "quote_count": 0,
+     "reply_count": 0,
+     "retweet_count": 2
+    },
+    "text": "this. \n\n$jotchua &lt;&gt; $cwif\n\npatience \n\n\ud83d\udc31\ud83d\udc52 https://t.co/k608gtjuPj"
+   },
+   {
+    "created_at": "2026-06-25T17:10:06.000Z",
+    "edit_history_tweet_ids": [
+     "2070192824960623009"
+    ],
+    "id": "2070192824960623009",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 381,
+     "like_count": 14,
+     "quote_count": 0,
+     "reply_count": 2,
+     "retweet_count": 2
+    },
+    "text": "Accumulate when nobody is watching\n\n\ud83d\udc31\ud83d\udc52"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2070189015429505024",
+      "3_2070189015400144896"
+     ]
+    },
+    "created_at": "2026-06-25T16:54:58.000Z",
+    "edit_history_tweet_ids": [
+     "2070189018482893184"
+    ],
+    "id": "2070189018482893184",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 126,
+     "like_count": 3,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 2
+    },
+    "text": "gonna be a fun ride \n\nsolana:B2jVg7mdwzUGDeS63ZMHs6wHKchpTwBwZmuBJUZQEF3q \n\n\ud83d\udc31\ud83d\udc52 https://t.co/xLQMJW3f9w"
+   },
+   {
+    "created_at": "2026-06-25T14:22:19.000Z",
+    "edit_history_tweet_ids": [
+     "2070150602664149203"
+    ],
+    "id": "2070150602664149203",
+    "in_reply_to_user_id": "2049282907819163648",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 58,
+     "like_count": 0,
+     "quote_count": 0,
+     "reply_count": 1,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2070117003533123861",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@chudster69420 @catwifhatOGSOL @Suggrnaut U fucker u rekt with ur mom now go fucking lick  balls of Suggs"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2069807594252763136"
+     ]
+    },
+    "created_at": "2026-06-24T15:39:21.000Z",
+    "edit_history_tweet_ids": [
+     "2069807597515833704"
+    ],
+    "id": "2069807597515833704",
+    "public_metrics": {
+     "bookmark_count": 1,
+     "impression_count": 6839,
+     "like_count": 94,
+     "quote_count": 1,
+     "reply_count": 16,
+     "retweet_count": 29
+    },
+    "text": "It\u2019s very probable that this is the first photo on the internet of any animal wearing a hat/beanie being from 2008\n\nThis isn\u2019t AI \n\nThis is the original $CWIF https://t.co/0rmK372nA9"
+   },
+   {
+    "created_at": "2026-06-24T00:57:44.000Z",
+    "edit_history_tweet_ids": [
+     "2069585732356780063"
+    ],
+    "id": "2069585732356780063",
+    "public_metrics": {
+     "bookmark_count": 6,
+     "impression_count": 57578,
+     "like_count": 528,
+     "quote_count": 13,
+     "reply_count": 189,
+     "retweet_count": 20
+    },
+    "text": "goodnight world"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2069560935174332416"
+     ]
+    },
+    "created_at": "2026-06-23T23:19:41.000Z",
+    "edit_history_tweet_ids": [
+     "2069561059157955049"
+    ],
+    "id": "2069561059157955049",
+    "public_metrics": {
+     "bookmark_count": 4,
+     "impression_count": 35563,
+     "like_count": 126,
+     "quote_count": 2,
+     "reply_count": 35,
+     "retweet_count": 15
+    },
+    "referenced_tweets": [
+     {
+      "id": "2069550141380387217",
+      "type": "quoted"
+     }
+    ],
+    "text": "update: @world_xyz will be at @mtndao https://t.co/KPyNyKiy3B https://t.co/Ey5O7y9U90"
+   },
+   {
+    "created_at": "2026-06-23T22:36:19.000Z",
+    "edit_history_tweet_ids": [
+     "2069550143871832523"
+    ],
+    "id": "2069550143871832523",
+    "public_metrics": {
+     "bookmark_count": 3,
+     "impression_count": 13136,
+     "like_count": 48,
+     "quote_count": 0,
+     "reply_count": 12,
+     "retweet_count": 3
+    },
+    "referenced_tweets": [
+     {
+      "id": "2069404546548273174",
+      "type": "quoted"
+     }
+    ],
+    "text": "what is @world_xyz? \ud83e\udd14 https://t.co/JcQe8Qej5v"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2069543482364936192"
+     ]
+    },
+    "created_at": "2026-06-23T22:10:28.000Z",
+    "edit_history_tweet_ids": [
+     "2069543638208561425"
+    ],
+    "id": "2069543638208561425",
+    "public_metrics": {
+     "bookmark_count": 6,
+     "impression_count": 49799,
+     "like_count": 508,
+     "quote_count": 16,
+     "reply_count": 153,
+     "retweet_count": 27
+    },
+    "text": "1M impressions has been achieved internally https://t.co/JdnZYj3hjS"
+   },
+   {
+    "created_at": "2026-06-23T22:13:48.000Z",
+    "edit_history_tweet_ids": [
+     "2069544477870678501"
+    ],
+    "id": "2069544477870678501",
+    "in_reply_to_user_id": "1367583687500566529",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 298,
+     "like_count": 1,
+     "quote_count": 0,
+     "reply_count": 2,
+     "retweet_count": 0
+    },
+    "referenced_tweets": [
+     {
+      "id": "2069543800083538070",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@cryptokingkongs @world_xyz This one \n\nsolana:3ygrwk5LJj5kBATmvR75uhy14xuwbZ4V8J1Px7GoH4Yh"
+   },
+   {
+    "created_at": "2026-06-23T21:58:44.000Z",
+    "edit_history_tweet_ids": [
+     "2069540684949049674"
+    ],
+    "id": "2069540684949049674",
+    "public_metrics": {
+     "bookmark_count": 17,
+     "impression_count": 108640,
+     "like_count": 539,
+     "quote_count": 10,
+     "reply_count": 139,
+     "retweet_count": 31
+    },
+    "referenced_tweets": [
+     {
+      "id": "2069404546548273174",
+      "type": "quoted"
+     }
+    ],
+    "text": "What is @world_xyz and why is everyone talking about him? https://t.co/NvF9FFrpR9"
+   },
+   {
+    "created_at": "2026-06-23T21:40:28.000Z",
+    "edit_history_tweet_ids": [
+     "2069536089472106830"
+    ],
+    "id": "2069536089472106830",
+    "public_metrics": {
+     "bookmark_count": 7,
+     "impression_count": 49330,
+     "like_count": 313,
+     "quote_count": 7,
+     "reply_count": 96,
+     "retweet_count": 15
+    },
+    "text": "hey @world how much for your handle?"
+   },
+   {
+    "created_at": "2026-06-23T21:30:16.000Z",
+    "edit_history_tweet_ids": [
+     "2069533524097667217"
+    ],
+    "id": "2069533524097667217",
+    "in_reply_to_user_id": "1730587250700820480",
+    "public_metrics": {
+     "bookmark_count": 0,
+     "impression_count": 42289,
+     "like_count": 182,
+     "quote_count": 2,
+     "reply_count": 25,
+     "retweet_count": 6
+    },
+    "referenced_tweets": [
+     {
+      "id": "2069404546548273174",
+      "type": "replied_to"
+     }
+    ],
+    "text": "@world_xyz 1) what"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "3_2069430283812716544"
+     ]
+    },
+    "created_at": "2026-06-23T14:41:12.000Z",
+    "edit_history_tweet_ids": [
+     "2069430577141297659"
+    ],
+    "id": "2069430577141297659",
+    "public_metrics": {
+     "bookmark_count": 733,
+     "impression_count": 580539,
+     "like_count": 2985,
+     "quote_count": 9,
+     "reply_count": 92,
+     "retweet_count": 73
+    },
+    "referenced_tweets": [
+     {
+      "id": "2069393158190821518",
+      "type": "quoted"
+     }
+    ],
+    "text": "&gt;\"This guy was not some mentally ill crank.\"\n&gt;Writes manifesto in Futura font.\n&gt;Wears Rhodesian camo to carry out attack. https://t.co/GnMkp9P7hZ https://t.co/HnWpMRieyN"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2052888027001765891"
+     ]
+    },
+    "created_at": "2026-05-09T00:30:37.000Z",
+    "edit_history_tweet_ids": [
+     "2052909066926645752"
+    ],
+    "id": "2052909066926645752",
+    "public_metrics": {
+     "bookmark_count": 1112,
+     "impression_count": 425878,
+     "like_count": 11585,
+     "quote_count": 48,
+     "reply_count": 531,
+     "retweet_count": 575
+    },
+    "text": "\ud83e\udd23\ud83e\udd23\ud83e\udd23 boomer cuckery must be eradicated https://t.co/gzCi5HLQLh"
+   },
+   {
+    "attachments": {
+     "media_keys": [
+      "13_2048180717465808896"
+     ]
+    },
+    "created_at": "2026-04-25T23:22:08.000Z",
+    "edit_history_tweet_ids": [
+     "2048180791356821988"
+    ],
+    "id": "2048180791356821988",
+    "public_metrics": {
+     "bookmark_count": 13816,
+     "impression_count": 17378575,
+     "like_count": 50089,
+     "quote_count": 6312,
+     "reply_count": 5539,
+     "retweet_count": 7379
+    },
+    "text": "\ud83d\udea8 JUST NOW: Karoline Leavitt calls on everyone to watch tonight because Donald Trump will bring the heat and there will be \u201cshots fired\u201d\n\nLET\u2019S FREAKING GO \ud83d\udd25 https://t.co/GMkccJ7qvw"
+   }
+  ],
+  "users": [
+   {
+    "id": "2069872628261699584",
+    "name": "BULL",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2116950897464946688/HN4wHiEh_normal.jpg",
+    "username": "delusionalbulll",
+    "verified": false
+   },
+   {
+    "id": "1852629259770306560",
+    "name": "Dave",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2123356453436370944/bmFUyf5g_normal.jpg",
+    "username": "Davehunts_007",
+    "verified": false
+   },
+   {
+    "id": "1730587250700820480",
+    "name": "world",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2097630846266273792/QhoPiaIX_normal.jpg",
+    "username": "world_xyz",
+    "verified": true
+   },
+   {
+    "id": "1665447673132990465",
+    "name": "Sandro",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2102226611886010368/VQxSEWd2_normal.jpg",
+    "username": "elsandro",
+    "verified": false
+   },
+   {
+    "id": "1785430055910563840",
+    "name": "KAWS \ud83d\udc3a",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2033875312254324737/lu3TdsWr_normal.jpg",
+    "username": "KawsR310",
+    "verified": false
+   },
+   {
+    "id": "1379053041995890695",
+    "name": "Phantom",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1973036509449121792/ePaMAzyA_normal.jpg",
+    "username": "phantom",
+    "verified": true
+   },
+   {
+    "id": "1586923432968654848",
+    "name": "Kaguya\u2019s Top Gal",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1739670564254494720/PiJT2lOH_normal.jpg",
+    "username": "hayasaka_aryan",
+    "verified": false
+   },
+   {
+    "id": "1161261376846946305",
+    "name": "RAW EGG NATIONALIST",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1217799023228325888/O9waSZzh_normal.jpg",
+    "username": "Babygravy9",
+    "verified": false
+   },
+   {
+    "id": "22536055",
+    "name": "americanair",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2008193576585293824/infe9eVE_normal.jpg",
+    "username": "AmericanAir",
+    "verified": true
+   },
+   {
+    "id": "1836005756346191872",
+    "name": "ChudTheBuilder",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2096733402137538560/lCb5gJxN_normal.jpg",
+    "username": "ChudTheBuilder",
+    "verified": false
+   },
+   {
+    "id": "1156630918498410496",
+    "name": "BackAtItLikeA",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1669951129445359616/GMEHVej1_normal.jpg",
+    "username": "AtitLike",
+    "verified": false
+   }
+  ]
+ },
+ "meta": {
+  "newest_id": "2070293711217668412",
+  "next_token": "b26v89c19zqg8o3juekjxaijhjrj6m5nmrj6uqd72zbel",
+  "oldest_id": "2048208821865341233",
+  "result_count": 25
+ }
+}
