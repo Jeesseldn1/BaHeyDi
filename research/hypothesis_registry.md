@@ -268,6 +268,17 @@ Do not assign numeric confidence percentages.
 
 ---
 
+## HYP-040 — Evening 2026-12-11: digit-generator reverse + missing-slot WIF + XOR mask fills + shallow rainbow
+
+| Field | Value |
+|---|---|
+| **ID** | HYP-040 |
+| **Claim** | (a) A small LCG/LFSR/row-seed formula generates the digits (lag 28/29 as side effect) and its state is a Base58 keystream; (b) missing-slot letters `SIGFEDCAPNQXLHKJMBORZ` (± digit pairs / XOR) are a WIF seed or fragment under dual-`9vw04` mask geometry; (c) new cell→symbol mixes `xor` / `(d<<2)^I` / filters `d==r%10` etc. produce the mask; (d) shallow forward rainbow over grid plains + Shanks-ish baby steps hits the pubkey. |
+| **Checks** | Agreement maximisation; sha/dsha/WIF windows; forced tokens at offsets (6,31); ≤200k EC. Plant self-test PASS. |
+| **Result** | **MISS.** Best digit fit 28.8% (per-row AP, noise-fitting); LFSR best = pure lag-29 copy at 21.2% (no new law). 46.5k EC, 174k WIF cands, 0 Base58Check-valid forced fills, 0 `9vw04` in new streams, 0 hits. |
+| **Evidence** | `research/PASS_2026-12-11_evening.md`, `research/scripts/pass_2026_12_11_evening.py`, `research/legend_2026-12-11/pass_2026_12_11_evening.json` |
+| **Next action** | Closed as procedure set. Need new author artifact for cell→symbol. Do not re-fit small digit generators without a new structural claim. |
+
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.

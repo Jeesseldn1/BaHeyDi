@@ -1,0 +1,98 @@
+{
+  "run_at": "2026-12-11T19:19:08.702552+08:00",
+  "elapsed_s": 10.01,
+  "selftest": true,
+  "totals": {
+    "ec": 46452,
+    "ec_raw": 50388,
+    "wif_cand": 173689,
+    "wif_valid": 0,
+    "tok": 0,
+    "mask36": 0,
+    "streams": 377,
+    "rainbow_built": 190896
+  },
+  "lcg_best": {
+    "acc": 0.2876190476190476,
+    "params": "('row_ap', [(0, 1, 6), (5, 7, 6), (1, 3, 7), (0, 2, 7), (3, 7, 6), (0, 3, 5), (0, 6, 7), (7, 7, 8), (9, 7, 7), (9, 3, 8), (3, 3, 6), (6, 2, 7), (3, 3, 9), (0, 7, 8), (1, 2, 7), (9, 3, 8), (1, 6, 8), (",
+    "n_candidates_ge_18": 11,
+    "top5": [
+      [
+        0.2876,
+        "row_ap",
+        null
+      ],
+      [
+        0.261,
+        "rowseeds_mod10",
+        3
+      ],
+      [
+        0.261,
+        "rowseeds_mod10",
+        3
+      ],
+      [
+        0.261,
+        "rowseeds_mod10",
+        3
+      ],
+      [
+        0.261,
+        "rowseeds_mod10",
+        3
+      ]
+    ]
+  },
+  "lfsr_best": {
+    "acc": 0.21169354838709678,
+    "params": "(28, 29, 0, 1, 0, 105, 496)"
+  },
+  "rowseed_best": {
+    "acc": 0.2723809523809524,
+    "params": "('lcg_row', 11, 15, 256)"
+  },
+  "families": {
+    "digit_lcg": {
+      "ec": 1269,
+      "wif_cand": 639,
+      "streams": 9,
+      "hits": []
+    },
+    "digit_lfsr": {
+      "ec": 514,
+      "wif_cand": 501,
+      "streams": 4,
+      "hits": []
+    },
+    "digit_rowseed": {
+      "ec": 21,
+      "wif_cand": 96,
+      "streams": 2,
+      "hits": []
+    },
+    "missing_slot": {
+      "ec": 751,
+      "wif_cand": 181,
+      "streams": 32,
+      "hits": []
+    },
+    "mask_xor": {
+      "n_built": 1320,
+      "ec": 15001,
+      "wif_cand": 10272,
+      "streams": 330,
+      "hits": []
+    },
+    "rainbow_shallow": {
+      "ec": 28896,
+      "wif_cand": 162000,
+      "streams": 0,
+      "hits": []
+    }
+  },
+  "hit_tags": [],
+  "solution_exists": false,
+  "author_posts_since_dec8_note": "Repo already archives Dec 8\u201311 author posts (rainbow reply, privatekeys.pw, block 138725, Art, 21e6+1). HYP-011/012 user-ruled unrelated. No newer unfiled artifact in clues/sources.",
+  "verdict": "MISS"
+}
