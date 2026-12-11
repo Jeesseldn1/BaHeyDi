@@ -1120,3 +1120,9 @@ SIGFEDCAPNQXLHKJMBORZ, mask, token (HYP-010's X had none of these). Reverse look
 regenerate on hit. Orderings fwd+rev, hashes SHA256/dSHA256, depth 6.
 Result: 124 starts, 120 reverse walks, 14,892 unique EC, 1,112 WIF checksum checks (0 valid), 0 endpoint
 hits, 0 mask-window matches, **0 hits**. Self-test PASS. SOLUTION.txt untouched. Runtime 0.7s.
+
+## 2026-12-11 — HYP-035: HYP-020 legend as concrete procedures (+HYP-023 hash framing) — MISS
+Script `research/scripts/hyp020_legend_procedures.py`, log `research/legend_2026-12-11/hyp020_legend_procedures.json`.
+936 legend-forced procedures (base x read order incl. BSGS x select N/I drop/keep x transpose x Shanks case), 450 unique strings:
+0 occurrences of 9vw04/9v0w4 anywhere, 0 mask windows, 2,308 WIF windows (0 checksum-valid), 10,052 hash->EC keys (0 hits). SOLUTION.txt absent.
+Conclusion: face-value symbols + legend ops cannot produce the anchor; the cell->symbol map is the remaining unknown.

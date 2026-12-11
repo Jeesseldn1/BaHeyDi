@@ -195,6 +195,20 @@ Do not assign numeric confidence percentages.
 
 ---
 
+## HYP-035 — HYP-020 legend as concrete procedures (+ HYP-023 hash framing)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-035 |
+| **Status** | **tested / rejected** (`research/scripts/hyp020_legend_procedures.py`, log `research/legend_2026-12-11/hyp020_legend_procedures.json`) |
+| **Procedure family** | BASE {letters, digits, glyph-interleaved} x ORDER {row-major, column-major, BSGS baby-residue-first with m=ceil(sqrt 525)=23} x SELECT {none; drop N cells; keep only N cells; drop N+I cells; drop N letter glyph keep digit} (hint->hit, an->a, image->imagine drop/add N,I) x TRANSPOSE {none; literal ai->ia; brain->Brian shape = swap 3rd/4th in each aligned group of 5; swap every adjacent pair} x CASE {all upper; all lower; first-symbol upper (Shanks initial); row-initial upper; BSGS giant positions i%m==0 upper; inverse}. Applied in clue order select -> transpose -> case. No tuned parameters (m, group size 5, N/I fixed by the legend; row width by the grid). |
+| **Checks** | token 9vw04 / transposed 9v0w4 (case-insens, O==0): single, gap-25 dual, 36-mask windows (offsets 6 and 31); every 52-char (K/L start) / 51-char (5 start) Base58 window, digit 0 -> o, Base58Check + address; HYP-023: sha256 and dsha256 of whole string, each source-row segment, and lower/upper variants, as private key -> address. |
+| **Result** | **MISS.** 936 procedures (450 unique strings), 0 occurrences of 9vw04 or 9v0w4 in ANY output (not even one anchor, let alone dual), 0 mask windows, 2,308 WIF-shaped windows -> 0 checksum-valid, 10,052 unique hash->EC keys -> 0 address hits. Self-test PASS. SOLUTION.txt absent. |
+| **Interpretation** | Legend-forced select/transpose/recase on face-value symbols cannot even synthesise the anchor, so the missing piece is the cell->symbol map (how a letter+digit pair yields one WIF char), not selection, transposition or case on top of face values. Only near-pattern found: row 3 digits W=0,next=4 (prev=2, not 9) — chance-level. |
+| **Next action** | Do not re-run select/transpose/recase over face-value letter/digit streams. |
+
+---
+
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.
@@ -343,7 +357,7 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 | Field | Content |
 |---|---|
 | **ID** | HYP-020 |
-| **Status** | **open / HOLD** — highest-value interpretive lead; not a single cheap test yet |
+| **Status** | **tested / rejected as concrete legend-forced procedures (HYP-035, 2026-12-11)**; the underlying free parameters (cell→symbol map, case rule) remain unpinned |
 | **Evidence** | Author: "spelling wrong on purpose", "every word a clue", "look in the mirror" (Jan 4 2025), "baby step giant step … very important" (Jan 13 2025). Reply-scan synthesis `research/reply_section_scan_2026-12-11.md` §1. Independent solver readings: solver1998 (2126634828091240788), nossAAposta (2128151374563033433, 2100352…), Ramorin (1879319847479427179), Bprofesor0ocp (2106849017363619986). |
 | **Hypothesis** | Each deliberate author error demonstrates an operation to apply to the extracted stream: hint→hit / an→a = **delete/skip** ("Every Nth"); brain→**Brian** = **adjacent transposition**; **shanks**→Shanks = **case change** (the long-unsolved upper/lower rule). |
 | **Why not run** | The case rule and the exact transposition pair are free parameters; sweeping them now is numerology (NO-GO). Becomes a small enumerable test only once the base letter+digit selection is pinned (see HYP-021). |
@@ -517,3 +531,5 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 - 2026-12-11: AI-consult round 1 case rules (Claude R1 keyed/REST; both-AIs R2 colour; ChatGPT R3 half-sequence; R4 parity). Script `research/scripts/round1_case_rules.py`; report `research/ai_consult_2026-12-11/round1_case_rules.md`. Added HYP-024..027 — all tested/rejected (0 checksum-valid WIF, 0 address hits). ORDER decomposition holds; colour pure-fn-of-letter holds; pink hue mean≈296° but ±0.8 envelope false. SOLUTION.txt untouched.
 - 2026-12-11: Full reply-section scan (249 non-author posts, 52 handles, Dec 2024→Dec 2026). Report `research/reply_section_scan_2026-12-11.md`. Added HYP-020 (misspelling operation legend — skip/transpose/recase; "shanks"→Shanks as the case hint), HYP-021 (numbers carry key), HYP-022 (transposed anchor 9v0w4), HYP-023 (rainbow-table = hash, 0 in pre-image). All HOLD/NO-GO — no EC sweep run (each is interpretive or an already-rejected family; usage gated). Verified `9vw04`/`9v0w4` have 0 contiguous grid occurrences. SOLUTION.txt untouched.
 - 2026-12-11: AI-consult round 2b ChatGPT cell→symbol maps. Script `research/scripts/round2b_chatgpt_maps.py`; report `research/ai_consult_2026-12-11/round2b_chatgpt_maps.md`. Added HYP-029..033 — all rejected (C claim factually false: (−r) mod 26 is row start; omitted index = (25−r) mod 26). No exact 9vw04; m4/m5 VW excess trivial. SOLUTION.txt absent.
+
+- 2026-12-11: HYP-035 legend-forced procedures (HYP-020 concrete + HYP-023 hash framing): 936 procedures, 0 anchors, 0 WIF-valid, 0 address hits. SOLUTION.txt absent.

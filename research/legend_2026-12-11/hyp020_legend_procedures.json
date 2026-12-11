@@ -1,0 +1,100 @@
+{
+  "hyp": "HYP-020/023-legend",
+  "run_at": "2026-12-11T15:50:33+08:00",
+  "offline": true,
+  "self_test": {
+    "wif_window_detected": true,
+    "hash_negative_ok": true,
+    "hash_framing_detected": true,
+    "mask_detected": true,
+    "mask_negative_gap24": true,
+    "T2_brain_to_brian_shape": true,
+    "giant_m_for_525": true
+  },
+  "n_procedures": 936,
+  "n_unique_strings": 450,
+  "components": {
+    "orders": [
+      "RM",
+      "CM",
+      "BSGS"
+    ],
+    "selects": [
+      "X0_none",
+      "X1_drop_N_cells",
+      "X3_keep_only_N",
+      "X5_drop_N_and_I",
+      "X2_drop_N_letter_keep_digit"
+    ],
+    "bases": [
+      "SL",
+      "SD",
+      "SG"
+    ],
+    "transposes": [
+      "T0",
+      "T1",
+      "T2",
+      "T4"
+    ],
+    "cases": [
+      "K0_upper",
+      "K1_lower",
+      "K2_first_upper",
+      "K3_row_initial_upper",
+      "K4_giant_upper",
+      "K5_giant_lower"
+    ]
+  },
+  "totals": {
+    "tok_pos": 0,
+    "tok_dual25": 0,
+    "tok_mask36": 0,
+    "tok_exact_case": 0,
+    "tokT_pos": 0,
+    "tokT_dual25": 0,
+    "tokT_mask36": 0,
+    "wif_cand": 2308,
+    "wif_checksum_valid": 0,
+    "hash_keys": 55974
+  },
+  "ec_unique": 10052,
+  "hits": 0,
+  "solution_file_nonempty": false,
+  "seconds": 0.6,
+  "best_token_families": [
+    [
+      0,
+      "X5_drop_N_and_I|SL|RM"
+    ],
+    [
+      0,
+      "X5_drop_N_and_I|SL|CM"
+    ],
+    [
+      0,
+      "X5_drop_N_and_I|SL|BSGS"
+    ],
+    [
+      0,
+      "X5_drop_N_and_I|SG|RM"
+    ],
+    [
+      0,
+      "X5_drop_N_and_I|SG|CM"
+    ],
+    [
+      0,
+      "X5_drop_N_and_I|SG|BSGS"
+    ],
+    [
+      0,
+      "X5_drop_N_and_I|SD|RM"
+    ],
+    [
+      0,
+      "X5_drop_N_and_I|SD|CM"
+    ]
+  ],
+  "verdict": "MISS"
+}
