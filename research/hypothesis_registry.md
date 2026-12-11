@@ -238,6 +238,22 @@ Do not assign numeric confidence percentages.
 
 ---
 
+## HYP-038 — Digit-lattice generator model: read the exceptions / followers of the (1,+3)/(1,+4) copy rule
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-038 |
+| **Status** | **tested / rejected** as a key source; **confirms** the lattice signal is real (`research/scripts/hyp038_lattice_exceptions.py`, log `research/legend_2026-12-11/hyp038_lattice_exceptions.json`) |
+| **Model** | digit(r,c) = (digit(r-1, c-off) + s) mod 10, off in {3,4}, no wrap (predictable = r>=1, c>=off). Follower = matches; exception = predictable but differs. Best shift s* maximises followers. |
+| **Rule fit vs null** | off=3: best s* = 0, 94/440 followers (21.36%); off=4: s* = 0, 88/420 (20.95%). Shift 0 is optimal (the copy is exact, not shifted). Null (200 digit-shuffles): follower mean ~42, max 59-68, p95 ~53-54; **0 of 200 shuffles reach the real follower count** (frac >= real = 0.0). So the (1,+3)/(1,+4) exact-copy structure is statistically real, not multiple-testing luck. |
+| **Exceptions / followers read** | Both the exception set (332-346 cells) and the follower set (88-94 cells) read row-major and column-major, face-value (letter+digit) and digit-only; checked vs mask, Base58Check WIF, address, and sha256/dsha as key. **0 tokens, 0 mask windows, 0 checksum-valid WIF (66/57 WIF-shaped windows), 0 address hits.** |
+| **Shape** | Exceptions are dense (mean nearest-neighbour 1.0) — no sparse plant. Followers: mean NN ~1.16, row_std ~3.5, col_std ~2.2 — no obvious glyph/shape, no clustering beyond the lattice geometry itself. |
+| **Result** | **MISS** for key recovery. The lattice signal is confirmed significant but neither the rule-followers nor the rule-breakers, as read here, encode the WIF, the mask, or the key. SOLUTION.txt absent. |
+| **Interpretation** | The ~21% exact-copy at (1,+3)/(1,+4) is almost certainly a side effect of how the digit field was generated (it is far above chance and unreachable by shuffles), but the payload is not simply the matching or non-matching cells in reading order. If it matters, the information is in how the generator was seeded, not in a direct read of the two cell classes. |
+| **Next action** | Do not re-read exception/follower cell classes in more orders. Any further lattice work should model the generator's seed/state, and only with a new author artifact that defines the digit source. |
+
+---
+
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.
@@ -566,3 +582,5 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 - 2026-12-11: HYP-036 constraint solve of cell->symbol f (855 f, 10 read orders, Claude BSGS-combine maps, multi-pair 2/3->1): 0 survivors, partials at null level, 0 WIF-valid, 0 address hits. SOLUTION.txt absent.
 
 - 2026-12-11: HYP-037 compaction/stride (864 legend/seam streams, face value): 0 anchors, partials at null level, 0 survivors. SOLUTION.txt absent.
+
+- 2026-12-11: HYP-038 digit-lattice exceptions/followers (off 3/4, shift 0, 200-shuffle null): lattice signal confirmed (94/88 followers vs null ~42, 0/200 reach real) but 0 tokens/mask/WIF/address from reading either class. SOLUTION.txt absent.

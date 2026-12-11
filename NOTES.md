@@ -1136,3 +1136,9 @@ Multi-pair 2/3->1: 0 survivors. Full read: 0 token, 0 mask, 0 checksum-valid WIF
 ## 2026-12-11 — HYP-037: compaction / row-stride test — MISS
 `research/scripts/hyp037_compaction_stride.py`, log `research/legend_2026-12-11/hyp037_compaction_stride.json`.
 864 compacted face-value streams (delete N/I/first-cell/last-cell classes per glyph kind, placeholder at the missing end-of-row slot => stride 22-26): 0 token occurrences, 0 dual-25, 0 survivors; partial scores equal shuffled-grid null. SOLUTION.txt absent.
+
+## 2026-12-11 — HYP-038: digit-lattice generator model (exceptions vs followers) — MISS (signal confirmed)
+`research/scripts/hyp038_lattice_exceptions.py`, log `research/legend_2026-12-11/hyp038_lattice_exceptions.json`.
+Model digit(r,c)=(digit(r-1,c-off)+s)%10, off 3/4. Best shift = 0; followers 94/440 (off3) & 88/420 (off4) = 21% = A3 rates.
+Null (200 digit-shuffles): follower mean ~42, max ~59-68; 0/200 reach the real count -> structure is real & significant.
+Read exceptions (332-346) and followers (88-94) row-major+col-major, face-value & digit-only, vs mask/WIF/address/hash: 0 tokens, 0 mask, 0 valid WIF, 0 hits. Exceptions dense (NN 1.0), no plant shape. SOLUTION.txt absent.

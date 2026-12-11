@@ -1,0 +1,180 @@
+{
+  "hyp": "HYP-038",
+  "run_at": "2026-12-11T16:08:31+08:00",
+  "offline": true,
+  "self_test": {
+    "wif_detect": true,
+    "hash_detect": true,
+    "mask_detect": true,
+    "rate3_near_0.214": true,
+    "rate4_near_0.21": true
+  },
+  "rules": {
+    "off3_s0_best": {
+      "offset": 3,
+      "shift": 0,
+      "n_predictable": 440,
+      "followers": 94,
+      "exceptions": 346,
+      "follow_rate": 0.2136,
+      "null_followers_mean": 42.715,
+      "null_followers_max": 59,
+      "null_followers_p95": 54.0,
+      "frac_null_follow>=real": 0.0,
+      "exc_cluster": {
+        "n": 346,
+        "mean_nn": 1.0,
+        "row_std": 4.403667817789292,
+        "col_std": 5.460256404235977
+      },
+      "follow_cluster": {
+        "n": 94,
+        "mean_nn": 1.1595744680851063,
+        "row_std": 2.6116779430099215,
+        "col_std": 2.371160053644629
+      }
+    },
+    "off3_s0": {
+      "offset": 3,
+      "shift": 0,
+      "n_predictable": 440,
+      "followers": 94,
+      "exceptions": 346,
+      "follow_rate": 0.2136,
+      "null_followers_mean": 43.68,
+      "null_followers_max": 68,
+      "null_followers_p95": 53.04999999999998,
+      "frac_null_follow>=real": 0.0,
+      "exc_cluster": {
+        "n": 346,
+        "mean_nn": 1.0,
+        "row_std": 4.403667817789292,
+        "col_std": 5.460256404235977
+      },
+      "follow_cluster": {
+        "n": 94,
+        "mean_nn": 1.1595744680851063,
+        "row_std": 2.6116779430099215,
+        "col_std": 2.371160053644629
+      }
+    },
+    "off4_s0_best": {
+      "offset": 4,
+      "shift": 0,
+      "n_predictable": 420,
+      "followers": 88,
+      "exceptions": 332,
+      "follow_rate": 0.2095,
+      "null_followers_mean": 41.83,
+      "null_followers_max": 59,
+      "null_followers_p95": 53.0,
+      "frac_null_follow>=real": 0.0,
+      "exc_cluster": {
+        "n": 332,
+        "mean_nn": 1.0,
+        "row_std": 4.856209060564558,
+        "col_std": 6.003465665763402
+      },
+      "follow_cluster": {
+        "n": 88,
+        "mean_nn": 1.1590909090909092,
+        "row_std": 3.458860913778072,
+        "col_std": 2.193080025899648
+      }
+    },
+    "off4_s0": {
+      "offset": 4,
+      "shift": 0,
+      "n_predictable": 420,
+      "followers": 88,
+      "exceptions": 332,
+      "follow_rate": 0.2095,
+      "null_followers_mean": 42.11,
+      "null_followers_max": 66,
+      "null_followers_p95": 53.0,
+      "frac_null_follow>=real": 0.0,
+      "exc_cluster": {
+        "n": 332,
+        "mean_nn": 1.0,
+        "row_std": 4.856209060564558,
+        "col_std": 6.003465665763402
+      },
+      "follow_cluster": {
+        "n": 88,
+        "mean_nn": 1.1590909090909092,
+        "row_std": 3.458860913778072,
+        "col_std": 2.193080025899648
+      }
+    }
+  },
+  "reads": {
+    "off3_s0_best": {
+      "exc_len": 346,
+      "exc_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 66,
+        "wif_valid": 0
+      },
+      "fol_len": 94,
+      "fol_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 11,
+        "wif_valid": 0
+      }
+    },
+    "off3_s0": {
+      "exc_len": 346,
+      "exc_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 66,
+        "wif_valid": 0
+      },
+      "fol_len": 94,
+      "fol_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 11,
+        "wif_valid": 0
+      }
+    },
+    "off4_s0_best": {
+      "exc_len": 332,
+      "exc_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 57,
+        "wif_valid": 0
+      },
+      "fol_len": 88,
+      "fol_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 13,
+        "wif_valid": 0
+      }
+    },
+    "off4_s0": {
+      "exc_len": 332,
+      "exc_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 57,
+        "wif_valid": 0
+      },
+      "fol_len": 88,
+      "fol_read": {
+        "tok": 0,
+        "mask36": 0,
+        "wif_cand": 13,
+        "wif_valid": 0
+      }
+    }
+  },
+  "solution_file_nonempty": false,
+  "n_null": 200,
+  "seconds": 0.1,
+  "verdict": "MISS"
+}
