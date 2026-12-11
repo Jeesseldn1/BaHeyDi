@@ -985,3 +985,8 @@ Checked: each family gives 6 distinct column outputs, and the 5 families are pai
 - Item 34 (forward shallow rainbow, depth 1–6, distinct per-column R_i) already TESTED empty (commit 5adfbe7).
 - Reverse rainbow-table lookup (start from target hash → check stored chain endpoints → regenerate chain for preimage) is the angle to LOG as UNTESTED. Needs a defined plaintext space and endpoint table; archive does not specify either.
 - User instruction: do NOT run yet. When Grok Expert delivers new findings/leads, log them together with this reverse-lookup angle as untested candidates — execute only when explicitly asked.
+
+## 2026-12-11 — Logged UNTESTED research leads to research/ (no runs)
+- Added research/geometric_lag_relation.svg: schematic of digit-stream lags 28/29 → (r+1,c+3)/(r+1,c+4) in the 25-pair-wide row-major index (i=25r+c; i+28, i+29). Matches the 2D autocorr peaks (dr=1,dc=+3)=0.214 / (dr=1,dc=+4)=0.210 already in NOTES.
+- Added research/BaHeyDi_research_findings_and_clue_map.md (STATUS: untested hypotheses only). Geometric lag section + autocorr support filled from NOTES; the "8 leads", "6 Kryo observations", and "clue-to-mechanism map" sections are left as PENDING placeholders because the exact 2026-12-09 note text is not held verbatim — to be pasted by the user, not reconstructed.
+- No tests run, no candidates generated.
