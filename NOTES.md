@@ -1095,3 +1095,9 @@ Overlooked / under-logged (now in `clues/sources/`):
 - Solver-reply follow-up to the author timeline audit. Source: `clues/sources/solver1998-2026-11-27-bingo-thread.md`; addendum: `research/solver1998_bingo_thread_2026-12-11.md`; jump-sequence photo: `clues/newclue/audit_2026-12-11/solver1998-jump-sequence-HYJNsc0acAArUZh.jpg`.
 - AUTHOR-CONFIRMED: BINGO (2126384850781475133) replies to solver1998's zero/lowercase question (2126348631272018331). SOLVER-ONLY: the "3 missing n → 3 types of jumps" post (2126634828091240788) came ~16.5 h *after* the BINGO as a reply to it; reply_count 0, author never answered. Author never replied to solver1998 anywhere else (`from:GemfinderOfX to:solver1998` = BINGO only).
 - Missing-n count (3) matches the Jan 13 2025 text, but no author-stated stride values exist. **HYP-019: NO-GO** (inventing three jumps = speculative numerology). Stall unchanged.
+
+## Reply-section scan 2026-12-11 (solver theories + intentional mistakes)
+- Full scan of 249 non-author replies (52 handles, Dec 2024→Dec 2026): `research/reply_section_scan_2026-12-11.md`; raw JSON in `research/reply_scan_2026-12-11/`.
+- No new author-confirmed mechanism. Added HYP-020..023 (all HOLD/NO-GO) to `research/hypothesis_registry.md`.
+- Key synthesis: author's deliberate misspellings may be an OPERATION LEGEND — hint→hit=skip, brain→Brian=transposition, **shanks→Shanks = the long-missing CASE hint** (HYP-020). Multi-solver consensus "the numbers are the real key, letters are scaffold" (HYP-021). Rainbow-table = hash with the literal 0 in the pre-image plaintext, not the final WIF (HYP-023).
+- "Very close" lead = Ramorin (Jan 2025): transposed token 9V0W4 + 8-hex-twice (already 0 hits). Community negatives (kaban4s 6-tweet set, WiyahMar 30B brute, sajowl) reproduce our tested spaces — a raw contiguous-substring WIF read is almost certainly wrong.

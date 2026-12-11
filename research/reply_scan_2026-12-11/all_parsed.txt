@@ -1,0 +1,606 @@
+== relevancy_p1.json count=22 next=b26v89c19zqg8o3juzoyakc7ees9lipaxgq12vloibvct
+[2128165026955722817] @vladimirenev77 2026-12-02T16:30 rc=0 replied_to:2125092863038124541
+   @GemfinderOfX Two quick questions (no hints needed): 1) Is the picture the complete sequence — nothing cut off above or below? 2) Was the wallet key made by a normal wallet app, or did you build it yourself from a phrase or sequence?
+[2128151374563033433] @nossAAposta 2026-12-02T15:36 rc=0 replied_to:2126002184924065920
+   @MihailVarich @GemfinderOfX Could it be one of these? Before, I thought it was 0 (zero), and there's also hit &gt; hi[n]t, [s]hanks &gt; Shanks, a[n] imag[in]e, or a[n] imag[]e, Brian &gt; brain, [B]rian.
+[2128002109656449318] @nossAAposta 2026-12-02T05:43 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX There is much more information here than there actually appears to be.
+[2127999140969795616] @nossAAposta 2026-12-02T05:31 rc=0 replied_to:1969858019833098366
+   @DeusRAonX (correct hidden column) SIGFEDCAPNQXLHKJMBORZYWVUT
+[2130691050633298237] @openvalley112 2026-12-09T15:48 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 One yes/no, nothing else: is the 0 in `9vw04` meant to stay as a literal zero, or does it stand for something else?  base58 has no zero, so it can't be literal inside a WIF — but you said it appears as is, then that it's technically not correct. That one character is what
+[2130526762870161866] @IcetroutC 2026-12-09T04:55 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX YOU SNEAKY DOG YOU. I THINK IVE FOUND SOMETHING.
+[2130472345345396800] @ByteBoss_ 2026-12-09T01:19 rc=0 replied_to:2130472246489620948
+   @GemfinderOfX I've been here day and night for months, trying to piece everything together and digging through every single clue, but I still haven't found anything promising so far 😢
+[2130472246489620948] @ByteBoss_ 2026-12-09T01:19 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX Give us one more good tip as a Christmas present so we can spend Christmas and New Year's scratching our heads trying to figure it out, please! 😅
+[2130471494014886339] @MrPopTom 2026-12-09T01:16 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX On 9vw04: the address never spent, so the public key isn't exposed. How can "baby step giant step" apply? Is BSGS literal here, or just a hint about structure? 🙏
+[2130012442776211624] @nossAAposta 2026-12-07T18:51 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Hello! I'm back here restarting my analysis on the puzzle. At the moment, I've set the rainbow part aside and I'm focused on investigating the second-to-last or the final step. Would you happen to have any other new hint about this final stretch that doesn't involve the rainbow?
+[2129934037976514953] @Barbara94386867 2026-12-07T13:40 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Today, this prize is worth 950 dollars. Two years for this is humiliating. Intentional errors, hints that were deleted, a profile that keeps changing its name—it’s all just a distraction. @GemfinderOfX
+[2129930560126493123] @Barbara94386867 2026-12-07T13:26 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Sorry, but with each passing day, this looks more and more like a farce.
+[2129809890101338292] @deadbuglabz 2026-12-07T05:27 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Hi, working on your 9vw04 puzzle. Verified the 525-digit grid and WIF frame, ran BSGS, no match. Am I on the right track with the grid-to-WIF mapping, or is the 36-char mask a range plus offset? Any hint appreciated. https://t.co/Ak36s54rxW
+[2129506866669728118] @solver1998 2026-12-06T09:22 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX New usefull hint please, another privater key char or something aboit lower and upper case.
+[2129401421489672247] @ByteBoss_ 2026-12-06T02:23 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 @GemfinderOfX 9vw04, once the right characters are selected from the grid, is the key read directly (base58→WIF), or do the selected numbers pass through an operation (sum/mod/hash) first? Just which one, not the answer.
+[2129374038657253800] @nossAAposta 2026-12-06T00:35 rc=0 replied_to:2125092863038124541
+   @GemfinderOfX Hey! Does the # symbol point to a hash (MD5, SHA-256, or RIPEMD-160) we need to find to solve this, and is the rainbow some kind of trampoline / bounce? 👀
+[2129372182044127441] @nossAAposta 2026-12-06T00:27 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Come on, guys! Stay strong, don't give up! Let's put our minds to work and solve this puzzle! 🔥
+[2129263454108471505] @solver1998 2026-12-05T17:15 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX  please release 4-5 first private key, we need to know if we run in the right track "9vw04" And rainbows isnt enough.
+[2129254656622973339] @SEAStudios_JYK 2026-12-05T16:40 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX The relevant mirror-diagonal relationship is: \[ (r_k,c_k)=(r_0+k,(c_0-k)\bmod W) \] where \(W\) is the tableau width. https://t.co/iozAXNxxgc
+[2129171966720696444] @nossAAposta 2026-12-05T11:12 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX Another weekend is here! Time to get back and lock in on the puzzle. Let’s do this!
+[2129039527608201710] @ByteBoss_ 2026-12-05T02:25 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX 9vw04, once the right characters are selected from the grid, is the key read directly (base58→WIF), or do the selected numbers pass through an operation (sum/mod/hash) first? Just which one, not the answer.
+[2128912333950910589] @MartinGregoryLD 2026-12-04T18:00 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX hint brother hint
+== relevancy_p2.json count=25 next=b26v89c19zqg8o3juzoyakb076vnbuspwrqttmbak9v25
+[2127997687706345625] @nossAAposta 2026-12-02T05:25 rc=0 replied_to:1986778793185247484
+   @BENSONMUNYIRI0 WIF format is mixed (alphanumeric and case-sensitive).
+[2127996800410034494] @nossAAposta 2026-12-02T05:22 rc=0 replied_to:1876996980510970168
+   @alopsantos Everyone's still working to solve it. I've been at it for a long time and I'm willing to keep going for as long as it takes—I'm only stopping when I solve it or someone else does. There's no time limit on the challenge anyway.
+[2127995963319234573] @nossAAposta 2026-12-02T05:19 rc=0 replied_to:1877008078366818491
+   @Aureli0Sant0s @alopsantos That's just how it goes; with puzzles, it's all part of the game.
+[2127994943213797881] @nossAAposta 2026-12-02T05:15 rc=0 replied_to:1886830544400327018
+   @ImZurGG two
+[2127993479070674968] @nossAAposta 2026-12-02T05:09 rc=0 replied_to:1877378647050338548
+   @GemfinderOfX @Iwant1BTC Not literally?
+[2127992559137951851] @nossAAposta 2026-12-02T05:05 rc=0 replied_to:2125085938686837111
+   @solver1998 @GemfinderOfX Way longer than that — I alone have been at it for 5 years.
+[2127992219483447328] @nossAAposta 2026-12-02T05:04 rc=0 replied_to:1876208772303163870
+   @karljonson80084 In theory, anything is possible; it's the hints that help rule out dozens of possibilities and lead us to the solution.
+[2127991838237655547] @nossAAposta 2026-12-02T05:02 rc=0 replied_to:2125988367448100905
+   @DarioEOV @GemfinderOfX I've been trying to solve this challenge for 5 years now.
+[2127991503515681126] @nossAAposta 2026-12-02T05:01 rc=0 replied_to:1887242174070464803
+   @SoftBooth Maybe it's just an example though."
+[2127990206255026298] @nossAAposta 2026-12-02T04:56 rc=0 replied_to:2102779336789250453
+   @Sayedevv @GemfinderOfX It would be really interesting if the creator revealed the limits here. https://t.co/HYOWvYV3XM
+[2127988181408919662] @nossAAposta 2026-12-02T04:48 rc=0 replied_to:2113914502882246948
+   @kaban4s @GemfinderOfX I've tried almost all of that too; out of those, Atbash is the only one I haven't tried yet.
+[2127987536987554283] @catbasAL 2026-12-02T04:45 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Could you give us one more meaningful hint without revealing the solution? Does the rainbow hint tell us WHAT to look for, or HOW to transform the information? And should we understand Shanks' hint before applying the rainbow hint, or the other way around?
+[2127986718364062176] @nossAAposta 2026-12-02T04:42 rc=0 replied_to:2098227575441031404
+   @bitpay01br @GemfinderOfX You don't need the quantum computer, look: Ayrton Senna defeated Ferrari with a McLaren.
+[2127984391653896654] @nossAAposta 2026-12-02T04:33 rc=0 replied_to:2002918615759413550
+   @tiramasupan GPT can't solve it without the right prompt; you have to understand the rainbow logic first.
+[2127983776789918075] @nossAAposta 2026-12-02T04:30 rc=0 replied_to:2113914583161225400
+   @kaban4s @GemfinderOfX 1) Grid. 2) It is still a mystery. 3) It is still a mystery.
+[2127982634831667300] @nossAAposta 2026-12-02T04:26 rc=0 replied_to:1966252214063882365
+   @chaviano_reyes I did that too.
+[2127981466659197314] @nossAAposta 2026-12-02T04:21 rc=0 replied_to:2103404194921345390
+   @solver1998 @GemfinderOfX https://t.co/oD0k8walX6
+[2127980537726054728] @nossAAposta 2026-12-02T04:17 rc=0 replied_to:2033120950716350529
+   @WiyahMar13946 @GemfinderOfX Maybe there's still a lot of information just meant to distract us: colors, alphabet, numbers, rows, columns, diagonals, skips, math, and there could even be inversion and geometry involved. Let's hope the creator rules out a few more things with new clues.
+[2127978151468777627] @nossAAposta 2026-12-02T04:08 rc=0 replied_to:2033120950716350529
+   @WiyahMar13946 @GemfinderOfX I've tried all of that too.
+[2127977034450456945] @nossAAposta 2026-12-02T04:03 rc=0 replied_to:2119659053286834196
+   @solver1998 @GemfinderOfX Through the rainbow route, I still haven't been able to figure out the uppercase and lowercase logic, but it definitely exists at some point.
+[2127972811872297061] @nossAAposta 2026-12-02T03:47 rc=0 replied_to:1885074990116078028
+   @MaykWazalsky I don't think that's it yet.
+[2127972267175133261] @nossAAposta 2026-12-02T03:44 rc=0 replied_to:1930694306073055578
+   @Hunter140086 I've already been trying to solve the challenge for 5 years.
+[2127971296869073383] @nossAAposta 2026-12-02T03:41 rc=0 replied_to:1981010275013894465
+   @AlessioCecche For the sixth time.
+[2127959996755554787] @nossAAposta 2026-12-02T02:56 rc=0 replied_to:2103839871404249555
+   @solver1998 @GemfinderOfX It's not a scam; the challenge just follows a logic we haven't figured out yet.
+[2127958272703640022] @nossAAposta 2026-12-02T02:49 rc=0 replied_to:2113915040512319954
+   @kaban4s @GemfinderOfX 9vw04 with 0 (zero).
+== recency_p1.json count=23 next=b26v89c19zqg8o3juzoyploozavmm4cskrwkcgf7mqmpp
+[2130691050633298237] @openvalley112 2026-12-09T15:48 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 One yes/no, nothing else: is the 0 in `9vw04` meant to stay as a literal zero, or does it stand for something else?  base58 has no zero, so it can't be literal inside a WIF — but you said it appears as is, then that it's technically not correct. That one character is what
+[2130526762870161866] @IcetroutC 2026-12-09T04:55 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX YOU SNEAKY DOG YOU. I THINK IVE FOUND SOMETHING.
+[2130472345345396800] @ByteBoss_ 2026-12-09T01:19 rc=0 replied_to:2130472246489620948
+   @GemfinderOfX I've been here day and night for months, trying to piece everything together and digging through every single clue, but I still haven't found anything promising so far 😢
+[2130472246489620948] @ByteBoss_ 2026-12-09T01:19 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX Give us one more good tip as a Christmas present so we can spend Christmas and New Year's scratching our heads trying to figure it out, please! 😅
+[2130471494014886339] @MrPopTom 2026-12-09T01:16 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX On 9vw04: the address never spent, so the public key isn't exposed. How can "baby step giant step" apply? Is BSGS literal here, or just a hint about structure? 🙏
+[2130012442776211624] @nossAAposta 2026-12-07T18:51 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Hello! I'm back here restarting my analysis on the puzzle. At the moment, I've set the rainbow part aside and I'm focused on investigating the second-to-last or the final step. Would you happen to have any other new hint about this final stretch that doesn't involve the rainbow?
+[2129934037976514953] @Barbara94386867 2026-12-07T13:40 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Today, this prize is worth 950 dollars. Two years for this is humiliating. Intentional errors, hints that were deleted, a profile that keeps changing its name—it’s all just a distraction. @GemfinderOfX
+[2129930560126493123] @Barbara94386867 2026-12-07T13:26 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Sorry, but with each passing day, this looks more and more like a farce.
+[2129809890101338292] @deadbuglabz 2026-12-07T05:27 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Hi, working on your 9vw04 puzzle. Verified the 525-digit grid and WIF frame, ran BSGS, no match. Am I on the right track with the grid-to-WIF mapping, or is the 36-char mask a range plus offset? Any hint appreciated. https://t.co/Ak36s54rxW
+[2129506866669728118] @solver1998 2026-12-06T09:22 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX New usefull hint please, another privater key char or something aboit lower and upper case.
+[2129401421489672247] @ByteBoss_ 2026-12-06T02:23 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 @GemfinderOfX 9vw04, once the right characters are selected from the grid, is the key read directly (base58→WIF), or do the selected numbers pass through an operation (sum/mod/hash) first? Just which one, not the answer.
+[2129374038657253800] @nossAAposta 2026-12-06T00:35 rc=0 replied_to:2125092863038124541
+   @GemfinderOfX Hey! Does the # symbol point to a hash (MD5, SHA-256, or RIPEMD-160) we need to find to solve this, and is the rainbow some kind of trampoline / bounce? 👀
+[2129372182044127441] @nossAAposta 2026-12-06T00:27 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Come on, guys! Stay strong, don't give up! Let's put our minds to work and solve this puzzle! 🔥
+[2129263454108471505] @solver1998 2026-12-05T17:15 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX  please release 4-5 first private key, we need to know if we run in the right track "9vw04" And rainbows isnt enough.
+[2129254656622973339] @SEAStudios_JYK 2026-12-05T16:40 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX The relevant mirror-diagonal relationship is: \[ (r_k,c_k)=(r_0+k,(c_0-k)\bmod W) \] where \(W\) is the tableau width. https://t.co/iozAXNxxgc
+[2129171966720696444] @nossAAposta 2026-12-05T11:12 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX Another weekend is here! Time to get back and lock in on the puzzle. Let’s do this!
+[2129039527608201710] @ByteBoss_ 2026-12-05T02:25 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX 9vw04, once the right characters are selected from the grid, is the key read directly (base58→WIF), or do the selected numbers pass through an operation (sum/mod/hash) first? Just which one, not the answer.
+[2128912333950910589] @MartinGregoryLD 2026-12-04T18:00 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX hint brother hint
+[2128895412698505537] @SEAStudios_JYK 2026-12-04T16:53 rc=0 replied_to:2125092863038124541
+   @GemfinderOfX @GemfinderOfX  Gee, I wonder what this could mean. This may help some people... https://t.co/z7wMIifxoZ
+[2128844092998123608] @Barbara94386867 2026-12-04T13:29 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX If you are reading this, my dear friend, pass it on to someone else—put an end to everyone’s suffering.
+[2128843547399106841] @Barbara94386867 2026-12-04T13:27 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX I’m exhausted; even the clues are like a puzzle. First, you have to decipher the clues, and with each one, things just get even more confusing.
+[2128799062334022126] @Barbara94386867 2026-12-04T10:30 rc=0 replied_to:2128508872700969415
+   @GemfinderOfX Only the brain can solve this—it’s impossible. How am I supposed to calculate a hash or a WIF key mentally?
+[2128798424975688038] @Barbara94386867 2026-12-04T10:27 rc=0 replied_to:2128508872700969415
+   @GemfinderOfX A puzzle that requires adding or modifying information in order to be solved becomes very difficult, as no one likes having data altered.
+== recency_p2.json count=24 next=b26v89c19zqg8o3juzoyakblqikqqdtaz9g4wnqrzstq5
+[2128165026955722817] @vladimirenev77 2026-12-02T16:30 rc=0 replied_to:2125092863038124541
+   @GemfinderOfX Two quick questions (no hints needed): 1) Is the picture the complete sequence — nothing cut off above or below? 2) Was the wallet key made by a normal wallet app, or did you build it yourself from a phrase or sequence?
+[2128151374563033433] @nossAAposta 2026-12-02T15:36 rc=0 replied_to:2126002184924065920
+   @MihailVarich @GemfinderOfX Could it be one of these? Before, I thought it was 0 (zero), and there's also hit &gt; hi[n]t, [s]hanks &gt; Shanks, a[n] imag[in]e, or a[n] imag[]e, Brian &gt; brain, [B]rian.
+[2128002109656449318] @nossAAposta 2026-12-02T05:43 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX There is much more information here than there actually appears to be.
+[2127999140969795616] @nossAAposta 2026-12-02T05:31 rc=0 replied_to:1969858019833098366
+   @DeusRAonX (correct hidden column) SIGFEDCAPNQXLHKJMBORZYWVUT
+[2127997687706345625] @nossAAposta 2026-12-02T05:25 rc=0 replied_to:1986778793185247484
+   @BENSONMUNYIRI0 WIF format is mixed (alphanumeric and case-sensitive).
+[2127996800410034494] @nossAAposta 2026-12-02T05:22 rc=0 replied_to:1876996980510970168
+   @alopsantos Everyone's still working to solve it. I've been at it for a long time and I'm willing to keep going for as long as it takes—I'm only stopping when I solve it or someone else does. There's no time limit on the challenge anyway.
+[2127995963319234573] @nossAAposta 2026-12-02T05:19 rc=0 replied_to:1877008078366818491
+   @Aureli0Sant0s @alopsantos That's just how it goes; with puzzles, it's all part of the game.
+[2127994943213797881] @nossAAposta 2026-12-02T05:15 rc=0 replied_to:1886830544400327018
+   @ImZurGG two
+[2127993479070674968] @nossAAposta 2026-12-02T05:09 rc=0 replied_to:1877378647050338548
+   @GemfinderOfX @Iwant1BTC Not literally?
+[2127992559137951851] @nossAAposta 2026-12-02T05:05 rc=0 replied_to:2125085938686837111
+   @solver1998 @GemfinderOfX Way longer than that — I alone have been at it for 5 years.
+[2127992219483447328] @nossAAposta 2026-12-02T05:04 rc=0 replied_to:1876208772303163870
+   @karljonson80084 In theory, anything is possible; it's the hints that help rule out dozens of possibilities and lead us to the solution.
+[2127991838237655547] @nossAAposta 2026-12-02T05:02 rc=0 replied_to:2125988367448100905
+   @DarioEOV @GemfinderOfX I've been trying to solve this challenge for 5 years now.
+[2127991503515681126] @nossAAposta 2026-12-02T05:01 rc=0 replied_to:1887242174070464803
+   @SoftBooth Maybe it's just an example though."
+[2127990206255026298] @nossAAposta 2026-12-02T04:56 rc=0 replied_to:2102779336789250453
+   @Sayedevv @GemfinderOfX It would be really interesting if the creator revealed the limits here. https://t.co/HYOWvYV3XM
+[2127988181408919662] @nossAAposta 2026-12-02T04:48 rc=0 replied_to:2113914502882246948
+   @kaban4s @GemfinderOfX I've tried almost all of that too; out of those, Atbash is the only one I haven't tried yet.
+[2127987536987554283] @catbasAL 2026-12-02T04:45 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Could you give us one more meaningful hint without revealing the solution? Does the rainbow hint tell us WHAT to look for, or HOW to transform the information? And should we understand Shanks' hint before applying the rainbow hint, or the other way around?
+[2127986718364062176] @nossAAposta 2026-12-02T04:42 rc=0 replied_to:2098227575441031404
+   @bitpay01br @GemfinderOfX You don't need the quantum computer, look: Ayrton Senna defeated Ferrari with a McLaren.
+[2127984391653896654] @nossAAposta 2026-12-02T04:33 rc=0 replied_to:2002918615759413550
+   @tiramasupan GPT can't solve it without the right prompt; you have to understand the rainbow logic first.
+[2127983776789918075] @nossAAposta 2026-12-02T04:30 rc=0 replied_to:2113914583161225400
+   @kaban4s @GemfinderOfX 1) Grid. 2) It is still a mystery. 3) It is still a mystery.
+[2127982634831667300] @nossAAposta 2026-12-02T04:26 rc=0 replied_to:1966252214063882365
+   @chaviano_reyes I did that too.
+[2127981466659197314] @nossAAposta 2026-12-02T04:21 rc=0 replied_to:2103404194921345390
+   @solver1998 @GemfinderOfX https://t.co/oD0k8walX6
+[2127980537726054728] @nossAAposta 2026-12-02T04:17 rc=0 replied_to:2033120950716350529
+   @WiyahMar13946 @GemfinderOfX Maybe there's still a lot of information just meant to distract us: colors, alphabet, numbers, rows, columns, diagonals, skips, math, and there could even be inversion and geometry involved. Let's hope the creator rules out a few more things with new clues.
+[2127978151468777627] @nossAAposta 2026-12-02T04:08 rc=0 replied_to:2033120950716350529
+   @WiyahMar13946 @GemfinderOfX I've tried all of that too.
+[2127977034450456945] @nossAAposta 2026-12-02T04:03 rc=0 replied_to:2119659053286834196
+   @solver1998 @GemfinderOfX Through the rainbow route, I still haven't been able to figure out the uppercase and lowercase logic, but it definitely exists at some point.
+== recency_p3.json count=23 next=b26v89c19zqg8o3juzoxvckxi2za1wnigfyvbk996l8jh
+[2127972811872297061] @nossAAposta 2026-12-02T03:47 rc=0 replied_to:1885074990116078028
+   @MaykWazalsky I don't think that's it yet.
+[2127972267175133261] @nossAAposta 2026-12-02T03:44 rc=0 replied_to:1930694306073055578
+   @Hunter140086 I've already been trying to solve the challenge for 5 years.
+[2127971296869073383] @nossAAposta 2026-12-02T03:41 rc=0 replied_to:1981010275013894465
+   @AlessioCecche For the sixth time.
+[2127959996755554787] @nossAAposta 2026-12-02T02:56 rc=0 replied_to:2103839871404249555
+   @solver1998 @GemfinderOfX It's not a scam; the challenge just follows a logic we haven't figured out yet.
+[2127958272703640022] @nossAAposta 2026-12-02T02:49 rc=0 replied_to:2113915040512319954
+   @kaban4s @GemfinderOfX 9vw04 with 0 (zero).
+[2127957431741465022] @nossAAposta 2026-12-02T02:46 rc=0 replied_to:2012885920219844753
+   @Roshan21rk At the beginning, it is not "5".
+[2127948317636334031] @nossAAposta 2026-12-02T02:09 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 AI and the computer just seem to get in my way, so I moved the puzzle onto paper and I'm sitting here scribbling away. 12345 B 2 5 ? B 4 6 ? W 0 ? W 1 ? W 2 ? D 0 ? D 1 K132157L K1000101L
+[2127939541923484118] @solver1998 2026-12-02T01:34 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @GemfinderOfX How long do you expect this challenge to take to be completed?
+[2127930166294741476] @nossAAposta 2026-12-02T00:57 rc=0 replied_to:2027938957112279215
+   @GemfinderOfX @canvitis magic never goes
+[2127926558925160889] @nossAAposta 2026-12-02T00:43 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX Hi! I might not know the logic yet or see the path forward, but if I try 1,000 times, I'll eventually make progress and find the solution. Beyond the final prize, the entire learning process makes every hour invested worth it. I don't expect easy—just persistence to beat this! 🧠
+[2127741594698694934] @sajowl 2026-12-01T12:28 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Could you give us one tiny nudge on what we’re overlooking between the rainbow # table and deriving the final WIF?
+[2127741569562210644] @sajowl 2026-12-01T12:28 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX 9vw04 isn't meant to be taken at face value in Base58—we tested linear/2D/mirror skips, rainbow spectrum sorting, modular pair-to-Base58/hex mappings, and SHA-256 chains against the public key, yet still hit a wall.
+[2127684556958630283] @solver1998 2026-12-01T08:41 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX The point of this challenge is to find 2x of 9vw04 in the sequence, then brute force the upper and lower case letters, and also determine the decimal number to replace 0, give some private key char other than 9vw04.
+[2127598285418643479] @sajowl 2026-12-01T02:58 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Been working hard on this one and loving the design! Following your latest  +  hint, we mapped the color spectrum ( boundaries &amp; mirror/reverse orders) and combined it with the fixed-interval skip.🌈#G, M, N, O
+[2127482083383906588] @nossAAposta 2026-11-30T19:17 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX They say all roads lead to Rome, and following a rainbow leads to a pot of gold... but I don't like rainbows either! Is there another way to get there? Maybe something AMAZING? 🌈
+[2127479455966998822] @nukucux 2026-11-30T19:06 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 is a character's UPPER/lower case determined by its colour in the grid?
+[2127472939872510014] @nossAAposta 2026-11-30T18:40 rc=0 replied_to:2027938957112279215
+   @GemfinderOfX @canvitis 21 rows, 25 columns visible; 5 rows and 1 column hidden. 9vw04 appears twice. Is the reading based on combining rows or columns, Fibonacci, primes, fixed jumps (x,x), paired jumps (x,y repeated), alternating jumps (x,y,z), or Battleship-style patterns?
+[2127463733660135766] @nossAAposta 2026-11-30T18:04 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 We're trying to solve the puzzle, but I keep starting from scratch. The rainbow clues are driving me crazy! I've researched rainbow tables, BSGS, Daniel Shanks, mini keys and ROYGBIV, but can't connect the dots. Are we overthinking it? Were you a dev? Do the hidden parts matter?
+[2127457753136349618] @nossAAposta 2026-11-30T17:40 rc=0 replied_to:2097100859809095728
+   @canalqb__ @GemfinderOfX @Iwant1BTC interessante
+[2127456149083771333] @nossAAposta 2026-11-30T17:34 rc=0 replied_to:1889881090527301855
+   @Iwant1BTC yes
+[2127025919022043376] @nossAAposta 2026-11-29T13:04 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX Hello! First of all, I'd like to thank you for the other hints you've shared. A quick “yes or no” question regarding the mask in your tip ([*]*****9vw04********************9vw04): does the first asterisk (marked in brackets) correspond to the first character of the WIF?
+[2126931844700733539] @solver1998 2026-11-29T06:50 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Is we need to remove some char before run skip jump?
+[2126873445195821349] @solver1998 2026-11-29T02:58 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX consider to release 4-5 first private key,
+== recency_p4.json count=25 next=b26v89c19zqg8o3juzoxfu612o9unoapm36bcsx9v88l9
+[2126741737142100222] @MihailVarich 2026-11-28T18:15 rc=0 replied_to:2126700509881110771
+   @solver1998 @GemfinderOfX Bro, there is no brutforce! There was few hits about it. Just use your "brian".🌈
+[2126728401318785241] @Leonardo002025 2026-11-28T17:22 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 for the 0 = decimal hint: how do we know which digit (1-9) it actually is?
+[2126700509881110771] @solver1998 2026-11-28T15:31 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX I just want to make sure is there need brute force skrip to solve this? Is there a logic to determine lower and upper case?
+[2126652907592560967] @WiyahMar13946 2026-11-28T12:22 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX @solver1998 9vw04 status: 30+ billion candidate WIFs checksum-tested — every derivable family plus brute force on the free chars. 9 checksum-valid, 9 different addresses, 0 match. Textbook noise (2^-32 ⇒ ~7 expected). One bit steers weeks of compute: does the WIF start with 4?
+[2126634828091240788] @solver1998 2026-11-28T11:10 rc=0 replied_to:2126384850781475133
+   @GemfinderOfX From your hint,  I dont like rainbows is a hi[n]t And another hi[n]t was a[n] imagine....  There is 3 missing n, its meaning there is 3 types of jumps, I was confused when you said fixed skip interval, its impossible we get 9vw04, if it is only 1 type fix jump.
+[2126509587121459339] @OlegTuzfm6j 2026-11-28T02:52 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX @nossAAposta you win? have 0.02?
+[2126471975287640306] @Jenn25384605 2026-11-28T00:23 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX https://t.co/EscvM88np6
+[2126471540661186815] @Jenn25384605 2026-11-28T00:21 rc=0 replied_to:2126348631272018331
+   @solver1998 @GemfinderOfX Question
+[2126348631272018331] @solver1998 2026-11-27T16:13 rc=2 replied_to:1870319691295764655
+   @GemfinderOfX 0 meaning maybe 1 decimal base58 char, but how 9vw04 appear in the WIF since there isnt lower case in the grid.
+[2126347407776714923] @solver1998 2026-11-27T16:08 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Its the task to find the correct jump sequence to get 9vw04 appear 2 time? https://t.co/074widTZ1o
+[2126149548225773948] @solver1998 2026-11-27T03:02 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX @nossAAposta Have you try with AI to solve your own challenge?
+[2126005386180538581] @solver1998 2026-11-26T17:29 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX @nossAAposta I still dont understand how to determin its lower or upper case
+[2126002184924065920] @MihailVarich 2026-11-26T17:16 rc=1 replied_to:2125092863038124541
+   @GemfinderOfX Hash, Rainbow table and plate? What’s most confusing so far is the intentional mistake, since it’s unclear how significant it is - and, consequently, where it’s located.
+[2125988367448100905] @DarioEOV 2026-11-26T16:21 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX Found this yesterday. Can't get it out of my head. I see rainbows and 9vw04 everywhere now. 😅 Great puzzle.
+[2125962821376844263] @nukucux 2026-11-26T14:40 rc=0 replied_to:2122436606015713739
+   @GemfinderOfX @nossAAposta To confirm the method: do I compute the key from the grid numbers, or does the grid/message spell it out?
+[2125938816653611277] @WiyahMar13946 2026-11-26T13:04 rc=0 replied_to:2125092863038124541
+   @GemfinderOfX Is the utility of the rainbow hint the ORDER it implies — a spectrum to sort things by? Yes or no?
+[2125869835372703781] @solver1998 2026-11-26T08:30 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Can you release 4 first private key, or give a further hint.
+[2125798840301494587] @WiyahMar13946 2026-11-26T03:48 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX @nossAAposta Are all words already visible somewhere in your posts, with only their ORDER left to find?
+[2125797845655867777] @solver1998 2026-11-26T03:44 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Did you like 9vw04wy28 sequence? Please give us a hint about letter upper and lower case
+[2125796595287675354] @WiyahMar13946 2026-11-26T03:39 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX @nossAAposta Does the 🌈 tell us the ORDER of the words, or which CHARACTERS to take?
+[2125695185254261177] @Leonardo002025 2026-11-25T20:56 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX thanks again! quick one so i stop guessing, that # on the plate, does it mean i hash what i read to get the key, or is the # just a shape im looking for?
+[2125506055589486810] @solver1998 2026-11-25T08:25 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX @nossAAposta Thank for always replying sir, this kind will make the puzzle still alive.  You say "i dont like rainbows" But why you always give us a hint an raibows image.
+[2125382072651206932] @ByteBoss_ 2026-11-25T00:12 rc=0 replied_to:2125356189613781186
+   @GemfinderOfX @nossAAposta @GemfinderOfX Simple yes/no if you can: do the colours in the image carry information, or are they just styling?  "I don't really like rainbows" never settled it for me, did that mean ignore colour, or just don't fixate on one colour?
+[2125348199900807196] @nossAAposta 2026-11-24T21:57 rc=1 replied_to:2125092863038124541
+   @GemfinderOfX Hi! Tracking your posts in real time to solve the challenge. Congrats! Without a direct hint: does this require a technical mindset (dev/math) or riddles/irony?
+[2125252690473259081] @solver1998 2026-11-24T15:38 rc=0 replied_to:2125092863038124541
+   @GemfinderOfX I hope you will still reply the comment i just want this puzzle end, its make me headache, i just want to see the puzzle solved and release the solution.
+== recency_p5.json count=17 next=b26v89c19zqg8o3juzovre5n1opbui0518htetcoiu8al
+[2125085938686837111] @solver1998 2026-11-24T04:35 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX Can you release 4 first char private key? Let finish 2 years unsolved puzzle
+[2124899761941799190] @solver1998 2026-11-23T16:15 rc=0 replied_to:2124131276198470033
+   @GemfinderOfX @nossAAposta @ByteBoss_ Want[ed], [ha]ve, im i in the right path? I tried million jump/skip kombination nothing find 9VW04 appear 2 times, this puzzle it too complicated, we dont know what we need to find.
+[2124779697070567784] @solver1998 2026-11-23T08:18 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX  wanted or want, Bitcoin or bitcoin, im i in the right path?
+[2124707171539755228] @solver1998 2026-11-23T03:30 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX At least give us 3-5 first private key, its stuck
+[2124171700954677724] @ByteBoss_ 2026-11-21T16:02 rc=0 replied_to:2124012727668748461
+   @GemfinderOfX @GemfinderOfX thanks for your reply! You said 1 person was really close. Was that the YouTube video you replied "He's close ngl" ?  And was "close" about how he READ the grid, or had he got past reading, to what you DO with the characters?
+[2124097263236788405] @nossAAposta 2026-11-21T11:07 rc=1 replied_to:2124012727668748461
+   @GemfinderOfX @ByteBoss_ I’m still here working. Thanks.
+[2123974851635335172] @ByteBoss_ 2026-11-21T03:00 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX The full Base58 alphabet, every character a WIF can contain:  123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz  There is no 0 in it; it's excluded with O, I and l to avoid confusion. So a WIF cannot literally contain "9vw04". How does that square?
+[2123974811802333414] @ByteBoss_ 2026-11-21T03:00 rc=0 replied_to:2122436606015713739
+   @GemfinderOfX @nukucux @nossAAposta @GemfinderOfX The full Base58 alphabet, every character a WIF can contain:  123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz  There is no 0 in it; it's excluded with O, I and l to avoid confusion. So a WIF cannot literally contain "9vw04". How does that square?
+[2123963275008188817] @Leonardo002025 2026-11-21T02:14 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX thanks! 🙏 quick one so i stop second-guessing do i just read them straight in order, or does the path skip around? and is it exactly what i see, or does the way they're written matter too?
+[2123259350362083389] @WiyahMar13946 2026-11-19T03:37 rc=0 replied_to:2122436606015713739
+   @GemfinderOfX @nukucux @nossAAposta Confirm one thing only: is the string 9vw04 (with a zero) the complete final answer by itself — or only a fragment of a longer string? If a fragment, is everything needed already in a solver's hands, or is there one step nobody has found yet?
+[2122690444752830610] @WiyahMar13946 2026-11-17T13:56 rc=0 replied_to:2122436606015713739
+   @GemfinderOfX @nukucux @nossAAposta This is becoming increasingly confusing and ambiguous; the digit 0 does not exist in Base58 or WIF.
+[2122446800745337277] @nossAAposta 2026-11-16T21:48 rc=0 replied_to:2122436606015713739
+   @GemfinderOfX @nukucux Now everyone’s going to go crazy—it’s time to fry your brain. Thanks.
+[2122423781939720533] @nukucux 2026-11-16T20:17 rc=1 replied_to:2122360237651025956
+   @GemfinderOfX @nossAAposta in "9vw04", is the 0 actually a lowercase o, and do those 5 characters appear in the final WIF exactly as written?
+[2122302280024383490] @WiyahMar13946 2026-11-16T12:14 rc=1 replied_to:2122181658984284485
+   @GemfinderOfX @nossAAposta Is this a new hint?
+[2122276397712343140] @nossAAposta 2026-11-16T10:31 rc=1 replied_to:2122181658984284485
+   @GemfinderOfX Thank you for responding.💎
+[2122154129866871108] @nossAAposta 2026-11-16T02:25 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX As the proverb goes: "Search for it as for hidden treasure..." Still working hard to crack this gem. Any chance of a small spark to light the way?
+[2121593843133120868] @nossAAposta 2026-11-14T13:19 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Perhaps a new clue will emerge today.
+== early2025_p1.json count=17 next=b26v89c19zqg8o3frr9rp42yu1oetyv9l60fyqw9uuzjx
+[1906751284348072270] @LarcadeRai77333 2025-03-31T16:51 rc=0 replied_to:1887242174070464803
+   @SoftBooth I don't think he said or implied that anywhere?
+[1897925616978075774] @Iwant1BTC 2025-03-07T08:21 rc=0 replied_to:1870319691295764655
+   @MemeResolution Are u still here sir ?
+[1896223634072777147] @Crytomix 2025-03-02T15:38 rc=1 replied_to:1870319691295764655
+   @MemeResolution Hi, ask me a question if possible! Is the path to the private key in the image with the code or is it just to confuse?
+[1894132470489977068] @threadreaderapp 2025-02-24T21:09 rc=0
+   @MehdiChch @IrrationalLibs @MehdiChch Hi, please find the unroll here: https://t.co/Wq6KpDbE8r Talk to you soon. 🤖
+[1889881090527301855] @Iwant1BTC 2025-02-13T03:35 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs Is this puzzle still active sir ?
+[1887242174070464803] @SoftBooth 2025-02-05T20:49 rc=2 replied_to:1870319691295764655
+   @IrrationalLibs The author says that "9vw04" is part of the Wif private key, however, this is not true, firstly that the Wif key does not have "0" zeros, the author is trying to appear, or else he speaks of the encrypted message key to decode the message containing the "Wif private key".
+[1886830544400327018] @ImZurGG 2025-02-04T17:33 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs I'm on it. But it's burning my mind.
+[1886557707135525109] @MiningPredict 2025-02-03T23:29 rc=0 replied_to:1878634169410203733
+   @IrrationalLibs We are looking for WIF key! And this key contain "9vw04" twice?? The WIF key is a big number encoded in base58 "aplhabet" (digits) and THERE IS NO "0" in this alphabet.   What am i missing? https://t.co/aXmuafJBck
+[1886224042837065972] @ChristineUsch 2025-02-03T01:23 rc=0 replied_to:1870319691295764655
+   @IrrationalLibs this guy is retarded,  community notes anyone, we have another MAGA losing it.
+[1885999792926371947] @Iwant1BTC 2025-02-02T10:32 rc=0 replied_to:1885074990116078028
+   @MaykWazalsky @IrrationalLibs How did you get this ?
+[1885074990116078028] @MaykWazalsky 2025-01-30T21:17 rc=2 replied_to:1870319691295764655
+   @IrrationalLibs correct?  I*****9vw04*******************I9vw04 I*****9vw04*******************Y9vw04
+[1884526514785366489] @Iwant1BTC 2025-01-29T08:58 rc=0 replied_to:1881503409041535396
+   @Ramorin @IrrationalLibs Hey, Please tell me how you arived at this, PLEASE
+[1884524171457073316] @Iwant1BTC 2025-01-29T08:49 rc=0 replied_to:1883964448442073192
+   @Henksta91 @IrrationalLibs Uhh, he is purposely misspelling Many things here i guess ? See his clues
+[1884383610498588806] @ChristineUsch 2025-01-28T23:30 rc=0 replied_to:1884295646754255204
+   @Ramorin @Henksta91 @IrrationalLibs you sound dumb @Ramorin  you like to was time I guess.?
+[1884296209218818451] @Ramorin 2025-01-28T17:43 rc=0 replied_to:1884294438530560473
+   @Henksta91 @IrrationalLibs I know BSGS, but in the puzzle, it seems like just the idea of BSGS, not the actual application of BSGS
+[1884295646754255204] @Ramorin 2025-01-28T17:41 rc=1 replied_to:1884294510701863164
+   @Henksta91 @IrrationalLibs yes he said https://t.co/seGMuyUHLx
+[1884285826575786332] @Ramorin 2025-01-28T17:02 rc=0 replied_to:1883963370396881092
+   @Henksta91 @IrrationalLibs why years? he said its not brute force
+== early2025_p2.json count=23 next=b26v89c19zqg8o3frr6ug1gveanudej303fe558tonjwd
+[1883680662538088570] @Ramorin 2025-01-27T00:57 rc=0 replied_to:1878634169410203733
+   @IrrationalLibs it's possible you share how many stages it take to arrive at the solution?
+[1883640780742648061] @Ramorin 2025-01-26T22:18 rc=0 replied_to:1878634169410203733
+   @IrrationalLibs I'm still trying, but I haven't made any progress..
+[1883158201249710168] @decentral_eyes 2025-01-25T14:21 rc=0 replied_to:1876302952450883586
+   @IrrationalLibs @Ramorin @m_marcel @onyxdeveloper @Aureli0Sant0s All I've noticed is the repeating alphabet, 52x0's, 51x1's and 9vw04 appearing in the first 14 characters. The numbers appear random. Do you need to be an educated cryptographer or mathematician to understand the hints?
+[1881890724494581808] @Iwant1BTC 2025-01-22T02:24 rc=0 replied_to:1881503409041535396
+   @Ramorin @IrrationalLibs Weird, He gave us a squence 9vw04, and u found 9v0w4. Can this mean something?? how did you get this phrase though ?
+[1881743701724295355] @Ramorin 2025-01-21T16:40 rc=0 replied_to:1878634169410203733
+   @IrrationalLibs @IrrationalLibs it's possible you share how many stages it take to arrive at the solution?
+[1881736359750328410] @Ramorin 2025-01-21T16:11 rc=0 replied_to:1879794338860765691
+   @Iwant1BTC @IrrationalLibs yes, i was talking about this line
+[1881513447428645043] @Ramorin 2025-01-21T01:25 rc=0 replied_to:1881503409041535396
+   @IrrationalLibs but if you count from 1 to 21 its line 9
+[1881504240549642252] @Ramorin 2025-01-21T00:49 rc=0 replied_to:1881503409041535396
+   @IrrationalLibs and even after found this the missing letters are still the same
+[1881503409041535396] @Ramorin 2025-01-21T00:45 rc=4 replied_to:1878634169410203733
+   @IrrationalLibs i've worked with the table and i found this using the bsgs: "9V0W4" on line 8 if you count the lines from 0 to 20, is this a signal? am i close? I'm almost givin up
+[1881486886247760098] @Ramorin 2025-01-20T23:40 rc=0 replied_to:1881466342500622352
+   @SoftBooth @IrrationalLibs This is really simple to figure out. If you understand bitcoin, you can find it easily there's no secret
+[1881483501758988599] @mattofdoors 2025-01-20T23:26 rc=0 replied_to:1881466342500622352
+   @SoftBooth @IrrationalLibs The prize address is given, and a simple search would show it's a segwit address. One more search will get you the answer.
+[1881466342500622352] @SoftBooth 2025-01-20T22:18 rc=2 replied_to:1878634169410203733
+   @IrrationalLibs Is the Wif key inside the image compressed or uncompressed? I need this information to find.
+[1881020978924556474] @Iwant1BTC 2025-01-19T16:48 rc=0 replied_to:1880797393161224520
+   @NixonSolucoes @IrrationalLibs Did this already many times
+[1880801377796210730] @Ramorin 2025-01-19T02:16 rc=0 replied_to:1880797178828063157
+   @NixonSolucoes @IrrationalLibs i did the same thing too :/
+[1880801050866983331] @Ramorin 2025-01-19T02:14 rc=0 replied_to:1880242010407465127
+   @IrrationalLibs am i getting closer?
+[1880797393161224520] @NixonSolucoes 2025-01-19T02:00 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs https://t.co/FjY4I0KvwO
+[1880797178828063157] @NixonSolucoes 2025-01-19T01:59 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs https://t.co/HdbFZe1leE
+[1880458206859915525] @Iwant1BTC 2025-01-18T03:32 rc=0 replied_to:1880242010407465127
+   @Ramorin @IrrationalLibs Where did you get that '_" ,, Also he is not replying for some reason. At least not to me
+[1880341112382189909] @Ramorin 2025-01-17T19:47 rc=0 replied_to:1880242010407465127
+   @IrrationalLibs or  "john"
+[1880242010407465127] @Ramorin 2025-01-17T13:13 rc=3 replied_to:1878634169410203733
+   @IrrationalLibs @IrrationalLibs, does this mean something to you? "RUqn"? Am I on the right path?
+[1879794679459500456] @Iwant1BTC 2025-01-16T07:35 rc=0 replied_to:1879575226276880460
+   @Ramorin @IrrationalLibs I mean that like u, I am also not able to find any Number patter/ I am confused about numbers..
+[1879794485309362491] @Iwant1BTC 2025-01-16T07:35 rc=0
+   @Ramorin @IrrationalLibs Can that number patter be related to BSGS by anyway..?
+[1879794338860765691] @Iwant1BTC 2025-01-16T07:34 rc=1 replied_to:1879571456788722017
+   @Ramorin @IrrationalLibs This..? This line is made of different colored pixels '-"   Can that mean anything ?? Also there are  colored pixels around the characters https://t.co/7BEP4OM9Uk
+== early2025_p3.json count=25 next=b26v89c19zqg8o3frr6tlfj9dljns70xozaosubauavel
+[1879575226276880460] @Ramorin 2025-01-15T17:03 rc=1 replied_to:1879567359733793078
+   @Iwant1BTC @IrrationalLibs what you mean "-" ?
+[1879572046138712547] @Ramorin 2025-01-15T16:51 rc=1 replied_to:1879567359733793078
+   @Iwant1BTC @IrrationalLibs maybe i'm wrong about this extra lines, but now im stuck trying to figure out some patterns in the letters combinated with the numbers
+[1879571456788722017] @Ramorin 2025-01-15T16:48 rc=1 replied_to:1879567359733793078
+   @Iwant1BTC @IrrationalLibs if you look to the last line in the bottom, there's something like a line, like the image is cut going through the entire bottom of the image. maybe it can means nothing but, its tottaly possible to extend the coluns until 26 lines with the letters, but hwat about the numbers?
+[1879567359733793078] @Iwant1BTC 2025-01-15T16:32 rc=3 replied_to:1879318624453947527
+   @Ramorin @IrrationalLibs What do you mean by cut, I am not able to identify any cuts in image..?   The letter sequence is pretty easy, but the number sequence is confusing as "-"
+[1879566902798032991] @Iwant1BTC 2025-01-15T16:30 rc=0
+   @Ramorin @IrrationalLibs That's something new
+[1879566743666106560] @Iwant1BTC 2025-01-15T16:30 rc=0 replied_to:1879317798046089622
+   @Ramorin @IrrationalLibs U are pretty much running in parallel with me, I read entire wiki pages of BSGS and Shanks sir, Yet i am just confused, what to even do with this info :(
+[1879319847479427179] @Ramorin 2025-01-15T00:09 rc=0 replied_to:1879317798046089622
+   @IrrationalLibs and about the spelling i think i got the "hi(n)t" and "S(s)hanks" "imagine", but still not a single idea
+[1879318624453947527] @Ramorin 2025-01-15T00:04 rc=1 replied_to:1879317798046089622
+   @IrrationalLibs my last point is, the image have a line in the bottom like the image is cut, i can expand the table until 26 lines following the letters pattern but the numbers are still a problem..
+[1879317974458446013] @Ramorin 2025-01-15T00:01 rc=1 replied_to:1879317798046089622
+   @IrrationalLibs and the sentence: "I don’t like rainbows is a hit"  its about the album in rainbows from radio head the music 15 steps (fifteen steps then a sheer drop?) or rainbows you mean you dont like things organized like a perfect sequence of letters?
+[1879317798046089622] @Ramorin 2025-01-15T00:00 rc=4 replied_to:1878634169410203733
+   @IrrationalLibs I still don't have a clue about how to proceed with this puzzle, even after my findings. Should I study something specific beyond BSGS? How identify upper and lower case for the WIF? What means 9vw04,  how apply? Even you saying its in the middle and in the end its confusing
+[1878601519597294025] @thedragon8383 2025-01-13T00:34 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs It is clear that there is a pattern to this, specifically the letters and the order they appear in. The problem is the numbers, since they do not seem to have a rhyme or reason to their order. Can you give some insight on this?
+[1878596915203567700] @thedragon8383 2025-01-13T00:16 rc=0 replied_to:1877416477394870723
+   @Ramorin I created an X account specifically for this thread so ignore the trash name and stats, but if you want to work together on this, please let me know.
+[1878481239599964285] @Iwant1BTC 2025-01-12T16:36 rc=0 replied_to:1877378647050338548
+   @IrrationalLibs @IrrationalLibs  Reply please..?
+[1878463116238840291] @Ramorin 2025-01-12T15:24 rc=0 replied_to:1878449250087964947
+   @IrrationalLibs or im too over
+[1878463037562114163] @Ramorin 2025-01-12T15:24 rc=0 replied_to:1878449250087964947
+   @IrrationalLibs or what i saw it's just an easter egg or coincidence?
+[1878449250087964947] @Ramorin 2025-01-12T14:29 rc=2 replied_to:1870319691295764655
+   @IrrationalLibs @IrrationalLibs a question... do you like The Hitchhiker's Guide to the Galaxy?
+[1878176322972778590] @mattofdoors 2025-01-11T20:25 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs looks like a decent overview of the puzzle here, but unfortunately it's in portuguese: https://t.co/ZZazjgSUHC
+[1878094565376180686] @Iwant1BTC 2025-01-11T15:00 rc=0
+   @__Asmodeus____ @IrrationalLibs What's this? I mean what did you do to this image ?
+[1877657271632589145] @Iwant1BTC 2025-01-10T10:02 rc=0 replied_to:1877549787920162945
+   @mattofdoors @IrrationalLibs I was a little late to the party, what was the original?
+[1877549787920162945] @mattofdoors 2025-01-10T02:55 rc=1 replied_to:1877529810500481473
+   @Iwant1BTC @IrrationalLibs I was thinking the odd grammatical structure in the original post ("I want to have you all the chance...") might be a clue, but looking at his other posts rules that out
+[1877529943212450148] @Iwant1BTC 2025-01-10T01:36 rc=0 replied_to:1877416477394870723
+   @Ramorin @IrrationalLibs This just got more confusing right?
+[1877529810500481473] @Iwant1BTC 2025-01-10T01:36 rc=1 replied_to:1877378647050338548
+   @IrrationalLibs Hmm, U meant Brain 😅   also, that literally just destroy all my leads   i am back to beginning.
+[1877416477394870723] @Ramorin 2025-01-09T18:05 rc=2 replied_to:1877378647050338548
+   @IrrationalLibs @Iwant1BTC so its not necessary any cipher, XOR or any technique to solve the puzzle? just the logic?
+[1877323183667204510] @Iwant1BTC 2025-01-09T11:55 rc=0 replied_to:1876302483070574775
+   @Ramorin @IrrationalLibs @m_marcel @onyxdeveloper @Aureli0Sant0s Can you share ur findings sir?
+[1877226823299318004] @Iwant1BTC 2025-01-09T05:32 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs I literally  had to make this new account to communicate in this puzzle :-:   So, one question, do we need any software and stuff to solve this?? Like any kind of bruteforce script etc?
+== early2025_p4.json count=21 next=b26v89c19zqg8o3frr6t65pd8jqcalqpznc8wnczxygzh
+[1877008078366818491] @Aureli0Sant0s 2025-01-08T15:02 rc=1 replied_to:1876996980510970168
+   @alopsantos @IrrationalLibs I doubt anyone will solve this without having any tips that make sense, they say they have a 9vw04 but the VW doesn't make sense, they say they don't like rainbows but the letters and numbers are confusing.
+[1877001344340394380] @Ramorin 2025-01-08T14:36 rc=0 replied_to:1876996980510970168
+   @alopsantos @IrrationalLibs ta bem dificíl
+[1876996980510970168] @alopsantos 2025-01-08T14:18 rc=3 replied_to:1870319691295764655
+   @IrrationalLibs Não esquece de postar a solução para o desafio acima quando o tempo acabar :)
+[1876777914496098351] @AbadomTio 2025-01-07T23:48 rc=0 replied_to:1874575124634214830
+   @IrrationalLibs DO NOT EXIST THE NUMBER 0 IN THE WIF KEY IN BASE 58. IT'S LIKE I ALREADY SAID YOU JUST WANT TO MAKE OTHERS WASTE THEIR TIME OR GAIN FOLLOWERS.
+[1876742901897502785] @ghostsized22054 2025-01-07T21:29 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs Don't you like the colors of the rainbow or the word rainbow?
+[1876735561869697441] @Ramorin 2025-01-07T21:00 rc=0 replied_to:1876412557159989537
+   @IrrationalLibs @IrrationalLibs  is it possible? i already found the table, but im kinda lost now, if my table is wrong im in the wrong way
+[1876701989515477359] @AbadomTio 2025-01-07T18:46 rc=0 replied_to:1874653479593193807
+   @world73413383 @IrrationalLibs NOW YOU HAVE SOLVED THE RIDDLE, HE IS SO DUMB THAT HE MUST NOT KNOW THAT THERE IS NO NUMBER 0 IN THE WIF KEY, YET HE SAID THAT THERE IS THE NUMBER 0 IN THE WIF KEY
+[1876626339492450697] @AbadomTio 2025-01-07T13:46 rc=0 replied_to:1875982446598181044
+   @IrrationalLibs @ape_reunionn It is impossible to solve this because the WIF key is made up of uppercase and lowercase letters in the image there are only uppercase letters
+[1876412557159989537] @Ramorin 2025-01-06T23:36 rc=1 replied_to:1876302952450883586
+   @IrrationalLibs Is it possible for you to generate a SHA-256 hash of the table so that we, mere mortals, can know we are on the right track? 😬😥
+[1876407929290592534] @Ramorin 2025-01-06T23:18 rc=0 replied_to:1876302952450883586
+   @IrrationalLibs now i've got the numbers 🥹 but i dont know what to do 🥲
+[1876323203691458861] @Aureli0Sant0s 2025-01-06T17:41 rc=0 replied_to:1876302447796486163
+   @IrrationalLibs @onyxdeveloper @Ramorin @m_marcel I live in a country where the average IQ is 84, like a monkey, help me, otherwise the poor and those with little intelligence don't even have a chance, haha
+[1876317792406065640] @ape_reunionn 2025-01-06T17:19 rc=0 replied_to:1876302483070574775
+   @Ramorin @IrrationalLibs @m_marcel @onyxdeveloper @Aureli0Sant0s Tell should I pay attention to the color or does it mean nothing?
+[1876306869784068396] @Ramorin 2025-01-06T16:36 rc=0 replied_to:1875737695177339343
+   @IrrationalLibs @onyxdeveloper here's the thing you're missing, but the problem are the numbers
+[1876303861385998805] @Ramorin 2025-01-06T16:24 rc=0 replied_to:1876303494732497078
+   @onyxdeveloper @IrrationalLibs @m_marcel @Aureli0Sant0s it's obvious it doesn't work, thats why you're missing something 😅
+[1876303282769133873] @Ramorin 2025-01-06T16:22 rc=0 replied_to:1876302952450883586
+   @IrrationalLibs @m_marcel @onyxdeveloper @Aureli0Sant0s 😅
+[1876302483070574775] @Ramorin 2025-01-06T16:19 rc=4 replied_to:1876300684209054172
+   @IrrationalLibs @m_marcel @onyxdeveloper @Aureli0Sant0s i think you're in the wrong way. you can find a lot of hex in the table, but that's not the point. for me its clear its a WIF
+[1876300684209054172] @Ramorin 2025-01-06T16:11 rc=2 replied_to:1875737695177339343
+   @IrrationalLibs @m_marcel @onyxdeveloper @Aureli0Sant0s i was wrong about the numbers, i sitll didn't get :( help please
+[1876208772303163870] @karljonson80084 2025-01-06T10:06 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs Can a private key be of one color and not go beyond the boundaries of another?
+[1876121779451929037] @Ramorin 2025-01-06T04:21 rc=0 replied_to:1875994204645863916
+   @IrrationalLibs I think i got it 🥹I’ll continue Tomorrow
+[1876102210804990383] @decentral_eyes 2025-01-06T03:03 rc=0 replied_to:1874632897459871930
+   @IrrationalLibs @world73413383 having 5 repeating digits would be very rare in a private key, hmm. Also WIF has upper and lowercase characters, so would need a way to determine which are lower case.
+[1876079582413271178] @thiagodezone 2025-01-06T01:33 rc=0 replied_to:1875982446598181044
+   @IrrationalLibs @ape_reunionn chegou aki no brasil  da nos mais uma pista
+== early2025_p5.json count=14 next=b26v89c19zqg8o3frr6qnefaiarii814iz8l313akrtdp
+[1875994204645863916] @Ramorin 2025-01-05T19:54 rc=1 replied_to:1875737695177339343
+   @IrrationalLibs @m_marcel @onyxdeveloper @Aureli0Sant0s i really got what you mean, but the numbers... its really confuse
+[1875737376938659895] @m_marcel 2025-01-05T02:53 rc=1 replied_to:1875727259279249440
+   @onyxdeveloper @Aureli0Sant0s @IrrationalLibs I still don't understand why the author says that 9vw04 is part of the private key.
+[1875697788014752227] @Aureli0Sant0s 2025-01-05T00:16 rc=0 replied_to:1874575103230652759
+   @IrrationalLibs @onyxdeveloper Could you tell me if I'm getting close to solving it with 1st 229vw04 or 2nd 9vw0422 or both.
+[1874861562114249200] @Ramorin 2025-01-02T16:53 rc=1 replied_to:1874632897459871930
+   @IrrationalLibs @world73413383 WIF means Wallet Import Format. Since you're saying private key i supose its the private key in hex not a wif right? i've found a pattern in hex but its 8 caracteres in total letter and number, and they repeat 2 times, any clue?
+[1874487659042836858] @Ramorin 2025-01-01T16:07 rc=0 replied_to:1874149991033561418
+   @IrrationalLibs Any clue? 😬
+[1874149991033561418] @Ramorin 2024-12-31T17:45 rc=2 replied_to:1870319691295764655
+   @IrrationalLibs I've been trying this from the beginning, but its still too hard. Is there any other clue? Rainbow reminded me of a rainbow table, but if you don't like rainbows, I think it's not a rainbow table. looks like some caesar cipher, but its still not clear to me how to apply the 9vw04
+[1873835793359520207] @MaykWazalsky 2024-12-30T20:57 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs How many letters and numbers is the total quantity?
+[1873728561670205662] @SweatyStaker 2024-12-30T13:51 rc=0 replied_to:1870319691295764655
+   @IrrationalLibs Ehm @IrrationalLibs are there some more clues this is very complicated without clues😅
+[1873543883843576152] @dev_jhonwilker 2024-12-30T01:37 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs PRIVATE KEY or WIF?
+[1873472134531657868] @AbadomTio 2024-12-29T20:52 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs It's impossible to solve this without a tip he just wants followers with this post I myself don't follow this shit
+[1870592536424653218] @BinaryBarkode 2024-12-21T22:09 rc=1 replied_to:1870319691295764655
+   @IrrationalLibs Unfortunately I know that if I stay heads-down solving this, someone else will solve it more quickly anyway.  Awesome giveaway though.
+[1870523570616746093] @Lerunduk 2024-12-21T17:35 rc=0 replied_to:1870520723921645707
+   @Whogundoit @IrrationalLibs Thats the real question here. Wif or Hex
+[1870465758545011139] @KimberlyJo22508 2024-12-21T13:46 rc=0 replied_to:1870319691295764655
+   @IrrationalLibs @hartgoat 😂😆
+[1870357110015308120] @Jeremy462116713 2024-12-21T06:34 rc=0 replied_to:1870319691295764655
+   @IrrationalLibs 👍🏼
+== mid_p1.json count=20 next=b26v89c19zqg8o3juziwmvy1t736pyvk237mfabwt1t31
+[2119659053286834196] @solver1998 2026-11-09T05:11 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX Please answer just one question, is there a logic to identify lower and upper case?
+[2118883902064312323] @nossAAposta 2026-11-07T01:51 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX We are trying to decode your logic, but every conceptual trail leads to a dead end. We need something new to align our frequency with yours.
+[2114212910599905664] @werstone7a 2026-10-25T04:30 rc=0 replied_to:1918585018789560433
+   @AbuzzGaming what have u found.
+[2114163435097223474] @nossAAposta 2026-10-25T01:13 rc=0 replied_to:2103390040181416252
+   @solver1998 @GemfinderOfX hi
+[2113915119919075343] @kaban4s 2026-10-24T08:46 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX If you can answer only three: 1, 2 and 4. Thank you, we will share what we learn. 6/6
+[2113915040512319954] @kaban4s 2026-10-24T08:46 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX 7) "9vw04": zero or letter o? Part of the key, a keyword, or a marker? What does "******9vw04…" stand for? 8) Does the on-purpose misspelling (hit, imagine, Brian, shanks) carry data? 9) Is the image complete? Is anything outside the post needed? 5/6
+[2113914971797025145] @kaban4s 2026-10-24T08:46 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX 4) The grid is all uppercase: does the solution need case changes? 5) Is the final key a compressed WIF (52 chars, starts with K or L)? 6) BSGS: a partial key with some characters unknown, or only a metaphor for the reading method? 4/6
+[2113914583161225400] @kaban4s 2026-10-24T08:44 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX 1) Is the key's info in the grid, in the post text, or both? 2) March hint "Every Nth character…": which sequence? Letters+digits, digits only, letters only, or the text? 3) Grid letters follow a fixed order (T,U,V,W,Y,Z,R…): do they carry data? 3/6
+[2113914502882246948] @kaban4s 2026-10-24T08:44 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX Ruled out, so "look harder" doesn't apply: every fixed skip over the 21x50 grid (all N, starts, wrap-around, all reading orders, mirrored) as WIF/hex/decimal, with case guesses; same skips on your post+hints; Atbash, Vigenère, ROBMJKHLXQNP; base 10/16/36; hashes. No match. 2/6
+[2113914373861413007] @kaban4s 2026-10-24T08:43 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX Serious solvers of your 0.02 BTC WIF puzzle (bc1qr5ms…, still 2,020,760 sats). Nothing here asks for the key, yes/no answers are enough. Below: what we ruled out, then 9 short questions. 1/6
+[2113102687034286121] @WiyahMar13946 2026-10-22T02:58 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Is there a new hint, or perhaps an anchor?
+[2106849017363619986] @Bprofesor0ocp 2026-10-04T20:48 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX "Is the 0 in 9vw04 a zero or a lowercase o?" "Do the misspelled words in your Shanks hint spell something?
+[2104106117215498642] @solver1998 2026-09-27T07:09 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX What i understand is we need to find the interval than find 9vw04 repeated in the sequence, im right?
+[2103839871404249555] @solver1998 2026-09-26T13:31 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX I don't know whether this is a scam or not, but if there is no interval hint until the challenge is solved, it means it is definitely a scam, if you all only want to get btc with an impossible level of difficulty, there are 1 million bitcoins waiting to be taken.😂
+[2103404194921345390] @solver1998 2026-09-25T08:40 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX @GemfinderOfX  does the number of jumps determine whether the character is uppercase or lowercase? then I want to make sure about "9vw04" whether the hint about the 5 characters is part of the private key and 2 times repeated, is the right official hint, because I can't find it.
+[2103390040181416252] @solver1998 2026-09-25T07:43 rc=1 replied_to:2097515656618881204
+   @nossAAposta @GemfinderOfX 0Oo
+[2103150212562702757] @nossAAposta 2026-09-24T15:50 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Amazing to see veterans giving back with clever challenges! For those refusing to give up, it's a labyrinth. Since a WIF key has no proximity hints, we're stuck testing hypotheses without knowing if we're close. Could you grant us a new hint to light the way?
+[2102785458053017985] @Sayedevv 2026-09-23T15:41 rc=0 replied_to:1878635172754788512
+   @GemfinderOfX @GemfinderOfX Two quick questions about the image: the last line is cut off by a bar at the bottom. Does the grid continue past line 21? And was the grid generated with an AI chat app?
+[2102779511322603923] @Sayedevv 2026-09-23T15:17 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Also About 9vw04: is it copied from your WIF with the "o" typed as "0"? And do you mean each of those 5 characters appears twice in the WIF?
+[2102779433623118087] @Sayedevv 2026-09-23T15:17 rc=0 replied_to:1870319691295764655
+   @GemfinderOfX Did you build the grid yourself from your WIF, or did an app or AI generate it? Have you ever decoded it back to your WIF yourself?
+== mid_p2.json count=17 next=b26v89c19zqg8o3juzivsc6ngs5oeaox674zxi8354fi5
+[2102779336789250453] @Sayedevv 2026-09-23T15:17 rc=1 replied_to:1870319691295764655
+   @GemfinderOfX Is the whole grid in your picture? The bar at the bottom cuts through the last line. Does the text continue below it, or above the first line?
+[2100364606640193878] @nossAAposta 2026-09-16T23:21 rc=0 replied_to:1874149991033561418
+   @Ramorin For those of us still trying to crack this the hard way, maybe you could drop one more hint? We’ve been at it day and night. 😂
+[2100364067663655213] @nossAAposta 2026-09-16T23:19 rc=0 replied_to:1928951368745681186
+   @DezoiiO42798 That would be way too easy though!
+[2100363269835767994] @nossAAposta 2026-09-16T23:16 rc=0 replied_to:1969858019833098366
+   @DeusRAonX There’s a hidden column and 5 hidden rows. The question is whether we actually need them to solve the puzzle, or if the visible ones are already enough to keep us busy. 😂 Give us a little hint here too!
+[2100362478848798843] @nossAAposta 2026-09-16T23:13 rc=0
+   @canvitis @GemfinderOfX No chance 😂 At this hour, the creator is probably eating pizza and doesn’t care about giving us any hints. We’re on our own! 🍕
+[2100362106478457010] @nossAAposta 2026-09-16T23:12 rc=0 replied_to:1896223634072777147
+   @Crytomix Hi, if possible, could you give us a hint? Should we focus on some or all of the colors, or are the colors just a distraction?
+[2100359589862465921] @nossAAposta 2026-09-16T23:02 rc=0 replied_to:1873835793359520207
+   @MaykWazalsky From what I’ve researched, the WIF used in this challenge should be 52 characters long and start with K or L. The real problem is figuring out how to derive it. It would be great if the author could bless us with a new hint on this. 👀
+[2100358705027960946] @nossAAposta 2026-09-16T22:58 rc=0 replied_to:1986778793185247484
+   @BENSONMUNYIRI0 I’ve been at this for years 😂 At this point, the prize is melting faster than I’m solving the puzzle! New clue please.
+[2100358139052691663] @nossAAposta 2026-09-16T22:56 rc=0 replied_to:1876742901897502785
+   @ghostsized22054 Are the rainbow colors relevant, or is the word “rainbow” itself the clue? 👀
+[2100357515162660865] @nossAAposta 2026-09-16T22:53 rc=0 replied_to:1878601519597294025
+   @thedragon8383 Could there be multiple layers here? We have A–Z, 0–9, and the colors. At least three elements to figure out, unless some of them are just distractions. Maybe the numbers only make sense once we understand which elements actually matter.
+[2100356040906752106] @nossAAposta 2026-09-16T22:47 rc=0 replied_to:1873543883843576152
+   @JhonzinDev The author said in the past that it’s a WIF. But no one seems to have figured out the logic. He also once said to use “Brian” instead of a script/software, which made me think it may be solvable with just pen and paper. Though that could’ve just been a hint in his reply.
+[2100353491147395250] @nossAAposta 2026-09-16T22:37 rc=0 replied_to:1878632322008010994
+   @GemfinderOfX @mattofdoors Okay, now I’m really curious 😂 When you say “he’s close,” how close are we talking? Like one step away close, or he found an important piece close? Any little hint would be amazing 👀
+[2100352485730709531] @nossAAposta 2026-09-16T22:33 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX hi[?]t help?
+[2100352169413058636] @nossAAposta 2026-09-16T22:32 rc=0 replied_to:1877378647050338548
+   @GemfinderOfX @Iwant1BTC [B]r[ia]n  help?
+[2100352090728026171] @nossAAposta 2026-09-16T22:32 rc=0 replied_to:1877378647050338548
+   @GemfinderOfX @Iwant1BTC [B]rian help?
+[2100352013875679413] @nossAAposta 2026-09-16T22:31 rc=0 replied_to:1877378647050338548
+   @GemfinderOfX @Iwant1BTC Br[ia]n help?
+[2100351759768064299] @nossAAposta 2026-09-16T22:30 rc=0 replied_to:1878634169410203733
+   @GemfinderOfX imag[in]e help?

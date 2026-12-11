@@ -319,3 +319,62 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 - 2026-12-11: Ran HYP-010, 013, 002, 006, 001 (GROK items 39–43). All MISS. SOLUTION.txt empty. Stopped for user co-design before inventing further large batches.
 - 2026-12-11: Ran HYP-015, 016, 017 (GROK items 44–46). All MISS. Added structural ORDER=K+REST facts; omitted string corrected to ORDER[::-1][:21]; ChatGPT self-closure mask-chain logged as external negative; HYP-011/012/014 → rejected/unrelated per user ruling. SOLUTION.txt absent.
 - 2026-12-11: Ran HYP-018 (GROK item 47), lag 28/29 as Cayley baby/giant strides. MISS (528 unique EC, 0 hits; lag-filter walks freeze within 0–2 steps). SOLUTION.txt absent.
+
+---
+
+## HYP-020 — Intentional misspellings as an operation legend (skip + transpose + recase)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-020 |
+| **Status** | **open / HOLD** — highest-value interpretive lead; not a single cheap test yet |
+| **Evidence** | Author: "spelling wrong on purpose", "every word a clue", "look in the mirror" (Jan 4 2025), "baby step giant step … very important" (Jan 13 2025). Reply-scan synthesis `research/reply_section_scan_2026-12-11.md` §1. Independent solver readings: solver1998 (2126634828091240788), nossAAposta (2128151374563033433, 2100352…), Ramorin (1879319847479427179), Bprofesor0ocp (2106849017363619986). |
+| **Hypothesis** | Each deliberate author error demonstrates an operation to apply to the extracted stream: hint→hit / an→a = **delete/skip** ("Every Nth"); brain→**Brian** = **adjacent transposition**; **shanks**→Shanks = **case change** (the long-unsolved upper/lower rule). |
+| **Why not run** | The case rule and the exact transposition pair are free parameters; sweeping them now is numerology (NO-GO). Becomes a small enumerable test only once the base letter+digit selection is pinned (see HYP-021). |
+| **Falsification (when run)** | 0 checksum-valid WIF across the enumerated (skip × transpose × case) operations on the pinned stream. |
+| **Prior work** | Distinct from HYP-005 (Brian as proper name), HYP-007 (BSGS), item 29 (fixed skip). Case has never been isolated as its own operation before. |
+
+---
+
+## HYP-021 — Key in the digit stream; letters are fixed scaffold
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-021 |
+| **Status** | **HOLD / partially-covered** |
+| **Evidence** | Multi-solver consensus "the numbers are the real problem": Ramorin (1876306869784068396, 1876407929290592534), decentral_eyes (1876102210804990383), thedragon8383 (1878601519597294025), Iwant1BTC (1879567359733793078), nossAAposta (2100357515162660865). Author "a little math" (Nov 24 2026) + "Every Nth" (Mar 1 2026). |
+| **Hypothesis** | Select/transform the **digit** sequence to build the WIF payload; the fixed-order letters (TUVWYZROBMJKHLXQNP…) only index/mark. |
+| **Prior work** | Large overlap with digit-stream, hex-window, HYP-016 zero-skip, digit-as-coordinate (round C) — all MISS. Open remainder: digit-select into the letter lattice **jointly with a case rule** (only testable with HYP-020). |
+| **Falsification** | Standalone digit constructions already 0-hit; joint digit-select + case is the unrun piece. |
+
+---
+
+## HYP-022 — Transposed anchor `9v0w4` aligns the mask
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-022 |
+| **Status** | **HOLD** (low expected value alone) |
+| **Evidence** | Ramorin "using the bsgs I found 9V0W4 on line 8" (1881503409041535396), author-told "very very close" (1875410147432132678); Iwant1BTC noted it is `9vw04` transposed (1881890724494581808). M4 Brian←brain transposition. |
+| **Hypothesis** | The anchor is the post-transposition token `9v0w4`; its two grid occurrences (read across pairs) fix the 36-char mask alignment. |
+| **Checked this pass** | `9vw04` / `9v0w4` / `9V0W4` do **not** occur contiguously in flat row-major, column-major, or reversed grid (grid alternates letter/digit; verified 0 occurrences). Ramorin-style 8-hex-twice already tested: `clues/pass_ramorin_summary.json` 5000 privs, 0 hits. |
+| **Why HOLD** | Locating a transposed token needs the agreed pair-reading; and C10's 30B-brute negatives say a raw contiguous read is almost certainly wrong. Pair with HYP-020's recase/hash step. |
+
+---
+
+## HYP-023 — Rainbow table = hash-reversal; `0`/`9vw04` live in the pre-image plaintext
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-023 |
+| **Status** | **HOLD; NO-GO for a blind sweep** |
+| **Evidence** | Author rainbow-**table** + `#` plate (2125092863038124541, Nov 24 2026); "Rainbow table my friend" answering the final-WIF-vs-intermediate question (2130427801325154716, Dec 8 2026); "0 appears as is" vs "technically not correct". Solvers nossAAposta (2129374038657253800), Leonardo (2125695185254261177) explicitly ask "is # a hash?". |
+| **Hypothesis** | Extract a plaintext (where literal `0` and `9vw04×2` sit), then the `#`/rainbow-table maps it (hash) to the private key / WIF. Reconciles "0 appears as is" with Base58 having no 0. |
+| **Why NO-GO to sweep** | The pre-image has ~26 unknown masked positions; hashing an unknown-filled template is unbounded. Testable only once HYP-020/021 pin the plaintext. Keep as governing interpretation; do not grind. |
+| **Prior work** | HYP-002/003/010 (rainbow filter/iteration/reverse-lookup) all MISS; this is the pre-image-plaintext framing, not yet pinned. |
+
+---
+
+## Changelog (append)
+
+- 2026-12-11: Full reply-section scan (249 non-author posts, 52 handles, Dec 2024→Dec 2026). Report `research/reply_section_scan_2026-12-11.md`. Added HYP-020 (misspelling operation legend — skip/transpose/recase; "shanks"→Shanks as the case hint), HYP-021 (numbers carry key), HYP-022 (transposed anchor 9v0w4), HYP-023 (rainbow-table = hash, 0 in pre-image). All HOLD/NO-GO — no EC sweep run (each is interpretive or an already-rejected family; usage gated). Verified `9vw04`/`9v0w4` have 0 contiguous grid occurrences. SOLUTION.txt untouched.
