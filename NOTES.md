@@ -990,3 +990,6 @@ Checked: each family gives 6 distinct column outputs, and the 5 families are pai
 - Added research/geometric_lag_relation.svg: schematic of digit-stream lags 28/29 → (r+1,c+3)/(r+1,c+4) in the 25-pair-wide row-major index (i=25r+c; i+28, i+29). Matches the 2D autocorr peaks (dr=1,dc=+3)=0.214 / (dr=1,dc=+4)=0.210 already in NOTES.
 - Added research/BaHeyDi_research_findings_and_clue_map.md (STATUS: untested hypotheses only). Geometric lag section + autocorr support filled from NOTES; the "8 leads", "6 Kryo observations", and "clue-to-mechanism map" sections are left as PENDING placeholders because the exact 2026-12-09 note text is not held verbatim — to be pasted by the user, not reconstructed.
 - No tests run, no candidates generated.
+
+## 2026-12-11 — Full 2026-12-09 research note logged UNTESTED
+- Overwrote research/BaHeyDi_research_findings_and_clue_map.md with the complete user-supplied note (8 leads, 6 Kryo observations, clue-to-mechanism map, evidence labels, discriminating tests, limitations). Status: untested hypotheses only. No tests run. geometric_lag_relation.svg remains the companion schematic.
