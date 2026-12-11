@@ -1059,3 +1059,20 @@ Offline. **SOLUTION.txt absent.** Structure confirmed: ORDER = (K+REST) rotated,
 
 External notes: ChatGPT self-closure mask chain (360 combos) empty; PBKDF/BIP32 already exhausted (581 EC); ChatGPT's FEDCAP = ORDER[16..21] reversed is off by one (should be 17..22). User ruled curve/block/21,000,001 posts not clues.
 
+
+## 2026-12-11 — HYP-018 lag 28/29 as Cayley baby/giant strides — no hit
+
+Script `tools/pass_hyp018_lag_cayley_walk.py`, log `clues/pass_hyp018_lag_cayley_walk.json`. Offline; published pub/hash160 via `common_gf.priv_matches`. ASCII `0` kept in `9vw04`.
+
+Claim (ChatGPT + user): the lag-28/29 offsets (1,+3)/(1,+4) are the only two legal steps of a Cayley lookup walk seeded from published keywords — baby=+3, giant=+4 — so the walker cannot freeze on a digit 0.
+
+Distinction: unlike HYP-001 (lag as a digit predictor), item 30 (fixed-geometry lattice *stream collection* from corners/center/row-0 under one constant step vector, plus WIF windows), and items 9–10 (first-hit / digit-driven walks that froze on 0). Here the trace is a seeded Cayley walk alternating only the lag stride pair (plus all-baby / all-giant controls), then hashed.
+
+| Part | Result |
+|---|---|
+| Seeds / starts | 6 seeds; 11 start cells (first-letter hit + last looked-up cell; Shanks last = first = S@(1,0)) |
+| Plain schedules | alt b/g, alt g/b, all-baby, all-giant; caps 32/64; **no freezes**; torus periods 525 (constant step) / 1050 (alternating) |
+| Lag-filter variant | stride valid iff landing digit == current digit; **all 44 cap-64 runs froze**; trace lengths 1–3 only |
+| Totals | 176 traces, 88 unique strings, **528 unique EC, 0 hits** |
+
+**Verdict:** MISS. No `SOLUTION.txt`. The fixed-geometry part does avoid the zero-freeze, but hashes of these traces do not match. The lag-equality filter kills walks within at most 2 steps from these starts, so lag-as-filter does not supply a long selection path.

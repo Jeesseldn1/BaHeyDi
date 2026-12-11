@@ -300,7 +300,22 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 
 ---
 
+## HYP-018 — Lag 28/29 offsets as Cayley baby/giant walker strides
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-018 |
+| **Status** | **tested / rejected** (item 47): 176 traces, 528 unique EC, 0 hits |
+| **Hypothesis** | The lag-28/29 geometric relation (offsets (1,+3)/(1,+4)) marks the only two legal Cayley-table walker steps, baby=+3 / giant=+4, tying "baby step giant step" to an artifact and avoiding the digit-0 freeze of items 9–10. Optionally lag equality acts as a filter on which stride is valid. |
+| **Test** | `tools/pass_hyp018_lag_cayley_walk.py`: 6 published seeds, 11 start cells, 4 schedules, caps 32/64, plain + lag-filter, token prefixes × SHA256/dSHA256. |
+| **Result** | Plain: no freezes, periods 525/1050. Lag-filter: 100% froze with traces of length 1–3. 0 EC hits. |
+| **Falsification** | 0 EC matches across the matrix (met). |
+| **Prior work** | Distinct from HYP-001 (lag as predictor), item 30 (fixed-geometry lattice stream collection), items 9–10 (Cayley first-hit / digit-driven walks). |
+
+---
+
 ## Changelog
 
 - 2026-12-11: Ran HYP-010, 013, 002, 006, 001 (GROK items 39–43). All MISS. SOLUTION.txt empty. Stopped for user co-design before inventing further large batches.
 - 2026-12-11: Ran HYP-015, 016, 017 (GROK items 44–46). All MISS. Added structural ORDER=K+REST facts; omitted string corrected to ORDER[::-1][:21]; ChatGPT self-closure mask-chain logged as external negative; HYP-011/012/014 → rejected/unrelated per user ruling. SOLUTION.txt absent.
+- 2026-12-11: Ran HYP-018 (GROK item 47), lag 28/29 as Cayley baby/giant strides. MISS (528 unique EC, 0 hits; lag-filter walks freeze within 0–2 steps). SOLUTION.txt absent.
