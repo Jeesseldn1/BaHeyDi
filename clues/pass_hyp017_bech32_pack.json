@@ -1,0 +1,68 @@
+{
+  "hyp": "HYP-017",
+  "title": "bech32 pack + address alignment + digit->Base58 maps",
+  "run_at": "2026-12-11T11:08:28+08:00",
+  "offline": true,
+  "selftest": {
+    "pack_roundtrip": true,
+    "digit_map": true,
+    "plant_detected": true,
+    "negative_no_hit": true,
+    "token_values": true,
+    "pass": true
+  },
+  "alignment": {
+    "address": "bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v",
+    "address_len": 42,
+    "token_variants_found_in_address": {
+      "9vw04": [],
+      "9vwo4": [],
+      "9vwO4": []
+    },
+    "token_at_alignments_6_12_31_37": {
+      "6": false,
+      "12": false,
+      "31": false,
+      "37": false
+    },
+    "addr_slices_at_alignments": {
+      "6": "mssp6",
+      "12": "nmduq",
+      "31": "qw83l",
+      "37": "eyy2v"
+    },
+    "mask36_equals_address_minus_checksum": false,
+    "address_minus_checksum_len": 36,
+    "mask_vs_addr_minus_cksum_char_matches_nonstar": 0,
+    "mask_vs_addr_after_hrp_len36_matches_nonstar": 0,
+    "token_bech32_charset_ok": true,
+    "token_bech32_values": [
+      5,
+      12,
+      14,
+      15,
+      21
+    ]
+  },
+  "pack_variants": 24,
+  "ec_after_pack": {
+    "ec_unique": 66,
+    "ec_raw": 104,
+    "wif_windows_unique": 64,
+    "wif_base58_legal": 64,
+    "wif_checksum_valid": 64,
+    "hits": 0
+  },
+  "digit_map_streams": 90,
+  "ec": {
+    "ec_unique": 706,
+    "ec_raw": 824,
+    "wif_windows_unique": 1106,
+    "wif_base58_legal": 1106,
+    "wif_checksum_valid": 64,
+    "hits": 0
+  },
+  "verdict": "MISS",
+  "kill": "0 EC / 0 valid WIF",
+  "note": "wif_checksum_valid in ec_after_pack counts WIFs we constructed from packed bytes (valid by construction); digit-map windows contributed 0 checksum-valid: ec.wif_checksum_valid - ec_after_pack.wif_checksum_valid = 0"
+}

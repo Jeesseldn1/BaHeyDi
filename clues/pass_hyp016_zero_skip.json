@@ -1,0 +1,48 @@
+{
+  "hyp": "HYP-016",
+  "title": "Zero as skip instruction",
+  "run_at": "2026-12-11T11:08:09+08:00",
+  "offline": true,
+  "selftest": {
+    "wif_window_plant": true,
+    "hash_scalar_plant": true,
+    "negative": true,
+    "skip_logic_V3_V1": true,
+    "skip_logic_V4": true,
+    "pass": true
+  },
+  "variants": {
+    "V1_skip_digit0": {
+      "pairs_skipped": 52,
+      "pairs_kept": 473,
+      "streams": 12
+    },
+    "V2_skip_letterO": {
+      "pairs_skipped": 20,
+      "pairs_kept": 505,
+      "streams": 12
+    },
+    "V3_skip_digit0_or_O": {
+      "pairs_skipped": 70,
+      "pairs_kept": 455,
+      "streams": 12
+    },
+    "V4_skip_digit0_and_notO": {
+      "pairs_skipped": 50,
+      "pairs_kept": 475,
+      "streams": 12
+    }
+  },
+  "streams_total": 48,
+  "ec": {
+    "ec_unique": 400,
+    "ec_raw": 400,
+    "wif_windows_unique": 1903,
+    "wif_base58_legal": 473,
+    "wif_checksum_valid": 0,
+    "hits": 0
+  },
+  "verdict": "MISS",
+  "kill": "0 checksum-valid WIF and 0 EC hits across variants",
+  "distinct_from": "Z1-Z4 in pass_mask_public (0 as glyph content / wildcard fill)"
+}

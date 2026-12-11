@@ -1046,3 +1046,16 @@ User authorized full-budget run of the five leading untested leads. Offline EC o
 JSON under `clues/pass_hyp010_reverse_rainbow.json`, `pass_hyp013_privatekeys_page.json`, `pass_hyp002_rainbow_order.json`, `pass_hyp006_mask_geometry.json`, `pass_hyp001_lag_predictive.json`. Registry + GROK items 39–43 updated. No further speculative batch — next round is joint clue-interpretation with the user.
 
 Run stamp: 2026-12-11 10:19 +08
+
+## 2026-12-11 — HYP-015/016/017 (ChatGPT next round)
+
+Offline. **SOLUTION.txt absent.** Structure confirmed: ORDER = (K+REST) rotated, K=ROBMJKHLXQNP; omitted string = ORDER[::-1][:21] (not full reverse); O-helix reproduces; mask = six 5-char nodes (offsets 6..31); token not in address.
+
+| ID | Script | EC unique | Verdict |
+|---|---|---|---|
+| HYP-015 targeted chain (490 seeds, 6 hashes, L<=8, 57 target values) | `tools/pass_hyp015_targeted_chain.py` | 12,235 | MISS — 0 target matches |
+| HYP-016 zero-as-skip (4 variants, 48 streams) | `tools/pass_hyp016_zero_skip.py` | 400 | MISS — 0 checksum-valid WIF |
+| HYP-017 bech32 pack + digit→Base58 | `tools/pass_hyp017_bech32_pack.py` | 706 | MISS |
+
+External notes: ChatGPT self-closure mask chain (360 combos) empty; PBKDF/BIP32 already exhausted (581 EC); ChatGPT's FEDCAP = ORDER[16..21] reversed is off by one (should be 17..22). User ruled curve/block/21,000,001 posts not clues.
+

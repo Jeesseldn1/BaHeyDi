@@ -186,12 +186,12 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 
 ---
 
-## HYP-011 — Author post “21,000,001” (HOLD)
+## HYP-011 — Author post “21,000,001” (rejected / unrelated — user ruling 2026-12-11)
 
 | Field | Content |
 |---|---|
 | **ID** | HYP-011 |
-| **Status** | **UNTESTED / HOLD** (may be casual posting) |
+| **Status** | **rejected / unrelated** — user ruled 2026-12-11 this post is NOT a clue (no tests run) |
 | **Evidence** | https://x.com/GemfinderOfX/status/2131194763277942921 — 2026-12-11 09:10:01 Asia/Singapore — verbatim `21,000,001`. Source: `clues/sources/gemfinderofx-2026-12-11-2131194763277942921.md` |
 | **Hypothesis** | Open questions only: relation to the ~21M BTC supply cap; off-by-one; index; unrelated meme. **Not** established as a hint. |
 | **Prediction** | If intentional: the integer appears as a fixed parameter in a construction already motivated elsewhere. |
@@ -202,12 +202,12 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 
 ---
 
-## HYP-012 — “Art this is art.” secp256k1 vs NIST P-256 curve image (HOLD)
+## HYP-012 — “Art this is art.” secp256k1 vs NIST P-256 curve image (rejected / unrelated — user ruling 2026-12-11)
 
 | Field | Content |
 |---|---|
 | **ID** | HYP-012 |
-| **Status** | **UNTESTED / HOLD** (may be casual posting) |
+| **Status** | **rejected / unrelated** — user ruled 2026-12-11 this post is NOT a clue (no tests run) |
 | **Evidence** | https://x.com/GemfinderOfX/status/2131084865080848834 — 2026-12-11 01:53:20 Asia/Singapore — text `Art this is art.` Image saved `clues/newclue/bitcoin_vs_government_HZMiZBracAEVh1D.jpg`. Decimal `b` **matches** NIST P-256 b. Credit @PiusSprenger. |
 | **Hypothesis** | Open questions: contrast secp256k1 (`y²=x³+7`) vs P-256; reminder of Bitcoin’s curve; unrelated shared art. Does **not** by itself imply ECDLP on the prize pubkey (still rejected as an approach). |
 | **Prediction** | If intentional: a construction that needs the curve equation / P-256 contrast beyond “use secp256k1 for validation”. |
@@ -218,7 +218,7 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 
 ---
 
-## HYP-013 — privatekeys.pw “good starting place” (HOLD)
+## HYP-013 — privatekeys.pw “good starting place” (tested / rejected, item 40)
 
 | Field | Content |
 |---|---|
@@ -234,12 +234,12 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 
 ---
 
-## HYP-014 — “Block 138,725 ifykyk” (HOLD)
+## HYP-014 — “Block 138,725 ifykyk” (rejected / unrelated — user ruling 2026-12-11)
 
 | Field | Content |
 |---|---|
 | **ID** | HYP-014 |
-| **Status** | **UNTESTED / HOLD** (may be casual / off-topic quote-post) |
+| **Status** | **rejected / unrelated** — user ruled 2026-12-11 this post is NOT a clue (no tests run) |
 | **Evidence** | https://x.com/GemfinderOfX/status/2130683588765188429 — 2026-12-09 23:18:48 Asia/Singapore — `Block 138,725 ifykyk`, quoting @FabianoSolana on Clavicular/Satoshi rumours. Block facts: `clues/sources/bitcoin_block_138725.json` (blockstream.info). |
 | **Hypothesis** | Open questions: pointer into that block’s txs/coinbase/time; “ifykyk” cultural aside; unrelated to 9vw04. |
 | **Prediction** | If intentional for the puzzle: some field of block 138725 independently matches another clue without free parameters. |
@@ -252,6 +252,55 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 
 ---
 
+## Structural facts (confirmed against `clues/grid_meta.json`, 2026-12-11)
+
+- `ORDER = TUVWYZROBMJKHLXQNPACDEFGIS` is a keyed alphabet: `K = ROBMJKHLXQNP` (12 letters) + `REST = ACDEFGISTUVWYZ` (14, alphabetical), rotated so T is first: `letter(r,c) = (K+REST)[(c-r-6) mod 26]` (525/525; letter slot `0` = grey O). The letter plane adds no information beyond ORDER.
+- **Correction:** omitted-letter string `SIGFEDCAPNQXLHKJMBORZ` (21 chars, one per row: `ORDER[(25-r)%26]`) = `ORDER[::-1][:21]` — the first 21 letters of the full reverse ORDER (`...YWVUT` omitted because only 21 rows), not the full reverse. `FEDCAP` = `omitted[3:9]` = reversed `ORDER[17..22]` (an external claim of `ORDER[16..21]` was off by one; that slice is `NPACDE`).
+- O-helix (letter-diagonal) = `10219675314392290314`; O at `c=(r+7)%26` every row except row 18 (omitted) → 20 digits. All 26 letters have such a helix (21 digits for T/U/V/W/Y, else 20).
+- Mask `******9vw04********************9vw04`: gap 25 = 5 x len(token) = six 5-char nodes at offsets 6,11,16,21,26,31 (node0 = node5 = token). Token chars are all bech32-valid, values [5,12,14,15,21] (0 → 15); by chance 5/5 ≈ 55% — weak evidence. Token is **not** in the address (HYP-017).
+- External (ChatGPT) mask-as-closed-chain self-closure test (360 param combos, <=60 hops): **0 closures — external negative**, not re-run; weaker than a target-directed walk (HYP-015).
+- PBKDF2/BIP32 pass (`pass_pbkdf_bip32`, 581 EC) already exhausted — not repeated.
+
+---
+
+## HYP-015 — Targeted forward chain to published targets (raw-hash-as-scalar)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-015 |
+| **Status** | **tested / rejected** (item 44): 490 seeds x 6 hashes x L<=8, 0 target matches, 0 EC hits |
+| **Hypothesis** | The Wikipedia chain uses an off-the-shelf hash; a chain from an artifact seed reaches a published target (HASH160 / pubkey / file or post digest) and EC happens only after recovery. |
+| **Test** | `tools/pass_hyp015_targeted_chain.py`: no reduction tables; raw digest fed to next hop; compare every hop to target classes; 32-byte digests as scalars. |
+| **Falsification** | No hop digest equals any target class and 0 EC hits (met). |
+| **Prior work** | Distinct from forward chains (items 12/24/34) and reverse lookup (HYP-010). Does not exclude chains using invented reductions. |
+
+---
+
+## HYP-016 — Zero as skip instruction
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-016 |
+| **Status** | **tested / rejected** (item 45): 4 skip variants, 48 streams, 0 checksum-valid WIF, 0 EC hits |
+| **Hypothesis** | Cells showing `0` (digit 0 and/or grey-O letter slot) are skip instructions; remaining pairs yield a cleaner candidate stream. Refines HYP-008 (referent of "zero"). |
+| **Test** | `tools/pass_hyp016_zero_skip.py`. Distinct from Z1–Z4 (0 as content/wildcard). |
+| **Falsification** | No checksum-valid WIF / EC hit (met). |
+
+---
+
+## HYP-017 — Bech32 5-bit pack, address alignment, digit→Base58 map
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-017 |
+| **Status** | **tested / rejected** (item 46); address-alignment negative logged |
+| **Hypothesis** | "Zero" is a bech32 symbol (value 15) / 0x00 byte rendered as Base58 `1`; token and mask may relate to the 42-char address ("42 columns" reading). |
+| **Test** | `tools/pass_hyp017_bech32_pack.py`: token not in address at any offset; mask36 != address minus checksum; packed 5-bit values as scalar/WIF key; digit d → Base58[d] windows + hash scalars. |
+| **Falsification** | 0 EC / 0 valid WIF (met). |
+
+---
+
 ## Changelog
 
 - 2026-12-11: Ran HYP-010, 013, 002, 006, 001 (GROK items 39–43). All MISS. SOLUTION.txt empty. Stopped for user co-design before inventing further large batches.
+- 2026-12-11: Ran HYP-015, 016, 017 (GROK items 44–46). All MISS. Added structural ORDER=K+REST facts; omitted string corrected to ORDER[::-1][:21]; ChatGPT self-closure mask-chain logged as external negative; HYP-011/012/014 → rejected/unrelated per user ruling. SOLUTION.txt absent.
