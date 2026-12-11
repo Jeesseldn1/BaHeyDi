@@ -63,11 +63,23 @@ Prefer mechanisms that use **relationships between independent artifacts** (mask
 33. Mirror reads (hflip/vflip/180 of 21×50 chars + 21×25 letter/digit matrices; row/col-major + 16 spirals; letters/digits/interleaved; ±rev): 324 streams, 0 WIF windows, **0 checksum-valid; 768 EC, 0**.
 34. Shallow rainbow chains (Wikipedia rainbow-table clue) depths L=1..6, distinct per-column reductions R_i — 18 starts (token, address, helix, 36-char mask, figure starts wikipedia/abcdefgh/passwd/`pass wd`/password, figure words rootroot/myname/linux23/secret/jimbo/bernie/zurich/culture/crypto) × {SHA256, dSHA256} × 5 reduction families [A (int+i) mod n →BE; B same →LE; C cyclic left byte-rotation of h by i; D hex-slice window from char i; E base58-slice 52-char window from i (WIF Base58Check + b58-int + ASCII BE/LE)]; every h_i and x_i tested BE/LE mod n: 180 chains, 4,536 raw / **4,176 unique EC, 0**; 216 WIF windows, **0 Base58Check-valid**. Self-test PASS (planted scalar in h and x, LE-encoded, planted WIF window). **UNTESTED → TESTED empty.** Reverse rainbow-table lookup direction still not run.
 
-## HOLD — logged 2026-12-11, UNTESTED (await user)
+## HOLD — logged 2026-12-11 (partially lifted by user 2026-12-11)
 
-35. Author post `21,000,001` (https://x.com/GemfinderOfX/status/2131194763277942921) — possible supply-cap off-by-one / unrelated. **HOLD.** See HYP-011.
-36. Author post `Art this is art.` + Bitcoin vs Government curve image (secp256k1 y²=x³+7 vs NIST P-256 y²=x³−3x+b; b matches P-256). **HOLD.** Not permission for ECDLP. See HYP-012.
-37. Author post pointing at https://privatekeys.pw/puzzles/9vw04 as a “good starting place”. Snapshot archived. **HOLD.** See HYP-013.
-38. Author post `Block 138,725 ifykyk` (quote-post). Public block facts archived from blockstream.info. **HOLD.** See HYP-014.
+35. Author post `21,000,001` — **HOLD** (user: likely joke). See HYP-011.
+36. Author post `Art this is art.` + secp256k1 vs P-256 image — **HOLD** pending co-design. See HYP-012.
+37. privatekeys.pw starting place — **TESTED as HYP-013** (item 40 below). Snapshot + image compare done.
+38. Author post `Block 138,725 ifykyk` — **HOLD** pending co-design. See HYP-014.
 
-Do **not** run derivations from items 35–38 until the user explicitly asks.
+## Tested 2026-12-11 — top-5 untested leads (user: run; full weekly budget authorized)
+
+39. **HYP-010 reverse rainbow-table LOOKUP** (`tools/pass_hyp010_reverse_rainbow.py` → `clues/pass_hyp010_reverse_rainbow.json`): artifact plaintext space |X|=409 dedup; endpoint tables L=1..6 × {SHA256,dSHA256} × families A–E (24,540 endpoints); target hashes include HASH160/SHA256(pub)/SHA256(post)/page/token/mask/ORDER/helix/FEDCAP/UTXO strings (hex logged, public); reverse walks 6,720; table hits 510 regenerations; direct brainwallet over X included. **6,535 unique EC, 102 WIF checks (0 checksum-valid), 0 hits.** Self-test PASS. Distinct from items 12/24/34 (forward chains). **UNTESTED → TESTED empty.**
+
+40. **HYP-013 privatekeys.pw page** (`tools/pass_hyp013_privatekeys_page.py` → `clues/pass_hyp013_privatekeys_page.json`): UTXO sats 2020760 / 1928356 / 92404 as int/BE/LE/SHA/dSHA/combos/xor/diff; 92404↔9vw04 translation maps; page hint strings; page image fetched (= local `puzzle.jpg` byte-identical). **234 unique EC, 0 hits.** **HOLD → TESTED empty.** Image adds no new grid.
+
+41. **HYP-002 rainbow as ordered sequence** (`tools/pass_hyp002_rainbow_order.py` → `clues/pass_hyp002_rainbow_order.json`): 6 explicit colour-rank orders over {white,pink,blue,grey,purple}; rank-digit / row-reorder / rank-major / column-perm streams; author rainbow-ref inventory (1 emoji, 25 word hits in sources) → ORDER rotate × {1,2,3,5,7} and digit col-rotate. 58 streams. **152 unique EC, 22,518 WIF windows, 0 checksum hits.** Colour-filter already failed (items 1/28/31); this was the ordering reading. **open → TESTED empty.**
+
+42. **HYP-006 mask geometry / 25-gap** (`tools/pass_hyp006_mask_geometry.py` → `clues/pass_hyp006_mask_geometry.json`): anchors 6 and 31 as pair-indices (note 31%25=6); stride-25; next-25; diagonals incl (1,+3)/(1,+4); mask overlay mappings trunc36/scale50/center; flat525 under */token; column residue selectors. 62 streams tested of 171 built. **232 unique EC, 3,509 WIF windows, 0 hits.** Not a repeat of mask-fill items 4/8/20. **role-open → TESTED empty for these coordinate readings.**
+
+43. **HYP-001 lag 28/29 predictive** (`tools/pass_hyp001_lag_predictive.py` → `clues/pass_hyp001_lag_predictive.json` + rates in `research/results/lag_stats.json`): train rows 0..15 / test 16..20; equality + add-k mod 10 + letter-index models; LOO equality; keystream hashes from predictions/residuals. Best held-out acc ≈0.286 (equality on (1,+4)), only mildly above ~0.21 base — **mechanism reading weak/open, not promoted.** **16 unique EC from keystreams, 0 hits.** Rates remain verified structural fact.
+
+**SOLUTION.txt:** absent / empty after all five. No further speculative batch — stop for user co-design of next hypotheses.

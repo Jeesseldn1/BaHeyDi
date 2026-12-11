@@ -1,0 +1,21 @@
+{
+  "hyp": "HYP-013",
+  "title": "privatekeys.pw starting place \u2014 UTXO amounts / page / image",
+  "run_at": "2026-12-11T10:17:10+08:00",
+  "notes": [
+    "fetched 337346 bytes; local_puzzle=337346; equal=True"
+  ],
+  "amts": {
+    "total": 2020760,
+    "a": 1928356,
+    "b": 92404
+  },
+  "totals": {
+    "ec_unique": 234,
+    "ec_raw": 286,
+    "hits": 0
+  },
+  "hit_tags": [],
+  "solution_file_nonempty": false,
+  "verdict": "MISS \u2014 UTXO/page/image-derived scalars 0 matches"
+}

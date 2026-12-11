@@ -24,7 +24,7 @@ Do not assign numeric confidence percentages.
 | Field | Content |
 |---|---|
 | **ID** | HYP-001 |
-| **Status** | partially supported (rates verified); mechanism **open** |
+| **Status** | partially supported (rates verified); mechanism **weak/open** after item 43 predictive test |
 | **Evidence** | Canonical digit matrix from `clues/grid_meta.json`; historical note in `NOTES.md` (BONUS structural finding); schematic [`geometric_lag_relation.svg`](geometric_lag_relation.svg); recalculation [`results/lag_stats.json`](results/lag_stats.json) |
 | **Hypothesis** | Digits of the 21×25 pair matrix, flattened row-major (`i = 25r + c`), show elevated equality at linear lags 28 and 29, which (when `c+3` / `c+4` stay in-range) are the same cells as 2D offsets `(1,+3)` and `(1,+4)`. One possible interpretation is that this encodes a transition rule; another is layout artefact. |
 | **Prediction** | If the rates are real under that representation: lag-28/29 and (1,+3)/(1,+4) equality ≈ 0.21, well above chance 0.10 and above shuffled nulls. If they encode a generative cipher step: a fixed local rule should *predict* held-out digits (not merely correlate). |
@@ -40,7 +40,7 @@ Do not assign numeric confidence percentages.
 | Field | Content |
 |---|---|
 | **ID** | HYP-002 |
-| **Status** | open (ordering reading); colour-filter variants **similar-already-failed** |
+| **Status** | **tested / rejected** for colour-rank order & ORDER-rotation streams (item 41); colour-filter still similar-already-failed |
 | **Evidence** | Author: “I don’t really like rainbows” (`clues/sources/gemfinderofx-2024-12-22.md`); “I don’t like rainbows is a hit” (`…2025-01-13-1878634169410203733.md`); rainbow GIF + table+`#` (`…2026-11-16-2122181658984284485.md`, `…2026-11-24-2125092863038124541.md`) |
 | **Hypothesis** | “Rainbow” may specify an ordered finite sequence / permutation / colour-rank key, not only a colour filter. |
 | **Prediction** | A single, pre-specified colour order maps consistently onto at least two independent artifact regions and improves a predefined validation metric. |
@@ -104,7 +104,7 @@ Do not assign numeric confidence percentages.
 | Field | Content |
 |---|---|
 | **ID** | HYP-006 |
-| **Status** | partially supported (structure verified); role **open** |
+| **Status** | structure verified; coordinate/overlay readings **tested / rejected** (item 42); deeper role still open only with a new claim |
 | **Evidence** | Author mask illustration: `clues/sources/gemfinderofx-2025-01-02.md`. Validator: `research/scripts/validate_mask.py`. Kryo discusses the dual five-character token (“9 ww4” ASR) at 02:01–02:48 in `clues/kryo_ZVqCO1ZCHus_transcript_pt.txt` (K11) — third-party only. |
 | **Hypothesis** | Mask `******9vw04********************9vw04` (36 chars; tokens at offsets 6 and 31; separation 25) may map onto the 25-pair row width or another 36-symbol object. It is **not** established as a WIF template. |
 | **Prediction** | If geometric: the 25-gap is intentional and aligns with an independently fixed 25-wide object. If template: a defined fill rule yields a checksum-valid WIF matching the published pubkey. |
@@ -168,7 +168,7 @@ Do not assign numeric confidence percentages.
 | Field | Content |
 |---|---|
 | **ID** | HYP-010 |
-| **Status** | open / **UNTESTED** (explicitly held) |
+| **Status** | **tested / rejected** for reverse lookup over artifact X + families A–E L=1..6 (item 39) |
 | **Evidence** | Wikipedia-style rainbow tables have a reverse lookup phase; author table+`#` + repeated 🌈. Logged in `GROK_EXPERT_STEP.md` item **34** tail and NOTES HOLD entries (2026-12-11). |
 | **Hypothesis** | Forward chain reductions already failed; a *reverse* lookup (endpoint table → regenerate chain for preimage) might still be the intended reading. |
 | **Prediction** | With a **defined plaintext space** and **endpoint table**, reverse lookup yields a preimage that validates. |
@@ -223,7 +223,7 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 | Field | Content |
 |---|---|
 | **ID** | HYP-013 |
-| **Status** | **UNTESTED / HOLD** |
+| **Status** | **tested / rejected** for UTXO/page/image-derived scalars (item 40); page JPG ≡ puzzle.jpg |
 | **Evidence** | https://x.com/GemfinderOfX/status/2130716105316642937 — 2026-12-10 01:28:00 Asia/Singapore. Links https://privatekeys.pw/puzzles/9vw04. Snapshot: `clues/sources/privatekeys_pw_9vw04_2026-12-11.txt`. |
 | **Hypothesis** | Open questions: pointer to a public dossier; endorsement of that page’s summary; nothing new beyond known artifacts. |
 | **Prediction** | If the page held a *new* exclusive clue, it would appear in the snapshot; current snapshot restates known public facts. |
@@ -248,3 +248,10 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 | **Prior work** | None in exhausted list. |
 | **Next action** | Await user before any on-chain derivation experiments. |
 
+
+
+---
+
+## Changelog
+
+- 2026-12-11: Ran HYP-010, 013, 002, 006, 001 (GROK items 39–43). All MISS. SOLUTION.txt empty. Stopped for user co-design before inventing further large batches.

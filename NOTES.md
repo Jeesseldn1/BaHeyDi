@@ -1030,3 +1030,19 @@ None were previously dedicated entries in NOTES/GROK (only generic privatekeys m
 ### Kryo frames
 - yt-dlp download OK; frames in `clues/kryo_frames/` (640×360).
 - Frame-verified highlights: «42 COLUNAS DE TUDO»; `FEDCAP` + other letter-strings in `dados.txt` (OCR uncertain for some); violet=numbers-only note; Caesar `cifra_personalizada` code; Vigenère site112 with password field `abc`.
+
+## 2026-12-11 — Top-5 hypothesis tests (HYP-010, 013, 002, 006, 001)
+
+User authorized full-budget run of the five leading untested leads. Offline EC oracle only. **SOLUTION.txt absent/empty.**
+
+| ID | Script | EC unique | WIF | Verdict |
+|---|---|---|---|---|
+| HYP-010 | `tools/pass_hyp010_reverse_rainbow.py` | 6535 | 102 (0 valid) | MISS — reverse lookup empty |
+| HYP-013 | `tools/pass_hyp013_privatekeys_page.py` | 234 | — | MISS — UTXO/page/image empty; JPG ≡ puzzle.jpg |
+| HYP-002 | `tools/pass_hyp002_rainbow_order.py` | 152 | 22518 windows | MISS — order/permutation streams empty |
+| HYP-006 | `tools/pass_hyp006_mask_geometry.py` | 232 | 3509 windows | MISS — mask-as-coordinates empty |
+| HYP-001 | `tools/pass_hyp001_lag_predictive.py` | 16 | — | MISS — predictive acc≤0.286; mechanism weak/open |
+
+JSON under `clues/pass_hyp010_reverse_rainbow.json`, `pass_hyp013_privatekeys_page.json`, `pass_hyp002_rainbow_order.json`, `pass_hyp006_mask_geometry.json`, `pass_hyp001_lag_predictive.json`. Registry + GROK items 39–43 updated. No further speculative batch — next round is joint clue-interpretation with the user.
+
+Run stamp: 2026-12-11 10:19 +08

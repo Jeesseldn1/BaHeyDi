@@ -1,0 +1,4 @@
+# privatekeys.pw puzzle image
+# URL: https://privatekeys.pw/images/puzzles/9vw04.jpg
+# Fetched 2026-12-11: 337346 bytes, SHA256 matches clues/puzzle.jpg (byte-identical).
+# Not stored twice; use clues/puzzle.jpg.

@@ -1,0 +1,18 @@
+{
+  "hyp": "HYP-006",
+  "title": "Mask geometry / 25-gap as coordinates",
+  "run_at": "2026-12-11T10:17:09+08:00",
+  "mask": "******9vw04********************9vw04",
+  "anchor_note": "token starts 6 and 31; 31%25=6 so both select pair-column 6",
+  "n_streams_built": 171,
+  "n_streams_tested": 62,
+  "totals": {
+    "ec_unique": 232,
+    "ec_raw": 248,
+    "wif_windows": 3509,
+    "hits": 0
+  },
+  "hit_tags": [],
+  "solution_file_nonempty": false,
+  "verdict": "MISS \u2014 mask-geometry streams 0 matches"
+}
