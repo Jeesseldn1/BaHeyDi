@@ -62,3 +62,12 @@ Prefer mechanisms that use **relationships between independent artifacts** (mask
 32. 9vw04-as-literal-zero dual embed: literal `9vw04`/`9vwO4` impossible in Base58 WIF (0/O excluded); base58-safe `9vwo4` embedded twice in K/L/5 skeletons, fill from base58 flat/letters/digits/helix + ≤3-char wildcard: **3,000,001 skeletons tested (capped), 0 checksum-valid, 0 EC**.
 33. Mirror reads (hflip/vflip/180 of 21×50 chars + 21×25 letter/digit matrices; row/col-major + 16 spirals; letters/digits/interleaved; ±rev): 324 streams, 0 WIF windows, **0 checksum-valid; 768 EC, 0**.
 34. Shallow rainbow chains (Wikipedia rainbow-table clue) depths L=1..6, distinct per-column reductions R_i — 18 starts (token, address, helix, 36-char mask, figure starts wikipedia/abcdefgh/passwd/`pass wd`/password, figure words rootroot/myname/linux23/secret/jimbo/bernie/zurich/culture/crypto) × {SHA256, dSHA256} × 5 reduction families [A (int+i) mod n →BE; B same →LE; C cyclic left byte-rotation of h by i; D hex-slice window from char i; E base58-slice 52-char window from i (WIF Base58Check + b58-int + ASCII BE/LE)]; every h_i and x_i tested BE/LE mod n: 180 chains, 4,536 raw / **4,176 unique EC, 0**; 216 WIF windows, **0 Base58Check-valid**. Self-test PASS (planted scalar in h and x, LE-encoded, planted WIF window). **UNTESTED → TESTED empty.** Reverse rainbow-table lookup direction still not run.
+
+## HOLD — logged 2026-12-11, UNTESTED (await user)
+
+35. Author post `21,000,001` (https://x.com/GemfinderOfX/status/2131194763277942921) — possible supply-cap off-by-one / unrelated. **HOLD.** See HYP-011.
+36. Author post `Art this is art.` + Bitcoin vs Government curve image (secp256k1 y²=x³+7 vs NIST P-256 y²=x³−3x+b; b matches P-256). **HOLD.** Not permission for ECDLP. See HYP-012.
+37. Author post pointing at https://privatekeys.pw/puzzles/9vw04 as a “good starting place”. Snapshot archived. **HOLD.** See HYP-013.
+38. Author post `Block 138,725 ifykyk` (quote-post). Public block facts archived from blockstream.info. **HOLD.** See HYP-014.
+
+Do **not** run derivations from items 35–38 until the user explicitly asks.

@@ -40,6 +40,8 @@ Canonical clue data:
 | [`clues/post_2024-12-21.txt`](clues/post_2024-12-21.txt) | Announcement text. |
 | [`clues/sources/`](clues/sources/) | Archived author posts (verbatim). |
 | [`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt`](clues/kryo_ZVqCO1ZCHus_transcript_pt.txt) | KryoTutorias YouTube transcript (tactiq.io, PT, auto-ASR). |
+| [`clues/kryo_frames/`](clues/kryo_frames/) | Extracted video frames (360p) + README. |
+| [`clues/newclue/`](clues/newclue/) | Newer author media (e.g. curve comparison image). |
 
 `CLAUDE_*.md` files are research briefs prepared for external review.
 

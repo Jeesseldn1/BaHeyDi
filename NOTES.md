@@ -1014,3 +1014,19 @@ Documentation / reproducibility pass only. No private keys, WIF, or candidates g
 - Noted Kryo third-party negatives (image MD5/SHA-256; Caesar on first-row letter+digit shifts; Vigenère with on-screen key) — not reproduced here; cross-linked to GROK_EXPERT_STEP / caesar passes.
 - “53 dígitos” after “42×21” remains U (inconsistent arithmetic); canonical 21×50 unchanged.
 - No puzzle runs.
+
+## 2026-12-11 — New author posts + Kryo frames (docs only; HOLD)
+
+**No puzzle tests / no candidates.**
+
+### Author posts (X API; times Asia/Singapore)
+- `21,000,001` — 2026-12-11 09:10:01 — https://x.com/GemfinderOfX/status/2131194763277942921 — HYP-011 HOLD
+- `Art this is art.` — 2026-12-11 01:53:20 — https://x.com/GemfinderOfX/status/2131084865080848834 — image `clues/newclue/bitcoin_vs_government_HZMiZBracAEVh1D.jpg`; P-256 b match — HYP-012 HOLD
+- privatekeys.pw starting place — 2026-12-10 01:28:00 — https://x.com/GemfinderOfX/status/2130716105316642937 — snapshot `clues/sources/privatekeys_pw_9vw04_2026-12-11.txt` — HYP-013 HOLD
+- `Block 138,725 ifykyk` — 2026-12-09 23:18:48 — https://x.com/GemfinderOfX/status/2130683588765188429 — facts `clues/sources/bitcoin_block_138725.json` — HYP-014 HOLD
+
+None were previously dedicated entries in NOTES/GROK (only generic privatekeys mention).
+
+### Kryo frames
+- yt-dlp download OK; frames in `clues/kryo_frames/` (640×360).
+- Frame-verified highlights: «42 COLUNAS DE TUDO»; `FEDCAP` + other letter-strings in `dados.txt` (OCR uncertain for some); violet=numbers-only note; Caesar `cifra_personalizada` code; Vigenère site112 with password field `abc`.

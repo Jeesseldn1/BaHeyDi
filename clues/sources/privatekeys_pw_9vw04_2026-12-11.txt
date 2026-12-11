@@ -1,0 +1,57 @@
+# Text snapshot of https://privatekeys.pw/puzzles/9vw04
+# Fetched: 2026-12-11 Asia/Singapore via WebFetch (direct curl hit Cloudflare block)
+# Purpose: research archive of the public directory page linked by the author
+
+Gem Finder's 9vw04 Puzzle - Private Keys Directory
+
+# Gem Finder's 9vw04 Puzzle
+
+### Description
+
+9vw04 is an unsolved Bitcoin WIF puzzle published by Gem Finder on December 21, 2024. The announcement says that everything needed to recover the private key is contained in its short message and attached coloured character grid.
+
+### Prize Wallet
+
+W bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v
+
+- Current balance: 0.0202076 BTC (2,020,760 sats).
+- The balance consists of two unspent outputs: 1,928,356 and 92,404 sats.
+- The address has not spent any funds since November 28, 2024, before the puzzle was published.
+- The prize and unsolved status were verified on-chain on November 23, 2026.
+
+### What Is Published
+
+Target format: Bitcoin Wallet Import Format (WIF)
+Puzzle text: 9vw04
+Grid: 21 visible rows of 50 alternating letters and digits, coloured by character pair
+Public key: 039d7ce87733444acfde33960964344d8201d2d92ccdad0f5045e40fdcf963475b
+
+The public key was exposed by spends made from the same address before the puzzle began. It is not a solution, but it provides an exact offline oracle: derive the compressed public key from a candidate WIF and compare it with the published value, then confirm that it produces the prize address.
+
+### Grid Observations
+
+- Letters and digits alternate throughout the 1,050 visible characters.
+- The letters follow one repeating alphabet order beginning with T.
+- Colour is assigned by pairs rather than independently to every character.
+- Most pairs use white and pink; pairs beginning with M or G are blue, N pairs are lavender, and O pairs are grey.
+- The bottom row touches the image edge, so the visible grid may be a cropped part of a longer sequence.
+
+### Published Hints
+
+| Date | Hint |
+| --- | --- |
+| December 22, 2024 | The author says he does not like rainbows. |
+| January 1, 2025 | All clues are already in the original post. |
+| January 2, 2025 | 9vw04 appears twice in a masked private-key example. |
+| January 4, 2025 | Every word may be a clue; sometimes it must be viewed “in the mirror”. |
+| January 5, 2025 | A small detail has been overlooked; the required result is a WIF. |
+| January 9, 2025 | No software is required: “just your Brian” and the original post. |
+| January 13, 2025 | WIF, the rainbow remark, Daniel Shanks and baby-step giant-step are important. |
+| January 13, 2025 | The incorrect spelling is intentional. |
+| March 1, 2026 | Every Nth character may reveal a fixed-interval skip cipher. |
+
+9vw04 cannot be copied literally into a WIF: Base58 excludes the character 0, and the author’s 36-character mask is shorter than a 51- or 52-character WIF. The repeated token, spelling, mirror, colours and skip interval therefore remain clues to a transformation rather than known key positions.
+
+The Daniel Shanks reference is a published clue, not a disclosed private-key range. The author also said that no software was needed, so there is no evidence that an unrestricted baby-step giant-step search is intended.
+
+Page image (linked): https://privatekeys.pw/images/puzzles/9vw04.jpg

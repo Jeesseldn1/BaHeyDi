@@ -1,0 +1,15 @@
+{
+  "height": 138725,
+  "id": "0000000000000798115f302cb5f71cfc4146b0f21b61f1461537e91dfe28483c",
+  "timestamp_unix": 1311995278,
+  "timestamp_utc": "2011-07-30T03:07:58Z",
+  "timestamp_asia_singapore": "2011-07-30T11:07:58+08:00",
+  "tx_count": 92,
+  "size": 41397,
+  "weight": 165588,
+  "merkle_root": "6276708f0527c6d403d34815cbd45ad0c040eb5667b9c97a97e88ac12a80ea9e",
+  "previousblockhash": "0000000000000821cc0f4ff9c3ef6d5bb69802641032883de665b378feb6d922",
+  "source": "https://blockstream.info/api/block-height/138725 and https://blockstream.info/api/block/<hash>",
+  "fetched": "2026-12-11 Asia/Singapore",
+  "note": "Public explorer facts only. No interpretation as a puzzle solution."
+}

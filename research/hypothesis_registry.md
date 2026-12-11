@@ -153,13 +153,13 @@ Do not assign numeric confidence percentages.
 |---|---|
 | **ID** | HYP-009 |
 | **Status** | unresolved (third-party / possible miscount); **canonical grid remains 21×50 glyphs** |
-| **Evidence** | Verbatim tactiq transcript [`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt`](../clues/kryo_ZVqCO1ZCHus_transcript_pt.txt) at **04:00.720–04:06.239**: «tem 42 colunas e 21 linhas isso dá 53 dígitos». Summary also in `clues/close_solver_search.md`. **Spoken text is now on file**; live API fetch is no longer required for wording. Frames still missing. |
+| **Evidence** | Transcript «tem 42 colunas e 21 linhas isso dá 53 dígitos»; `dados.txt` frame «42 COLUNAS DE TUDO» (`clues/kryo_frames/frame_03m29s.jpg`). Digit-only canvas ~42-wide (`frame_03m08s.jpg`). Canonical audit remains 21×50 glyphs. |
 | **Hypothesis** | Kryo’s 42 may mean a different unit (selected columns, cropped region, pairs-minus-something, OCR window) — or a counting error. The spoken “53 dígitos” cannot be `42×21` (882) and must not be used as a premise (ASR or slip). |
 | **Prediction** | If verifiable: a defined counting rule on `puzzle.jpg` yields 42 columns without changing the audited 50 glyph slots. |
 | **Test** | Re-watch / re-count with screenshots; do not alter canonical dimensions to fit. |
 | **Falsification** | No counting rule yields 42; treat as erroneous third-party count. |
 | **Prior work** | Repository audit: `clues/pass_grid_audit.json` (21×50 PASS). Related Kryo table: K01–K11 in research findings §B2. |
-| **Next action** | Obtain video frames showing what he counted as a “coluna”; keep U-grade until then. |
+| **Next action** | Optionally re-count digit-only vs glyph slots on `puzzle.jpg`; do not change canonical dimensions without evidence. |
 
 ---
 
@@ -182,3 +182,69 @@ Do not assign numeric confidence percentages.
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.
+
+
+---
+
+## HYP-011 — Author post “21,000,001” (HOLD)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-011 |
+| **Status** | **UNTESTED / HOLD** (may be casual posting) |
+| **Evidence** | https://x.com/GemfinderOfX/status/2131194763277942921 — 2026-12-11 09:10:01 Asia/Singapore — verbatim `21,000,001`. Source: `clues/sources/gemfinderofx-2026-12-11-2131194763277942921.md` |
+| **Hypothesis** | Open questions only: relation to the ~21M BTC supply cap; off-by-one; index; unrelated meme. **Not** established as a hint. |
+| **Prediction** | If intentional: the integer appears as a fixed parameter in a construction already motivated elsewhere. |
+| **Test** | None while HOLD. If later authorised: only tests that use 21000001 as a pre-registered parameter of an independent construction. |
+| **Falsification** | No independent artifact uses the integer; or author context shows non-puzzle posting. |
+| **Prior work** | Not previously logged as its own experiment. |
+| **Next action** | Await user before any run. |
+
+---
+
+## HYP-012 — “Art this is art.” secp256k1 vs NIST P-256 curve image (HOLD)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-012 |
+| **Status** | **UNTESTED / HOLD** (may be casual posting) |
+| **Evidence** | https://x.com/GemfinderOfX/status/2131084865080848834 — 2026-12-11 01:53:20 Asia/Singapore — text `Art this is art.` Image saved `clues/newclue/bitcoin_vs_government_HZMiZBracAEVh1D.jpg`. Decimal `b` **matches** NIST P-256 b. Credit @PiusSprenger. |
+| **Hypothesis** | Open questions: contrast secp256k1 (`y²=x³+7`) vs P-256; reminder of Bitcoin’s curve; unrelated shared art. Does **not** by itself imply ECDLP on the prize pubkey (still rejected as an approach). |
+| **Prediction** | If intentional: a construction that needs the curve equation / P-256 contrast beyond “use secp256k1 for validation”. |
+| **Test** | None while HOLD. |
+| **Falsification** | Image is generic crypto art with no puzzle linkage beyond posting. |
+| **Prior work** | ECDLP-on-pubkey already rejected in `GROK_EXPERT_STEP.md` reject list. |
+| **Next action** | Await user before any run. |
+
+---
+
+## HYP-013 — privatekeys.pw “good starting place” (HOLD)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-013 |
+| **Status** | **UNTESTED / HOLD** |
+| **Evidence** | https://x.com/GemfinderOfX/status/2130716105316642937 — 2026-12-10 01:28:00 Asia/Singapore. Links https://privatekeys.pw/puzzles/9vw04. Snapshot: `clues/sources/privatekeys_pw_9vw04_2026-12-11.txt`. |
+| **Hypothesis** | Open questions: pointer to a public dossier; endorsement of that page’s summary; nothing new beyond known artifacts. |
+| **Prediction** | If the page held a *new* exclusive clue, it would appear in the snapshot; current snapshot restates known public facts. |
+| **Test** | Compare snapshot to existing `NOTES.md` / sources — documentation only (done). No grind. |
+| **Falsification** | Page adds no mechanism beyond archived hints. |
+| **Prior work** | Generic “privatekeys” mention in NOTES status checks; not previously a dedicated lead. |
+| **Next action** | Await user; treat as pointer, not a new cipher. |
+
+---
+
+## HYP-014 — “Block 138,725 ifykyk” (HOLD)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-014 |
+| **Status** | **UNTESTED / HOLD** (may be casual / off-topic quote-post) |
+| **Evidence** | https://x.com/GemfinderOfX/status/2130683588765188429 — 2026-12-09 23:18:48 Asia/Singapore — `Block 138,725 ifykyk`, quoting @FabianoSolana on Clavicular/Satoshi rumours. Block facts: `clues/sources/bitcoin_block_138725.json` (blockstream.info). |
+| **Hypothesis** | Open questions: pointer into that block’s txs/coinbase/time; “ifykyk” cultural aside; unrelated to 9vw04. |
+| **Prediction** | If intentional for the puzzle: some field of block 138725 independently matches another clue without free parameters. |
+| **Test** | None while HOLD. Facts-only archive already recorded (height, hash, time, tx_count). |
+| **Falsification** | No link to puzzle artifacts beyond the post existing. |
+| **Prior work** | None in exhausted list. |
+| **Next action** | Await user before any on-chain derivation experiments. |
+
