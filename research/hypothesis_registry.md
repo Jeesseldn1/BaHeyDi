@@ -209,6 +209,20 @@ Do not assign numeric confidence percentages.
 
 ---
 
+## HYP-036 — Constraint solve for the cell->symbol map f(letter, digit[, r, c]) (+ read orders, + multi-pair)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-036 (a: f-family, row-major gap 25; b: Claude "BSGS combine" + whole family under 10 read orders) |
+| **Status** | **tested / rejected** (`research/scripts/hyp036_pair_symbol_solve.py`, `hyp036b_read_orders.py`; logs `research/legend_2026-12-11/hyp036*.json`) |
+| **Family** | idx = (a*I + b*D + g*Mrow + h*Col + k) mod |A|; I = ORDER index, D = digit, Mrow = (25-r) mod 26 (missing-letter index), a in {0,1,-1,10}, b in {0,1,-1,10,26}, g,h in {0,1,-1}; A in {Base58 (target 9vwo4), 0-9A-Za-z, A-Za-z0-9, ORDER+digits, digits+ORDER (case-insens)} = 855 f. Contains B58[(10I+D)%58], B58[(26D+I)%58] (Claude BSGS combine and swapped), digit-as-step I+-D, +-Mrow offsets. Pure-ORDER / pure-digit alphabets excluded by construction (cannot spell 9vw04). k solved per placement (k=0 = parameter-free tier). |
+| **Placements** | 496 wrap placements (p and p+25 in row-major, 5-symbol windows incl. row-end wrap) incl. 420 in-row adjacent-row same-column; plus 9 other read orders in HYP-036b: RM_rev, CM, CM_rev, BSGS(m=23), BSGS_rev, ORDER_row, ORDER_col, ZZ_row, ZZ_col. |
+| **Result** | **0 of 855 f survive all 10 anchor chars (k free or k=0) in any order.** Best partial under one k: 6/10 (RM), 7/10 (ORDER_row) = null level (shuffled-grid mean 5.8, p95 6.0, max 7; 300 digit-shuffles + 300 pair-shuffles for RM; 12+12 for the 10-order union, where 7 also appears in 17-33% of nulls). Null strict survivors: 0. Claude maps: 0 exact 9vwo4 in all 10 orders x 2 maps; best dual partial 3-4/10; WIF windows 0 checksum-valid; 0 address hits. Full read of all 855 f on the real grid (row- and column-major): 0 token, 0 mask, 14,703 WIF-shaped windows, 0 valid. Multi-pair (2 or 3 pairs -> 1 symbol, 7 combiners, all alignments, same anchors 25 symbols = k rows apart): 0 survivors, best 4/10 vs null mean 4.6-4.8, p95 5. |
+| **Structural finding** | In row-major order p and p+25 are the same column in adjacent rows, and letters there differ by exactly one ORDER step (26 vs 25). Any f using the letter gives different symbols at the two anchors unless it cancels the row via Mrow (I - Mrow = col+1 mod 26), which discards the letter and leaves only column position + digit; digits at both anchors would then have to coincide by luck. A 10-character dual anchor is therefore not producible by one-symbol-per-pair f of this kind. |
+| **Next action** | Do not extend the f-family with more coefficients (multiple-testing noise: null already reaches 6-7/10). The 25-apart anchor is probably NOT a same-column pair relation in pair space; it may live in the final WIF string only (after selection/compaction), so the open problem is the selection/compaction map, not f. |
+
+---
+
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.
@@ -533,3 +547,5 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 - 2026-12-11: AI-consult round 2b ChatGPT cell→symbol maps. Script `research/scripts/round2b_chatgpt_maps.py`; report `research/ai_consult_2026-12-11/round2b_chatgpt_maps.md`. Added HYP-029..033 — all rejected (C claim factually false: (−r) mod 26 is row start; omitted index = (25−r) mod 26). No exact 9vw04; m4/m5 VW excess trivial. SOLUTION.txt absent.
 
 - 2026-12-11: HYP-035 legend-forced procedures (HYP-020 concrete + HYP-023 hash framing): 936 procedures, 0 anchors, 0 WIF-valid, 0 address hits. SOLUTION.txt absent.
+
+- 2026-12-11: HYP-036 constraint solve of cell->symbol f (855 f, 10 read orders, Claude BSGS-combine maps, multi-pair 2/3->1): 0 survivors, partials at null level, 0 WIF-valid, 0 address hits. SOLUTION.txt absent.

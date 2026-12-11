@@ -1,0 +1,137 @@
+{
+  "hyp": "HYP-036",
+  "run_at": "2026-12-11T15:58:40+08:00",
+  "offline": true,
+  "self_test": {
+    "planted_found": true,
+    "random_best_below_10": true
+  },
+  "n_f": 855,
+  "coef_family": {
+    "a_I": [
+      0,
+      1,
+      -1,
+      10
+    ],
+    "b_D": [
+      0,
+      1,
+      -1,
+      10,
+      26
+    ],
+    "g_Mrow": [
+      0,
+      1,
+      -1
+    ],
+    "h_col": [
+      0,
+      1,
+      -1
+    ]
+  },
+  "alphabets": {
+    "B58": "9vwo4",
+    "AN62_digfirst": "9vw04",
+    "AN62_letfirst": "9vw04",
+    "ORDER36": "9VW04",
+    "DIG36": "9VW04"
+  },
+  "placements": {
+    "wrap_gap25": 496,
+    "inrow_adjacent_rows": 420
+  },
+  "real": {
+    "strict": 0,
+    "strict_k0": 0,
+    "best": 6,
+    "best_inrow": 6
+  },
+  "real_survivors": [],
+  "real_groups": {
+    "best": 4,
+    "strict": []
+  },
+  "n_null": 300,
+  "null": {
+    "digit_shuffle": {
+      "strict_f": {
+        "mean": 0.0,
+        "max": 0,
+        "p95": 0.0
+      },
+      "strict_k0": {
+        "mean": 0.0,
+        "max": 0,
+        "p95": 0.0
+      },
+      "best_of10": {
+        "mean": 5.84,
+        "max": 7,
+        "p95": 6.050000000000011
+      },
+      "best_inrow": {
+        "mean": 5.743333333333333,
+        "max": 7,
+        "p95": 6.0
+      },
+      "frac_null_best>=real": 0.79
+    },
+    "pair_shuffle": {
+      "strict_f": {
+        "mean": 0.0,
+        "max": 0,
+        "p95": 0.0
+      },
+      "strict_k0": {
+        "mean": 0.0,
+        "max": 0,
+        "p95": 0.0
+      },
+      "best_of10": {
+        "mean": 5.773333333333333,
+        "max": 7,
+        "p95": 6.0
+      },
+      "best_inrow": {
+        "mean": 5.723333333333334,
+        "max": 7,
+        "p95": 6.0
+      },
+      "frac_null_best>=real": 0.7433333333333333
+    }
+  },
+  "null_groups": {
+    "digit_shuffle": {
+      "best_of10": {
+        "mean": 4.84,
+        "max": 6,
+        "p95": 5.0
+      },
+      "strict_any": 0,
+      "n": 100
+    },
+    "pair_shuffle": {
+      "best_of10": {
+        "mean": 4.57,
+        "max": 6,
+        "p95": 5.0
+      },
+      "strict_any": 0,
+      "n": 100
+    }
+  },
+  "full_read_all_family_members_real_grid": {
+    "n_f": 855,
+    "tok": 0,
+    "mask36": 0,
+    "wif_cand": 14703,
+    "wif_valid": 0,
+    "hits": 0
+  },
+  "solution_file_nonempty": false,
+  "seconds": 305.8,
+  "verdict": "MISS"
+}

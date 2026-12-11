@@ -1126,3 +1126,9 @@ Script `research/scripts/hyp020_legend_procedures.py`, log `research/legend_2026
 936 legend-forced procedures (base x read order incl. BSGS x select N/I drop/keep x transpose x Shanks case), 450 unique strings:
 0 occurrences of 9vw04/9v0w4 anywhere, 0 mask windows, 2,308 WIF windows (0 checksum-valid), 10,052 hash->EC keys (0 hits). SOLUTION.txt absent.
 Conclusion: face-value symbols + legend ops cannot produce the anchor; the cell->symbol map is the remaining unknown.
+
+## 2026-12-11 — HYP-036: constraint solve for cell->symbol map f — MISS
+Scripts `research/scripts/hyp036_pair_symbol_solve.py`, `hyp036b_read_orders.py`; logs `research/legend_2026-12-11/hyp036*.json`.
+855 f (ORDER idx, digit, missing-letter offset, column; 5 alphabets incl. Base58 and Claude's B58[(10I+D)%58] / B58[(26D+I)%58]),
+dual 9vw04 anchors 25 apart (row-major + 9 other read orders): 0 survivors with k free or k=0; best partial 6-7/10 = null (shuffled grids 5.8 mean, 7 max).
+Multi-pair 2/3->1: 0 survivors. Full read: 0 token, 0 mask, 0 checksum-valid WIF, 0 address hits. SOLUTION.txt absent.
