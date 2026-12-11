@@ -975,3 +975,8 @@ Checked: each family gives 6 distinct column outputs, and the 5 families are pai
 **Counts.** 180 chains (18 × 2 × 5). EC scalar checks: **4,536 raw, 4,176 unique** (A 864, B 720, C 792, D 792, E 1,008 marginal unique). Family-E WIF windows: **216 checksum checks, 0 Base58Check-valid.** **Hits: 0. No SOLUTION.txt.** No cap was needed (far below 200k).
 
 **Status:** the shallow-depth / distinct-per-column *forward* rainbow-chain idea (exhausted item 34) is **UNTESTED → TESTED empty**. Still not run: the reverse rainbow-table *lookup* direction (target hash → stored chain endpoints), which needs a defined reduction-to-plaintext space and endpoint table that the archive does not specify.
+
+## 2026-12-11 — HOLD: no further Gem Finder runs until Grok Expert findings
+- Item 34 (forward shallow rainbow, depth 1–6, distinct per-column R_i) is TESTED empty (commit 5adfbe7).
+- Reverse rainbow-table lookup (start from target hash → look for chain endpoints → regenerate) remains UNTESTED: needs a defined plaintext space and endpoint table the archive does not specify.
+- User instruction (2026-12-11): do NOT run further tests yet. When Grok Expert delivers new findings/leads, LOG them all together with the reverse-lookup angle as untested candidates — do not execute until explicitly asked.
