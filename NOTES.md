@@ -1089,3 +1089,9 @@ Overlooked / under-logged (now in `clues/sources/`):
 - Checked and dismissed as noise: Nov 30 surname screenshot, Dec 5/Dec 9 opinion/quantum posts, Jul 2026 "another gem finder" meme GIF, Feb 12 2026 "brute force a bitcoin private key" (meme-coin engagement bait with no follow-up), Dec 12 2024 personal Bitcoin post.
 - Third-party corrections: a reply claiming the pubkey is unexposed is wrong (exposed by pre-puzzle spends; our oracle is right); @nossAAposta had already posted the full 26-letter hidden column `SIGFEDCAPNQXLHKJMBORZYWVUT` on 2026-12-02 (= reversed ORDER; matches our model).
 - Limitation: author *originals* 2024-12-01 → 2026-02-11 not paged exhaustively (thread-scoped + keyword searches found nothing there).
+
+## 2026-12-11 — @solver1998 / Nov 27 BINGO thread archived (docs only; no tests)
+
+- Solver-reply follow-up to the author timeline audit. Source: `clues/sources/solver1998-2026-11-27-bingo-thread.md`; addendum: `research/solver1998_bingo_thread_2026-12-11.md`; jump-sequence photo: `clues/newclue/audit_2026-12-11/solver1998-jump-sequence-HYJNsc0acAArUZh.jpg`.
+- AUTHOR-CONFIRMED: BINGO (2126384850781475133) replies to solver1998's zero/lowercase question (2126348631272018331). SOLVER-ONLY: the "3 missing n → 3 types of jumps" post (2126634828091240788) came ~16.5 h *after* the BINGO as a reply to it; reply_count 0, author never answered. Author never replied to solver1998 anywhere else (`from:GemfinderOfX to:solver1998` = BINGO only).
+- Missing-n count (3) matches the Jan 13 2025 text, but no author-stated stride values exist. **HYP-019: NO-GO** (inventing three jumps = speculative numerology). Stall unchanged.
