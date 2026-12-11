@@ -443,9 +443,61 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 | **Result** | T1 both=0, one=0 (no passing `(r,c)`). T2 both-any=0. T3 linear/torus both=0, one=0. T4 impossible (0). VW-aligned letter windows exist (20) but none have digits `9**04`. Uniform null degenerate (always 0); DLLDD same-shape null both-rows frac>0 = 0, one-row frac>0 = 0.001. |
 | **Falsification met** | Yes under face-value letter-or-digit supply. Gap-25 arithmetic stands; placement does not. |
 
+## HYP-029 — Cell→symbol map A: S = O[(k+d) mod 26] (ChatGPT)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-029 |
+| **Status** | **tested / rejected** (2026-12-11 AI-consult round 2b) |
+| **Hypothesis** | Each cell emits the ORDER letter at index (k+d) mod 26; the letter stream carries the anchors. |
+| **Result** | VW adjacent in-row 0 (null ≈0.8–1.4, p=1.0). Exact 9vw04 0 (letters-only stream cannot contain digits). Mask36 0; checksum-valid 0. |
+
+---
+## HYP-030 — Cell→symbol map B: S = (d+k) mod 10 (ChatGPT)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-030 |
+| **Status** | **tested / rejected** (2026-12-11 AI-consult round 2b) |
+| **Hypothesis** | Each cell emits digit (d+k) mod 10; the digit stream carries the anchors. |
+| **Result** | 9xx04 in-row 0 (null ≈0.4–0.5, p=1.0). Exact 9vw04 0 (digits-only stream cannot contain letters). Mask36 0; checksum-valid 0. |
+
+---
+## HYP-031 — Claim C: omitted ORDER letter per row has index m_r = (−r) mod 26 (ChatGPT)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-031 |
+| **Status** | **rejected (factual)** (2026-12-11 AI-consult round 2b) |
+| **Hypothesis** | The per-row omitted ORDER index is (−r) mod 26. |
+| **Result** | False. (−r) mod 26 is the row-START index (repo row_start_rule). Actual omitted letters r=0..20: SIGFEDCAPNQXLHKJMBORZ, indices 25..5 = (25−r) mod 26. |
+
+---
+## HYP-032 — Variants using actual m_r: (d±m_r)%10, (d+k+m_r)%10, O[(k±m_r)%26], O[(k+d+m_r)%26]
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-032 |
+| **Status** | **tested / rejected** (2026-12-11 AI-consult round 2b) |
+| **Hypothesis** | Adding the real per-row missing index gives a cell→symbol map that places the anchors. |
+| **Result** | Digit variants 9xx04: m1 0, m2 1 (p≈0.39), m3 2 (p≈0.08). Letter variants VW: m4 20, m5 21 — trivial constant ORDER shifts of the letter rows (m5 makes all rows identical); m6 0. Exact/dual 9vw04 0 everywhere. Mask36 0; checksum-valid 0. |
+| **Note** | m4/m5 p=0.002 vs letter-shuffled null only reflects that rows follow ORDER; not evidence. |
+
+---
+## HYP-033 — Combination: B digits at window pos 0,3,4 + A letters at pos 1,2 (extra choice)
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-033 |
+| **Status** | **tested / rejected** (2026-12-11 AI-consult round 2b) |
+| **Hypothesis** | Mixing B at digit positions and A at letter positions of a 5-cell window spells 9vw04. |
+| **Result** | Exact in-row 0, dual same-column 0 (null ≈0). Best windows match 3/5 positions. Not parameter-free (position-type choice added). |
+
+---
 ---
 ## Changelog (append)
 
 - 2026-12-11: AI-consult round 2 anchor geometry (ChatGPT gap-25 same-column dual windows). Report `research/ai_consult_2026-12-11/round2_anchor_geometry.md`. HYP-028 tested/rejected — T1/T2/T3 all 0 passing windows; T4 structurally impossible. SOLUTION.txt untouched.
 - 2026-12-11: AI-consult round 1 case rules (Claude R1 keyed/REST; both-AIs R2 colour; ChatGPT R3 half-sequence; R4 parity). Script `research/scripts/round1_case_rules.py`; report `research/ai_consult_2026-12-11/round1_case_rules.md`. Added HYP-024..027 — all tested/rejected (0 checksum-valid WIF, 0 address hits). ORDER decomposition holds; colour pure-fn-of-letter holds; pink hue mean≈296° but ±0.8 envelope false. SOLUTION.txt untouched.
 - 2026-12-11: Full reply-section scan (249 non-author posts, 52 handles, Dec 2024→Dec 2026). Report `research/reply_section_scan_2026-12-11.md`. Added HYP-020 (misspelling operation legend — skip/transpose/recase; "shanks"→Shanks as the case hint), HYP-021 (numbers carry key), HYP-022 (transposed anchor 9v0w4), HYP-023 (rainbow-table = hash, 0 in pre-image). All HOLD/NO-GO — no EC sweep run (each is interpretive or an already-rejected family; usage gated). Verified `9vw04`/`9v0w4` have 0 contiguous grid occurrences. SOLUTION.txt untouched.
+- 2026-12-11: AI-consult round 2b ChatGPT cell→symbol maps. Script `research/scripts/round2b_chatgpt_maps.py`; report `research/ai_consult_2026-12-11/round2b_chatgpt_maps.md`. Added HYP-029..033 — all rejected (C claim factually false: (−r) mod 26 is row start; omitted index = (25−r) mod 26). No exact 9vw04; m4/m5 VW excess trivial. SOLUTION.txt absent.

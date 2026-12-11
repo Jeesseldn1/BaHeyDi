@@ -1,0 +1,1653 @@
+{
+  "run_at": "2026-12-11T14:26:52+08:00",
+  "order": "TUVWYZROBMJKHLXQNPACDEFGIS",
+  "order_matches_task": true,
+  "missing": {
+    "missing_letters": [
+      "S",
+      "I",
+      "G",
+      "F",
+      "E",
+      "D",
+      "C",
+      "A",
+      "P",
+      "N",
+      "Q",
+      "X",
+      "L",
+      "H",
+      "K",
+      "J",
+      "M",
+      "B",
+      "O",
+      "R",
+      "Z"
+    ],
+    "missing_idx_actual": [
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5
+    ],
+    "claim_C_minus_r_mod26": [
+      0,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6
+    ],
+    "claim_C_matches_missing": false,
+    "claim_C_matches_row_start": true,
+    "row_start_idx": [
+      0,
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6
+    ],
+    "actual_formula_25_minus_r": [
+      25,
+      24,
+      23,
+      22,
+      21,
+      20,
+      19,
+      18,
+      17,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      10,
+      9,
+      8,
+      7,
+      6,
+      5
+    ],
+    "repo_row_start_rule": "ORDER[(-row_index) % 26], 25 consecutive letters; O rendered as grey digit 0"
+  },
+  "n_shuffles": 500,
+  "seed": 20261211,
+  "observed": {
+    "A: O[(k+d)%26]": {
+      "partial_vw_adj_inrow": 0,
+      "partial_vw_adj_flat": 0,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "B: (d+k)%10": {
+      "partial_9xx04_inrow": 0,
+      "partial_9xx04_flat": 0,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "m1: (d+m_r)%10": {
+      "partial_9xx04_inrow": 0,
+      "partial_9xx04_flat": 0,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "m2: (d-m_r)%10": {
+      "partial_9xx04_inrow": 1,
+      "partial_9xx04_flat": 1,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "m3: (d+k+m_r)%10": {
+      "partial_9xx04_inrow": 2,
+      "partial_9xx04_flat": 2,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "m4: O[(k+m_r)%26]": {
+      "partial_vw_adj_inrow": 20,
+      "partial_vw_adj_flat": 20,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "m5: O[(k-m_r)%26]": {
+      "partial_vw_adj_inrow": 21,
+      "partial_vw_adj_flat": 21,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "m6: O[(k+d+m_r)%26]": {
+      "partial_vw_adj_inrow": 0,
+      "partial_vw_adj_flat": 0,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "ref: face digits": {
+      "partial_9xx04_inrow": 1,
+      "partial_9xx04_flat": 1,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "ref: face letters": {
+      "partial_vw_adj_inrow": 21,
+      "partial_vw_adj_flat": 21,
+      "exact_9vw04_inrow": 0,
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "exact_token_flat": 0,
+      "exact_token_flat_gap25_pair": 0
+    },
+    "combo: B@0,3,4 + A@1,2 (extra choice)": {
+      "exact_token_inrow": 0,
+      "exact_token_dual_samecol": 0,
+      "partial_9xx04_B": 0,
+      "partial_vw_A_pos12": 0
+    }
+  },
+  "table": {
+    "A: O[(k+d)%26]": {
+      "partial_vw_adj_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 1.422,
+          "null_sd": 1.103,
+          "null_max": 5,
+          "z": -1.29,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.826,
+          "null_sd": 0.936,
+          "null_max": 5,
+          "z": -0.88,
+          "p_upper": 1.0
+        }
+      },
+      "partial_vw_adj_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 1.462,
+          "null_sd": 1.116,
+          "null_max": 5,
+          "z": -1.31,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.864,
+          "null_sd": 0.96,
+          "null_max": 5,
+          "z": -0.9,
+          "p_upper": 1.0
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "B: (d+k)%10": {
+      "partial_9xx04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.426,
+          "null_sd": 0.676,
+          "null_max": 4,
+          "z": -0.63,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.51,
+          "null_sd": 0.733,
+          "null_max": 4,
+          "z": -0.7,
+          "p_upper": 1.0
+        }
+      },
+      "partial_9xx04_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.514,
+          "null_sd": 0.747,
+          "null_max": 5,
+          "z": -0.69,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.58,
+          "null_sd": 0.774,
+          "null_max": 4,
+          "z": -0.75,
+          "p_upper": 1.0
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "m1: (d+m_r)%10": {
+      "partial_9xx04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.46,
+          "null_sd": 0.696,
+          "null_max": 4,
+          "z": -0.66,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "partial_9xx04_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.536,
+          "null_sd": 0.724,
+          "null_max": 4,
+          "z": -0.74,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "m2: (d-m_r)%10": {
+      "partial_9xx04_inrow": {
+        "digits_within_row": {
+          "obs": 1,
+          "null_mean": 0.462,
+          "null_sd": 0.667,
+          "null_max": 4,
+          "z": 0.81,
+          "p_upper": 0.3852
+        },
+        "letters_within_row": {
+          "obs": 1,
+          "null_mean": 1.0,
+          "null_sd": 0.0,
+          "null_max": 1,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "partial_9xx04_flat": {
+        "digits_within_row": {
+          "obs": 1,
+          "null_mean": 0.544,
+          "null_sd": 0.724,
+          "null_max": 4,
+          "z": 0.63,
+          "p_upper": 0.4351
+        },
+        "letters_within_row": {
+          "obs": 1,
+          "null_mean": 1.0,
+          "null_sd": 0.0,
+          "null_max": 1,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "m3: (d+k+m_r)%10": {
+      "partial_9xx04_inrow": {
+        "digits_within_row": {
+          "obs": 2,
+          "null_mean": 0.458,
+          "null_sd": 0.654,
+          "null_max": 3,
+          "z": 2.36,
+          "p_upper": 0.0798
+        },
+        "letters_within_row": {
+          "obs": 2,
+          "null_mean": 0.468,
+          "null_sd": 0.67,
+          "null_max": 3,
+          "z": 2.29,
+          "p_upper": 0.0818
+        }
+      },
+      "partial_9xx04_flat": {
+        "digits_within_row": {
+          "obs": 2,
+          "null_mean": 0.528,
+          "null_sd": 0.697,
+          "null_max": 4,
+          "z": 2.11,
+          "p_upper": 0.0978
+        },
+        "letters_within_row": {
+          "obs": 2,
+          "null_mean": 0.548,
+          "null_sd": 0.726,
+          "null_max": 4,
+          "z": 2.0,
+          "p_upper": 0.1158
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "m4: O[(k+m_r)%26]": {
+      "partial_vw_adj_inrow": {
+        "digits_within_row": {
+          "obs": 20,
+          "null_mean": 20.0,
+          "null_sd": 0.0,
+          "null_max": 20,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 20,
+          "null_mean": 0.744,
+          "null_sd": 0.891,
+          "null_max": 4,
+          "z": 21.6,
+          "p_upper": 0.002
+        }
+      },
+      "partial_vw_adj_flat": {
+        "digits_within_row": {
+          "obs": 20,
+          "null_mean": 20.0,
+          "null_sd": 0.0,
+          "null_max": 20,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 20,
+          "null_mean": 0.774,
+          "null_sd": 0.916,
+          "null_max": 4,
+          "z": 20.99,
+          "p_upper": 0.002
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "m5: O[(k-m_r)%26]": {
+      "partial_vw_adj_inrow": {
+        "digits_within_row": {
+          "obs": 21,
+          "null_mean": 21.0,
+          "null_sd": 0.0,
+          "null_max": 21,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 21,
+          "null_mean": 0.824,
+          "null_sd": 0.921,
+          "null_max": 4,
+          "z": 21.9,
+          "p_upper": 0.002
+        }
+      },
+      "partial_vw_adj_flat": {
+        "digits_within_row": {
+          "obs": 21,
+          "null_mean": 21.0,
+          "null_sd": 0.0,
+          "null_max": 21,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 21,
+          "null_mean": 0.882,
+          "null_sd": 0.944,
+          "null_max": 4,
+          "z": 21.3,
+          "p_upper": 0.002
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "m6: O[(k+d+m_r)%26]": {
+      "partial_vw_adj_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 1.278,
+          "null_sd": 1.079,
+          "null_max": 7,
+          "z": -1.18,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.796,
+          "null_sd": 0.873,
+          "null_max": 5,
+          "z": -0.91,
+          "p_upper": 1.0
+        }
+      },
+      "partial_vw_adj_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 1.332,
+          "null_sd": 1.082,
+          "null_max": 7,
+          "z": -1.23,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.828,
+          "null_sd": 0.894,
+          "null_max": 5,
+          "z": -0.93,
+          "p_upper": 1.0
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "ref: face digits": {
+      "partial_9xx04_inrow": {
+        "digits_within_row": {
+          "obs": 1,
+          "null_mean": 0.414,
+          "null_sd": 0.625,
+          "null_max": 4,
+          "z": 0.94,
+          "p_upper": 0.3533
+        },
+        "letters_within_row": {
+          "obs": 1,
+          "null_mean": 1.0,
+          "null_sd": 0.0,
+          "null_max": 1,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "partial_9xx04_flat": {
+        "digits_within_row": {
+          "obs": 1,
+          "null_mean": 0.498,
+          "null_sd": 0.677,
+          "null_max": 4,
+          "z": 0.74,
+          "p_upper": 0.4112
+        },
+        "letters_within_row": {
+          "obs": 1,
+          "null_mean": 1.0,
+          "null_sd": 0.0,
+          "null_max": 1,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "ref: face letters": {
+      "partial_vw_adj_inrow": {
+        "digits_within_row": {
+          "obs": 21,
+          "null_mean": 21.0,
+          "null_sd": 0.0,
+          "null_max": 21,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 21,
+          "null_mean": 21.0,
+          "null_sd": 0.0,
+          "null_max": 21,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "partial_vw_adj_flat": {
+        "digits_within_row": {
+          "obs": 21,
+          "null_mean": 21.0,
+          "null_sd": 0.0,
+          "null_max": 21,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 21,
+          "null_mean": 21.0,
+          "null_sd": 0.0,
+          "null_max": 21,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_9vw04_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_flat_gap25_pair": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      }
+    },
+    "combo: B@0,3,4 + A@1,2 (extra choice)": {
+      "exact_token_inrow": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.002,
+          "null_sd": 0.045,
+          "null_max": 1,
+          "z": -0.04,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "exact_token_dual_samecol": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.0,
+          "null_sd": 0.0,
+          "null_max": 0,
+          "z": null,
+          "p_upper": 1.0
+        }
+      },
+      "partial_9xx04_B": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 0.426,
+          "null_sd": 0.676,
+          "null_max": 4,
+          "z": -0.63,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.51,
+          "null_sd": 0.733,
+          "null_max": 4,
+          "z": -0.7,
+          "p_upper": 1.0
+        }
+      },
+      "partial_vw_A_pos12": {
+        "digits_within_row": {
+          "obs": 0,
+          "null_mean": 1.276,
+          "null_sd": 1.056,
+          "null_max": 5,
+          "z": -1.21,
+          "p_upper": 1.0
+        },
+        "letters_within_row": {
+          "obs": 0,
+          "null_mean": 0.722,
+          "null_sd": 0.888,
+          "null_max": 5,
+          "z": -0.81,
+          "p_upper": 1.0
+        }
+      }
+    }
+  },
+  "checksum": {
+    "mask36_windows": 0,
+    "mask36_b58check_valid": 0,
+    "wif_windows_checked_in_mask_streams": 0,
+    "wif_checksum_valid": 0,
+    "all_streams_wif_checksum_valid": 0,
+    "hits": 0
+  },
+  "structure": {
+    "A: O[(k+d)%26]": {
+      "distinct_symbols": 26,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "MYJZYJJBPQHAHNQDIIFVGUIZZSYRKRJOLOHPKXAQXCSAGTVGVT"
+    },
+    "B: (d+k)%10": {
+      "distinct_symbols": 10,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "94054008752826504428374115461607372714854958368386"
+    },
+    "m1: (d+m_r)%10": {
+      "distinct_symbols": 10,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "48375096417258603294817324893706148257064835912607"
+    },
+    "m2: (d-m_r)%10": {
+      "distinct_symbols": 10,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "48375096417258603294817326015928360479286057134829"
+    },
+    "m3: (d+k+m_r)%10": {
+      "distinct_symbols": 10,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "49509553207371059973829669805041716158298392702720"
+    },
+    "m4: O[(k+m_r)%26]": {
+      "distinct_symbols": 26,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "STUVWYZROBMJKHLXQNPACDEFGGISTUVWYZROBMJKHLXQNPACDE"
+    },
+    "m5: O[(k-m_r)%26]": {
+      "distinct_symbols": 25,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "UVWYZROBMJKHLXQNPACDEFGISUVWYZROBMJKHLXQNPACDEFGIS"
+    },
+    "m6: O[(k+d+m_r)%26]": {
+      "distinct_symbols": 26,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "BWMYWMMONXKPKQXCGGEUFTGYYGVYMYBZKZJQMHNLHPGNEITETI"
+    },
+    "ref: face digits": {
+      "distinct_symbols": 10,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "93820541962703158749362870459362704813620491578263"
+    },
+    "ref: face letters": {
+      "distinct_symbols": 26,
+      "rows_constant": 0,
+      "row_values_if_constant": null,
+      "stream_head": "TUVWYZROBMJKHLXQNPACDEFGISTUVWYZROBMJKHLXQNPACDEFG"
+    }
+  },
+  "elapsed_s": 2.11,
+  "solution_exists": false
+}
