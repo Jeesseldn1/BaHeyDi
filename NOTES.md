@@ -980,3 +980,8 @@ Checked: each family gives 6 distinct column outputs, and the 5 families are pai
 - Item 34 (forward shallow rainbow, depth 1–6, distinct per-column R_i) is TESTED empty (commit 5adfbe7).
 - Reverse rainbow-table lookup (start from target hash → look for chain endpoints → regenerate) remains UNTESTED: needs a defined plaintext space and endpoint table the archive does not specify.
 - User instruction (2026-12-11): do NOT run further tests yet. When Grok Expert delivers new findings/leads, LOG them all together with the reverse-lookup angle as untested candidates — do not execute until explicitly asked.
+
+## 2026-12-11 — HOLD: reverse rainbow-table lookup UNTESTED (await Grok Expert)
+- Item 34 (forward shallow rainbow, depth 1–6, distinct per-column R_i) already TESTED empty (commit 5adfbe7).
+- Reverse rainbow-table lookup (start from target hash → check stored chain endpoints → regenerate chain for preimage) is the angle to LOG as UNTESTED. Needs a defined plaintext space and endpoint table; archive does not specify either.
+- User instruction: do NOT run yet. When Grok Expert delivers new findings/leads, log them together with this reverse-lookup angle as untested candidates — execute only when explicitly asked.
