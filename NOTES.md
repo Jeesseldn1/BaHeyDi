@@ -1006,3 +1006,11 @@ Documentation / reproducibility pass only. No private keys, WIF, or candidates g
 - Verified letter cycle / helix / dimensions via `validate_grid.py`.
 - Kryo 42×21 and “53 digits” left unresolved (YouTube transcript fetch blocked here); canonical grid unchanged.
 - README research section + script entry points added.
+
+## 2026-12-11 — Kryo transcript filed (documentation only)
+
+- Saved verbatim tactiq.io export: `clues/kryo_ZVqCO1ZCHus_transcript_pt.txt` (https://www.youtube.com/watch/ZVqCO1ZCHus).
+- Updated research findings §B2 (K01–K11) with exact timestamps, Portuguese lines, translations, ASR notes; text-fetch gap resolved; frames still missing.
+- Noted Kryo third-party negatives (image MD5/SHA-256; Caesar on first-row letter+digit shifts; Vigenère with on-screen key) — not reproduced here; cross-linked to GROK_EXPERT_STEP / caesar passes.
+- “53 dígitos” after “42×21” remains U (inconsistent arithmetic); canonical 21×50 unchanged.
+- No puzzle runs.

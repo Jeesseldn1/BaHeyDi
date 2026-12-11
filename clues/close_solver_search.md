@@ -13,13 +13,16 @@ Who is the "1 person was really close" (2026-11-21), and what approach did they 
   (post https://x.com/mattofdoors/status/1878176322972778590)
 
 ### 2. What Kryo did (Portuguese video transcript)
-Early overview (Jan 2025), not a finished solve:
-- Skeptical of rainbow tables (author "doesn't like rainbows")
-- Isolated digits; noted per-row digit-count quirks
-- Tried aligning letter columns → noticed missing letters (omitted-letter-per-row pattern)
-- Claimed 42×21 (wrong; grid is 50×21)
-- Caesar / Vigenère attempts failed
-- MD5/SHA of image empty
+Early overview (Jan 2025), not a finished solve. Verbatim tactiq ASR export:
+[`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt`](kryo_ZVqCO1ZCHus_transcript_pt.txt).
+Detailed K01–K11 table: `research/BaHeyDi_research_findings_and_clue_map.md` §B2.
+
+- Skeptical of rainbow tables (author "doesn't like rainbows") — K10
+- Isolated digits; noted runs “seis / seis / nove”; “falta um dígito” per line (referent unclear) — K03
+- Tried aligning letter columns → noticed missing letters (omitted-letter-per-row pattern) — K06
+- Said 42×21 and “53 dígitos” (arithmetic inconsistent; grid is 50×21 glyphs) — K01
+- Caesar (letter+digit shifts) / Vigenère (on-screen key) attempts failed — K08/K09
+- MD5/SHA-256 of image empty — K07
 - Waited for more hints
 
 So "close ngl" most likely praises **early grid reading** (missing letters / structure), not a WIF construction.

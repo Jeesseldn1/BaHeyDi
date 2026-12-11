@@ -39,6 +39,7 @@ Canonical clue data:
 | [`clues/pass_grid_audit.json`](clues/pass_grid_audit.json) | Cell-by-cell glyph/colour audit (PASS). |
 | [`clues/post_2024-12-21.txt`](clues/post_2024-12-21.txt) | Announcement text. |
 | [`clues/sources/`](clues/sources/) | Archived author posts (verbatim). |
+| [`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt`](clues/kryo_ZVqCO1ZCHus_transcript_pt.txt) | KryoTutorias YouTube transcript (tactiq.io, PT, auto-ASR). |
 
 `CLAUDE_*.md` files are research briefs prepared for external review.
 

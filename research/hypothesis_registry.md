@@ -47,7 +47,7 @@ Do not assign numeric confidence percentages.
 | **Test** | Inventory exact colour order assumed; fix start/direction from artifacts before looking at candidates; compare to image colour data from `grid_meta.json:colours`. |
 | **Falsification** | No stable order can be fixed without post-hoc choices; or every fixed order fails the pre-registered check. |
 | **Prior work** | Colour×skip / de-rainbow / colour-code streams: `GROK_EXPERT_STEP.md` items **1, 28, 31**. Rainbow-style hash reductions / chains: items **12, 24, 34**. Cayley “rainbow walk”: item **9**. Media forensics on `table.jpg` / `rainbow.mp4`: item **25**. |
-| **Next action** | Write the exact order under test (with source) before any new run. Do not re-run colour filters or shallow hash chains with cosmetic parameter changes. |
+| **Next action** | Write the exact order under test (with source) before any new run. Do not re-run colour filters or shallow hash chains with cosmetic parameter changes. Kryo K10 (01:13–01:46) considered and dismissed rainbow tables after the author’s “não gosto de arco-íris” — third-party context only. |
 
 ---
 
@@ -105,7 +105,7 @@ Do not assign numeric confidence percentages.
 |---|---|
 | **ID** | HYP-006 |
 | **Status** | partially supported (structure verified); role **open** |
-| **Evidence** | Author mask illustration: `clues/sources/gemfinderofx-2025-01-02.md`. Validator: `research/scripts/validate_mask.py`. |
+| **Evidence** | Author mask illustration: `clues/sources/gemfinderofx-2025-01-02.md`. Validator: `research/scripts/validate_mask.py`. Kryo discusses the dual five-character token (“9 ww4” ASR) at 02:01–02:48 in `clues/kryo_ZVqCO1ZCHus_transcript_pt.txt` (K11) — third-party only. |
 | **Hypothesis** | Mask `******9vw04********************9vw04` (36 chars; tokens at offsets 6 and 31; separation 25) may map onto the 25-pair row width or another 36-symbol object. It is **not** established as a WIF template. |
 | **Prediction** | If geometric: the 25-gap is intentional and aligns with an independently fixed 25-wide object. If template: a defined fill rule yields a checksum-valid WIF matching the published pubkey. |
 | **Test** | Confirm mask text; test position-map readings against non-WIF 36-symbol objects first. |
@@ -137,7 +137,7 @@ Do not assign numeric confidence percentages.
 |---|---|
 | **ID** | HYP-008 |
 | **Status** | unresolved (referent); silent `0→o` rewrites and literal-`0`-in-WIF hunts **rejected as policy** |
-| **Evidence** | Author: “Yes it is a 0 ( zero ) not a “o” and yes it appears as is in the WIF” (`clues/sources/gemfinderofx-2026-11-16-2122436606015713739.md`); later: “not taking things at face value” / “even if technically not correct” (`…2026-11-21.md`). Base58 alphabet excludes `0OIl`. |
+| **Evidence** | Author: “Yes it is a 0 ( zero ) not a “o” and yes it appears as is in the WIF” (`clues/sources/gemfinderofx-2026-11-16-2122436606015713739.md`); later: “not taking things at face value” / “even if technically not correct” (`…2026-11-21.md`). Base58 alphabet excludes `0OIl`. Early third-party confusion: Kryo K11 (`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt` 02:01–02:48) argues the dual-token example can’t be hex or Base58 WIF — **his** reading, not the author’s. |
 | **Hypothesis** | Literal `0` belongs to an intermediate / salt / nonstandard representation, **or** “WIF” is used loosely. Exact referent of “the WIF” / “answer string” is not established. |
 | **Prediction** | Constructions that keep ASCII `0` in intermediates and derive a 32-byte digest / standard WIF can match the published pubkey without putting `0` in Base58 text. |
 | **Test** | Never silently rewrite `0→o`. Validate candidates with `tools/check.py` against the published address/pubkey (do not print secrets into docs). |
@@ -153,13 +153,13 @@ Do not assign numeric confidence percentages.
 |---|---|
 | **ID** | HYP-009 |
 | **Status** | unresolved (third-party / possible miscount); **canonical grid remains 21×50 glyphs** |
-| **Evidence** | User-supplied transcript of https://youtu.be/ZVqCO1ZCHus (~03:57–04:06 per research note); summary in `clues/close_solver_search.md` (“Claimed 42×21 (wrong; grid is 50×21)”). Automated transcript fetch blocked from this environment (2026-12-11). |
-| **Hypothesis** | Kryo’s 42 may mean a different unit (selected columns, cropped region, pairs-minus-something, OCR window) — or a counting error. |
+| **Evidence** | Verbatim tactiq transcript [`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt`](../clues/kryo_ZVqCO1ZCHus_transcript_pt.txt) at **04:00.720–04:06.239**: «tem 42 colunas e 21 linhas isso dá 53 dígitos». Summary also in `clues/close_solver_search.md`. **Spoken text is now on file**; live API fetch is no longer required for wording. Frames still missing. |
+| **Hypothesis** | Kryo’s 42 may mean a different unit (selected columns, cropped region, pairs-minus-something, OCR window) — or a counting error. The spoken “53 dígitos” cannot be `42×21` (882) and must not be used as a premise (ASR or slip). |
 | **Prediction** | If verifiable: a defined counting rule on `puzzle.jpg` yields 42 columns without changing the audited 50 glyph slots. |
 | **Test** | Re-watch / re-count with screenshots; do not alter canonical dimensions to fit. |
 | **Falsification** | No counting rule yields 42; treat as erroneous third-party count. |
-| **Prior work** | Repository audit: `clues/pass_grid_audit.json` (21×50 PASS). |
-| **Next action** | Obtain frames / verified transcript segment; until then keep as U-grade observation. |
+| **Prior work** | Repository audit: `clues/pass_grid_audit.json` (21×50 PASS). Related Kryo table: K01–K11 in research findings §B2. |
+| **Next action** | Obtain video frames showing what he counted as a “coluna”; keep U-grade until then. |
 
 ---
 

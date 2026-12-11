@@ -1,0 +1,151 @@
+# tactiq.io free youtube transcript
+# No title found
+# https://www.youtube.com/watch/ZVqCO1ZCHus
+
+00:00:00.160 salve pessoal tudo bem com vocês aqui é
+00:00:01.800 quem fala é o Creo e hoje eu trago para
+00:00:03.639 vocês aqui um negócio meio diferente é
+00:00:05.960 Um Desafio valendo 000 dlares em Bitcoin
+00:00:08.960 como vocês podem ver aqui esse desf foi
+00:00:10.559 lançado no dia 21 de dezembro do ano
+00:00:12.599 passado então ele tem bem pouco tempo
+00:00:15.040 mesmo e esse daqui é o endereço da
+00:00:17.240 carteira que tem os Fundos já joguei
+00:00:19.439 aqui na blockchain para ver se realmente
+00:00:21.400 o saldo tá lá como vocês podem ver
+00:00:24.119 0.02 bitcoins isso tá dando 000 mais ou
+00:00:28.359 menos aqui ó vou traduzir o desafio para
+00:00:31.320 vocês hoje eu queria fazer algo especial
+00:00:33.280 estou no Bitcoin há muitos anos e eu
+00:00:35.280 adorei quero que todos vocês tenham a
+00:00:37.280 chance de ganhar 0,02 bitcoins no caso
+00:00:39.960 000 quando ele postou boa sorte tudo
+00:00:43.520 sobre a chave privada pode ser
+00:00:44.840 encontrado nesta mensagem e também tem
+00:00:46.920 essa partezinha aqui ó esse trecho que
+00:00:48.800 ainda não sabemos o que significa e essa
+00:00:51.079 daqui é a imagem que contém os 000 em
+00:00:53.960 Bitcoin Lembrando aqui que não é 100% de
+00:00:56.440 certeza que realmente vai at os 2.000 de
+00:00:59.079 Bitcoin aqui foi um desafio alheio mas
+00:01:01.359 não custa tentar né e o cara deu algumas
+00:01:04.239 dicas esse aqui perguntou ó vou traduzir
+00:01:06.360 a mensagem para vocês isso é difícil mas
+00:01:08.960 acho que posso decifrá-lo você pode dar
+00:01:10.840 uma pista em que cor focar aí o cara
+00:01:13.560 botou bem assim ó o o dono do desafio eu
+00:01:16.520 realmente não gosto de arco-íris aí eu
+00:01:19.479 não gosto de arco-íris e por essa dica
+00:01:21.920 aí dele eu fiquei pensando na Rainbow
+00:01:23.680 tables mas não creio que seja isso
+00:01:26.159 porque ele falou que não gosta de
+00:01:27.520 arco-íris então não deve ser e Rainbow
+00:01:30.600 tables literalmente é tipo quando tem
+00:01:33.560 vazamento de senhas ou palavras
+00:01:35.759 específicas o hash é vazado md5 é
+00:01:38.920 comparado o texto plano com md5 em vez
+00:01:42.119 de fazer várias tentativas com brutal
+00:01:43.960 Force mas creio que não seja isso então
+00:01:46.759 vamos continuar dando uma lida aqui teve
+00:01:49.000 outros comentários aqui esse aqui
+00:01:50.399 falando que é impossível fazer o Puzzle
+00:01:52.079 que precisa de mais dicas e o criador
+00:01:54.040 falar você não está procurando direito
+00:01:55.719 todas as dicas estão no post e vamos
+00:01:58.200 para essa dica aqui que foi uma das
+00:01:59.479 melhores inha que ele deu Olha a
+00:02:01.680 pergunta qual é o significado de 9
+00:02:04.920 ww4 que todos os cinco números e letras
+00:02:08.878 cinco números e letras aparecem duas
+00:02:11.480 vezes no exemplo da chave privada ele
+00:02:14.840 não mostrou a chave privada só que
+00:02:18.760 VW não entra num dicionário ex decimal
+00:02:22.200 então aqui não pode ser a chave privada
+00:02:24.160 não tem extr decimal e também não pode
+00:02:26.239 ser um if porque o if é base 58 só que
+00:02:29.560 ele específica Como que tá a chave
+00:02:31.160 privada aí os já perguntaram se uma
+00:02:33.280 Private k ou if E aí teve outras pessoas
+00:02:36.319 que falaram aqui Ah esse aqui falou ó
+00:02:38.720 wif significa formato de importação de
+00:02:40.760 carteira já que você está dizendo chave
+00:02:42.480 privada Suponho que você chava privada
+00:02:44.519 em ex decimal não if certo aí não tem
+00:02:48.560 sentido essa dica aqui e ele não falou
+00:02:51.440 mais nada então é é Um Desafio bem
+00:02:53.680 complicado tem que esperar mais dicas eu
+00:02:55.159 vou deixar aí também o post no x que ele
+00:02:58.040 fez lá para vocês ir vendo lá eu tentei
+00:03:00.519 fazer algumas coisas aqui ó
+00:03:02.360 primeiramente eu isolei todos os dígitos
+00:03:05.560 botar aqui isolei todos os dígitos se
+00:03:07.319 deu uma analizado aqui e não encontrei
+00:03:09.840 muitos padrões tipo esse aqui tem seis
+00:03:12.280 esse tem seis e esse tem nove seguido
+00:03:15.159 esse aqui sempre em cada linha desse
+00:03:17.319 aqui sempre falta um dígito não sei se
+00:03:19.360 tem alguma relação eu também tentei
+00:03:21.879 organizar Aqui ó os padrões que eu vi
+00:03:24.640 que tem uma várias palavras que se
+00:03:26.159 repetem várias vezes eu até anotei aqui
+00:03:28.720 ó são essas
+00:03:30.599 palavras essa essa e essa também
+00:03:35.159 coloquei as cores do arco-íris aqui
+00:03:36.640 porque eu não sei né Aí eu descobri
+00:03:38.640 outra coisa que todas as letras do
+00:03:40.239 alfabeto estão presentes na imagem todas
+00:03:43.439 as letras estão presentes na imagem
+00:03:45.159 todos os caracteres roxos estão também
+00:03:47.120 na cor violeta eu não sei se isso pode
+00:03:49.599 significar alguma coisa complicado já
+00:03:51.799 tentei tirar o md5 da imagem não me
+00:03:54.000 retornou nada o xá 25 M da imagem também
+00:03:57.200 transcrevi isso aqui analisei as colunas
+00:04:00.720 tem 42 colunas e 21 linhas isso dá
+00:04:06.239 53 dígitos tipo assim se fosse pegar uma
+00:04:09.120 um dígito de cada linha mesmo assim não
+00:04:10.720 dá 64 dígitos hexadecimais Eu também
+00:04:13.760 tinha tentado organizar a imagem Porque
+00:04:15.920 como vocês podem ver é sempre descendo Ó
+00:04:18.238 tipo M6 M8 aí vai descendo e sem alinhar
+00:04:21.560 tudo fica totalmente correto assim e aí
+00:04:23.880 eu fiz o que eu alinhei tá vendo aqui ó
+00:04:25.479 M6 M6 M6 e descobri que ficou faltando
+00:04:30.919 coisa olha esse R Faltou um R aqui e
+00:04:33.880 aqui essa palavra ficou faltando muita
+00:04:35.720 coisa nessa linha mas realmente faz
+00:04:38.039 sentido faltar porque se nós olharmos
+00:04:40.120 aqui aí ó o g G8 G3 nessa linha aqui não
+00:04:44.520 tem nenhuma letra g e aí depois vai
+00:04:47.560 passando aí completa tudo o m vai tendo
+00:04:50.440 M chega na aqui some não tem mais M
+00:04:53.919 Então realmente não dá para completar
+00:04:55.840 então ficou faltando uma letra aqui e
+00:04:58.400 bastante coisa aqui
+00:05:00.479 eu realmente não sei o que significa
+00:05:01.800 esses números Eu já tentei cifra de
+00:05:03.840 César também por exemplo a B9 aí eu boto
+00:05:07.840 b e desloco nove casas só que o
+00:05:10.720 resultado não foi muito agradável eu
+00:05:12.520 tenho até o código aqui que eu fiz aqui
+00:05:14.520 ó como vocês podem ver ó eu peguei a
+00:05:18.160 primeira linha tirei separei os números
+00:05:21.759 das letras e coloquei aqui os
+00:05:23.280 deslocamentos referentes a cada um vou
+00:05:25.800 executar aqui o comando e retornou esse
+00:05:27.960 texto aqui cifrado que não tem sentido
+00:05:30.039 nenhum não sei realmente não tem nada a
+00:05:31.759 ver com chave privada ou if esse desafio
+00:05:34.039 tá realmente muito complicado também
+00:05:35.840 tinha tentado cifra degenera isso aqui ó
+00:05:39.199 que literalmente tipo pegar o texto e
+00:05:42.440 colocar a senha O que seria essa senha
+00:05:44.759 aí que tá isso aqui ó Isso é a senha
+00:05:48.039 colocar a senha e aí decodificar só que
+00:05:50.479 aí também não faz sentido nenhum caso o
+00:05:52.759 criador do Puzzle lance alguma novidade
+00:05:54.880 relevante assim eu talvez grave outro
+00:05:57.080 vídeo porque a bonificação aqui é dois
+00:06:00.560 é bastante dinheiro assim começar o ano
+00:06:02.800 bem né 2 centavos Bitcoin em foi isso
+00:06:06.280 falou tchau

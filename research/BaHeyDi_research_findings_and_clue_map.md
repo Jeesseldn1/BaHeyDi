@@ -18,7 +18,7 @@ Do **not** treat this note as permission to publish private keys, WIF strings, s
 | **A** | Explicit author evidence (verbatim post/reply in `clues/sources/`). |
 | **B** | Reported observation (image feature or third-party analysis), independently rechecked where noted. |
 | **C** | Hypothesis — interpretation requiring a discriminating test. |
-| **U** | Uncertain transcription / missing frames / blocked transcript fetch. |
+| **U** | Uncertain transcription / missing frames / ASR glitches. (Portuguese transcript text is now on file; on-screen frames still unavailable.) |
 
 Wording rule for unverified interpretations: use “may indicate”, “one possible interpretation is”, “remains unverified”, “the experiment did not produce a valid candidate”. Do **not** write “the cipher uses…”, “the answer is…”, or “this proves…” for an untested reading.
 
@@ -139,18 +139,26 @@ Selected verbatim themes (full text in the linked files):
 
 ## B2. Kryo third-party observations (grade B/U)
 
-**Source:** user-supplied transcript of YouTube `https://youtu.be/ZVqCO1ZCHus` (KryoTutorias, Portuguese). Also summarised in [`clues/close_solver_search.md`](../clues/close_solver_search.md).  
-**Language:** Portuguese original; English below is translation/paraphrase from that supplied transcript.  
-**Fetch status (2026-12-11):** automated YouTube transcript API requests from this environment were **blocked**; timestamps and wording below are **not** re-verified against live captions in this audit. Treat unclear items as **unresolved**, not as facts.
+**Video:** https://www.youtube.com/watch/ZVqCO1ZCHus (KryoTutorias / “Creo” in ASR).  
+**Transcript file (verbatim tactiq.io export, Portuguese, auto-generated):** [`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt`](../clues/kryo_ZVqCO1ZCHus_transcript_pt.txt)  
+**Also summarised historically in:** [`clues/close_solver_search.md`](../clues/close_solver_search.md)  
+**Text status (2026-12-11 follow-up):** the **spoken-line transcript text is on file** (user-supplied tactiq export). The earlier “live YouTube transcript fetch blocked” gap is **resolved for text**. **On-screen frames / handwritten notes are still unavailable** in this repo — anything only pointed at visually remains unresolved.  
+**Language:** Portuguese original lines quoted below; English is a careful translation.  
+**Header ASR glitches (do not treat as facts):** “Creo” = Kryo; “000 dlares” / bare “000” stand in for spoken dollar amounts (announcement has ≈ $2,000; Kryo says **0.02** / **0,02 bitcoins** explicitly at 00:24 and 00:37); “9 ww4” = token `9vw04`; “if” / “wif” = WIF; “xá 25 M” ≈ SHA-256; “cifra degenera” ≈ Vigenère.
 
-| ID | Timestamp (approx.) | Claim (as reported) | Visible vs inferred | ASR risk | Artifact |
-|---|---|---|---|---|---|
-| K01 | 03:57–04:06 | 42 columns × 21 rows (=882) | Speaker count; conflicts with audited 50×21 glyphs | Medium | [HYP-009](hypothesis_registry.md); discrepancy section below |
-| K02 | 04:00–04:13 | “53 dígitos” | Unclear counting unit | **High (U)** | Do not use as premise |
-| K03 | 03:02–03:21 | Digit groups 6,6,9; “one digit always missing” per line | Unclear referent | High | Canonical check: every row’s digit *values* 0–9 all appear at least once (`validate_grid.py` INFO) — so “missing digit value per row” is **false** for that formalisation |
-| K04 | 03:21–03:35 | Several repeated words (list not in transcript) | Needs on-screen notes | High | **No word list in repo** — do not invent words |
-| K05 | 03:35–03:49 | Every alphabet letter appears; purple/violet remark | Letters: **verified** (26/26). Colour wording may be tautological under labels | Low for letters; medium for colour names | — |
-| K06 | 04:13–04:58 | Staggered letter alignment; gaps (missing R, row without G, M disappears later) | Consistent with omitted-letter / Cayley structure already verified | Medium | Aligns with verified omitted-letter column; still third-party framing |
+| ID | Timestamp | Exact Portuguese (from transcript file) | English | Image-visible vs speaker-inferred | ASR / certainty | Notes / artifact |
+|---|---|---|---|---|---|---|
+| K01 | 04:00.720–04:06.239 | «tem 42 colunas e 21 linhas isso dá 53 dígitos» | “there are 42 columns and 21 rows; that gives 53 digits” | Speaker count of the image; **no counting unit** for “colunas” is stated | **U:** `42×21=882`, not 53 — “53” is almost certainly ASR error or arithmetic slip; 42 may still be miscount or a different unit | Canonical grid remains **21×50 glyphs / 21×25 pairs**. See discrepancy + [HYP-009](hypothesis_registry.md). **Do not use 53 as a premise.** |
+| K02 | (same span as K01; continued 04:06–04:10) | «tipo assim se fosse pegar uma um dígito de cada linha mesmo assim não dá 64 dígitos hexadecimais» | “even taking one digit per row still does not give 64 hex digits” | Inference about extracting a hex key | Medium | Explains why he mentions digit totals; still not a verified count |
+| K03 | 03:02.360–03:19.360 | «primeiramente eu isolei todos os dígitos… esse aqui tem seis esse tem seis e esse tem nove seguido… em cada linha… sempre falta um dígito» | Isolated all digits; “this one has six, this has six and this has nine in a row”; “in each line … one digit is always missing” | Digit isolation may be on-screen; **referent of runs 6/6/9 and of “falta um dígito” is not stated** (pointing only) | High for what is being counted | Canonical audit: every row’s digit *values* include all of 0–9 (`validate_grid.py`) → **value-missing-per-row reading is false**. Other readings (glyph gap, run length, etc.) **unresolved** without frames |
+| K04 | 03:21.879–03:30.599 | «várias palavras que se repetem… eu até anotei aqui ó são essas palavras essa essa e essa» | “several words that repeat… I even wrote them down here — these words: this, this and this” | **On-screen list only**; words are **never spoken** | N/A (not spoken) | **Unresolved** — do **not** invent the words. Needs video frames |
+| K05 | 03:38.640–03:49.599 | «todas as letras do alfabeto estão presentes na imagem… todos os caracteres roxos estão também na cor violeta» | “all alphabet letters are present in the image… all purple characters are also in the violet colour” | Letters: checkable on image. Purple/violet: speaker colour naming | Letters **verified** (26/26). Colour claim may be tautological under our labels | — |
+| K06 | 04:13.760–04:58.400 | «é sempre descendo… M6 M8… alinhei… M6 M6 M6… Faltou um R… G8 G3 nessa linha aqui não tem nenhuma letra g… o m… some não tem mais M» | Staggered descent (e.g. M6 M8); after aligning M6 M6 M6, an R is missing; a line with G8 G3 has **no letter G**; later M disappears | Describes image structure + his aligned view (on-screen) | Medium (examples spoken) | Consistent with verified omitted-letter / Cayley stagger; still third-party framing. Frames would help pin exact rows |
+| K07 | 03:49.599–03:57.200 | «já tentei tirar o md5 da imagem não me retornou nada o xá 25 M da imagem também» | Tried MD5 of the image — nothing; SHA-256 of the image also (nothing) | His file-hash experiment | “xá 25 M” = ASR for SHA-256 | **Third-party negative** (not reproduced here). Related: our media-forensics / hash sweeps — `GROK_EXPERT_STEP.md` item **25** and early hash notes — also empty for stego/payload; image-hash-as-key was never a hit in logged passes |
+| K08 | 05:01.800–05:31.759 | «Eu já tentei cifra de César… B9 aí eu boto b e desloco nove casas… peguei a primeira linha… separei os números das letras… texto… que não tem sentido nenhum» | Caesar cipher using letter+digit pairs (e.g. B9 → shift B by 9) on the first row; output meaningless | Shows his code/output on screen | Low for method description | **Third-party negative** (not reproduced here). Cross-ref: `tools/pass_caesar_hash.py` / `clues/pass_caesar_hash_summary.json` and related post-cipher passes in `GROK_EXPERT_STEP.md` / `NOTES.md` (distinct constructions; also empty) |
+| K09 | 05:35.840–05:50.479 | «também tinha tentado cifra degenera… colocar a senha… Isso é a senha… também não faz sentido nenhum» | Also tried Vigenère (“cifra degenera” ASR) with an on-screen key/password; decode meaningless | Key is on screen only (not dictated) | “degenera” ≈ Vigenère | **Third-party negative**; on-screen key unknown without frames |
+| K10 | 01:13.560–01:46.759 | Author quote via Kryo: «eu realmente não gosto de arco-íris»; Kryo: «fiquei pensando na Rainbow tables mas não creio que seja isso» | Author: “I really don’t like rainbows”; Kryo considered rainbow tables and dismissed them | Author line matches archived hint; Kryo’s dismissal is his inference | Low for author quote | **Third-party context only** — not an author confirmation about rainbow tables. See HYP-002 / rainbow leads |
+| K11 | 02:01.680–02:48.560 | «significado de 9 ww4… aparecem duas vezes no exemplo da chave privada… VW não entra num dicionário ex decimal… não pode ser um if porque o if é base 58» | Q about `9vw04` (“9 ww4” ASR) appearing twice in the private-key example; Kryo argues `vw` isn’t hex so not a hex privkey, and it can’t be WIF because WIF is Base58 | Discussing author mask/example posts | “ww4”/“if” ASR | **Kryo’s reasoning, not the author’s.** Links to mask structure (A4 / HYP-006) and zero/WIF tension ([HYP-008](hypothesis_registry.md)). Later author posts (WIF; “0 appears as is”; “not face value”) post-date this video |
 
 ### Discrepancy: 42×21 vs 21×50 / 21×25
 
@@ -158,9 +166,9 @@ Selected verbatim themes (full text in the linked files):
 |---|---|---|---|
 | Canonical glyphs | 21 × 50 | 1,050 | **Verified** |
 | Canonical pairs | 21 × 25 | 525 | **Verified** |
-| Kryo report | 21 × 42 | 882 | Third-party / **unresolved**; may be miscount or different unit |
+| Kryo transcript | 21 × 42 → he says “53 dígitos” | 882 vs spoken 53 | Text on file; **counting unresolved**; “53” almost certainly wrong arithmetic/ASR |
 
-Do **not** change canonical dimensions to accommodate Kryo without image evidence. Preserve the observation as U/B.
+Do **not** change canonical dimensions to accommodate Kryo without image evidence. Preserve K01 as U/B.
 
 ---
 
@@ -219,6 +227,19 @@ Highlights closest to the leads above:
 30. Fixed-geometry walks including (1,+3)/(1,+4) — 0 (**distinct from verifying correlation rates**).
 
 Pipeline sanity (planted candidate round-trip): PASS — earlier negatives are not tooling failures (`GROK_EXPERT_STEP.md` item 26).
+
+### Third-party negatives from Kryo’s video (not reproduced in this audit)
+
+Logged for completeness from [`clues/kryo_ZVqCO1ZCHus_transcript_pt.txt`](../clues/kryo_ZVqCO1ZCHus_transcript_pt.txt); success criteria and code are his, shown on screen:
+
+| Kryo ID | What he reports | Our cross-reference |
+|---|---|---|
+| K07 | MD5 / SHA-256 of the image file “returned nothing” | Item **25** media forensics (no payload); early image/stream hashes in `NOTES.md` — no key |
+| K08 | Caesar using first-row letter+digit shifts (e.g. B9) → meaningless text | `pass_caesar_hash` family / post-cipher passes — empty (different exact pipeline) |
+| K09 | Vigenère with an on-screen key → meaningless | No matching successful hit in repo logs; key text unknown without frames |
+
+These do **not** replace our experiment log; they only record that an early public walkthrough already abandoned those angles.
+
 
 ---
 
@@ -308,7 +329,7 @@ Failed experiments should record input dataset/version, script path, parameters,
 1. Keep rainbow/Shanks work cross-linked to `GROK_EXPERT_STEP.md` before any new run.  
 2. Prefer predictive tests for HYP-001 over more (1,+3) walks.  
 3. Resolve HYP-008 referent from author Q&A context if screenshots of the parent tweet are recovered.  
-4. Recover Kryo on-screen notes (K04 words; K01 counting unit) before using those claims.  
+4. Recover Kryo **video frames** (K04 word list; K01 what “colunas” counts; K09 Vigenère key) before using those claims — transcript text is already filed.  
 5. Hold HYP-010 until plaintext space + endpoint table are artifact-defined.  
 6. Do not publish candidate secrets in commits, logs, or this note.
 
@@ -316,7 +337,7 @@ Failed experiments should record input dataset/version, script path, parameters,
 
 ## Important limitations
 
-- Kryo items depend on a supplied transcript; live caption re-fetch failed here (2026-12-11).  
+- Kryo **spoken transcript text** is filed at `clues/kryo_ZVqCO1ZCHus_transcript_pt.txt` (tactiq export). On-screen frames for K04 words / K01 column unit / K09 password remain unavailable.  
 - Lag rates are verified **only** for the 21×25 digit row-major stream described above.  
 - No candidate private key, WIF, or solution is claimed.  
 - Public trackers still list the challenge unsolved as of the last `NOTES.md` status check.
