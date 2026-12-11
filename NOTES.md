@@ -1132,3 +1132,7 @@ Scripts `research/scripts/hyp036_pair_symbol_solve.py`, `hyp036b_read_orders.py`
 855 f (ORDER idx, digit, missing-letter offset, column; 5 alphabets incl. Base58 and Claude's B58[(10I+D)%58] / B58[(26D+I)%58]),
 dual 9vw04 anchors 25 apart (row-major + 9 other read orders): 0 survivors with k free or k=0; best partial 6-7/10 = null (shuffled grids 5.8 mean, 7 max).
 Multi-pair 2/3->1: 0 survivors. Full read: 0 token, 0 mask, 0 checksum-valid WIF, 0 address hits. SOLUTION.txt absent.
+
+## 2026-12-11 — HYP-037: compaction / row-stride test — MISS
+`research/scripts/hyp037_compaction_stride.py`, log `research/legend_2026-12-11/hyp037_compaction_stride.json`.
+864 compacted face-value streams (delete N/I/first-cell/last-cell classes per glyph kind, placeholder at the missing end-of-row slot => stride 22-26): 0 token occurrences, 0 dual-25, 0 survivors; partial scores equal shuffled-grid null. SOLUTION.txt absent.

@@ -223,6 +223,21 @@ Do not assign numeric confidence percentages.
 
 ---
 
+## HYP-037 — Compaction / effective-row-stride: can two 9vw04 anchors land 25 apart in a compacted stream?
+
+| Field | Content |
+|---|---|
+| **ID** | HYP-037 |
+| **Status** | **tested / rejected** (`research/scripts/hyp037_compaction_stride.py`, log `research/legend_2026-12-11/hyp037_compaction_stride.json`) |
+| **Structure** | Each row has 26 ORDER slots and 25 cells; the missing slot is slot 25 = the END of the row (letter ORDER[(25-r)%26]); seam neighbours are the last cell (col 24) and first cell (col 0). Deletion classes K = {N, I, C0, C24}; placeholder at the missing slot gives stride 26; deleting a class gives stride 24/23/22. |
+| **Rules** | kinds {letters+digits glyphs, letters only, digits only} x letter-glyph deletion set (16 subsets of K) x digit-glyph deletion set (16) x placeholder {0,1,2 glyphs} = 864 distinct compacted streams, face-value symbols, row-major; O==0, case-insensitive. |
+| **Test** | token 9vw04 and transposed 9v0w4: any occurrence; two tokens exactly 25 symbols apart (and 50); 36-mask windows (offsets 6, 31); partial-match scores (best 5-window match and best dual-25 match out of 10). Null: 100 digit-shuffled + 100 pair-shuffled grids through the same 864 rules. |
+| **Result** | **MISS.** 0 token occurrences in any of 864 streams (real and null alike), so 0 dual-25, 0 dual-50, 0 mask, 0 survivors (nothing to full-read). Partial: best single window 3/5 and best dual-25 5/10 on the real grid = null (means 2.7-2.8 and 4.2, max 3 and 5). SOLUTION.txt absent. |
+| **Interpretation** | With face-value symbols, even ONE 9vw04 cannot be produced by any N/I/seam deletion or stride change: the token needs the digit glyph of the V cell removed and the letter glyph of the cell after W removed, i.e. a rule that treats the V/W/Y cells specially, which none of the legend or missing-slot classes provides. The 25-apart anchor is not explained by row stride. |
+| **Next action** | Closed with HYP-035/036. Further progress needs a new author artifact (see `research/STATE_2026-12-11.md`). |
+
+---
+
 ## Quick index — do not repeat without a new claim
 
 See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exhausted near these leads: items **1, 6, 9–10, 12, 23–25, 28–34**.
@@ -549,3 +564,5 @@ See full list in [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md). Especially exh
 - 2026-12-11: HYP-035 legend-forced procedures (HYP-020 concrete + HYP-023 hash framing): 936 procedures, 0 anchors, 0 WIF-valid, 0 address hits. SOLUTION.txt absent.
 
 - 2026-12-11: HYP-036 constraint solve of cell->symbol f (855 f, 10 read orders, Claude BSGS-combine maps, multi-pair 2/3->1): 0 survivors, partials at null level, 0 WIF-valid, 0 address hits. SOLUTION.txt absent.
+
+- 2026-12-11: HYP-037 compaction/stride (864 legend/seam streams, face value): 0 anchors, partials at null level, 0 survivors. SOLUTION.txt absent.

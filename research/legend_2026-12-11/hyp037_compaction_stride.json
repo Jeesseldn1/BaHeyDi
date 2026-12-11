@@ -1,0 +1,125 @@
+{
+  "hyp": "HYP-037",
+  "run_at": "2026-12-11T16:05:26+08:00",
+  "offline": true,
+  "self_test": {
+    "N_drop_stride24": true,
+    "placeholder_stride26_glyphpair": true,
+    "C0C24_drop_stride23": true,
+    "dual25_detect": true,
+    "mask_detect": true,
+    "rules_count": true
+  },
+  "n_rules": 864,
+  "n_unique_streams": 864,
+  "classes": [
+    "N",
+    "I",
+    "C0",
+    "C24"
+  ],
+  "real_totals": {
+    "tok": 0,
+    "tok_d25": 0,
+    "tok_d50": 0,
+    "tok_mask": 0,
+    "tokT": 0,
+    "tokT_d25": 0,
+    "tokT_d50": 0,
+    "tokT_mask": 0,
+    "best_single_of5": 3,
+    "best_dual25_of10": 5
+  },
+  "n_null": 100,
+  "null": {
+    "digit_shuffle": {
+      "tok": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tok_d25": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tok_d50": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tok_mask": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tokT": {
+        "mean": 46.08,
+        "max": 768
+      },
+      "tokT_d25": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tokT_d50": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tokT_mask": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "best_single_of5": {
+        "mean": 2.7,
+        "max": 3
+      },
+      "best_dual25_of10": {
+        "mean": 4.19,
+        "max": 5
+      }
+    },
+    "pair_shuffle": {
+      "tok": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tok_d25": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tok_d50": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tok_mask": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tokT": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tokT_d25": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tokT_d50": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "tokT_mask": {
+        "mean": 0.0,
+        "max": 0
+      },
+      "best_single_of5": {
+        "mean": 2.77,
+        "max": 3
+      },
+      "best_dual25_of10": {
+        "mean": 4.17,
+        "max": 5
+      }
+    }
+  },
+  "survivors": [],
+  "survivor_full_read": [],
+  "solution_file_nonempty": false,
+  "seconds": 87.1,
+  "verdict": "MISS"
+}
