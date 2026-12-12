@@ -13,47 +13,34 @@ Start with the table. The sections under it are the evidence for each row.
 
 | Rank | Find | Grade |
 |---:|---|---|
-| 1 | Digit lag 28/29 ≈ 21% vs ~10% chance; within-row lags 1–3 = 0% | **P** |
-| 2 | Face-value streams never emit natural `9vw04` (`natural_token = 0` through HYP-105) | **N** |
-| 3 | Colour is a pure function of the letter (image audit: 0 mismatches) | **P** |
+| 1 | Face-value streams never emit natural `9vw04` (`natural_token = 0`). The open step is the cell→symbol / selection map | **N** |
+| 2 | UTXO algebra: 92404 = 304² − 12; −304 ≡ 221 (mod 525). Constraints only | **P** + author **A** |
+| 3 | Mask gap 25 equals the pair-row width; token ∉ Base58 | **P** |
 | 4 | ORDER lattice; OMITTED = rev(ORDER[5:]); grey-helix gap only at row 18 | **P** |
-| 5 | UTXO algebra: 92404 = 304² − 12; −304 ≡ 221 (mod 525) | **P** + author **A** |
-| 6 | Mask gap 25 equals the pair-row width (dual `9vw04`) | **P** |
+| 5 | Digit constraints only: k=3 diagonal bias (z = +5.4) and no-repeat-within-3. Not a payload | **P** + **N** |
+| 6 | Colour is a pure function of the letter (image audit: 0 mismatches) | **P** |
 | 7 | 92404 ↔ `9vw04` only as a position-aware hybrid, not a global face map | **N/P** |
-| 8 | Expert corridor HYP-099–104 plus grey digit-nudge HYP-105 all miss | **N** |
+| 8 | Cleared corridor HYP-099–106 (includes grey nudge and lag-as-payload) | **N** |
 | 9 | Kryo 42×21 is a working crop; canonical grid stays 21×50 | **P/B** |
 
-Paths below are in this repository. Per-hypothesis `REPORT.md` files from the private continuity archive are not committed here; HYP-084–105 are summarized in the kill list. HYP-105 itself is [`research/results/hyp105_grey_nudge_REPORT.md`](results/hyp105_grey_nudge_REPORT.md). The old “grey #5 at flat 111 → `3VW48`” row is **removed from this ranking** (killed; see below).
+Paths below are in this repository. Per-hypothesis `REPORT.md` files from the private continuity archive are not committed here; HYP-084–106 are summarized in the kill list. HYP-105: [`hyp105_grey_nudge_REPORT.md`](results/hyp105_grey_nudge_REPORT.md). HYP-106: [`hyp106_lag_generator_REPORT.md`](results/hyp106_lag_generator_REPORT.md). Lag 28/29 and the grey +6 bridge are **removed from the open ranking** (killed; see below).
 
 ---
 
 ## Ranked finds (most valuable first)
 
-### 1. Digit lag 28/29 ≈ 21% (only real digit statistic) — **P**
-| | |
-|---|---|
-| **What** | On the 21×25 digit matrix flattened row-major, equality rate at linear lag **28** = 104/497 (**20.93%**), lag **29** = 105/496 (**21.17%**). Matching 2D offsets: **(1,+3)** = 94/440 (**21.36%**), **(1,+4)** = 88/420 (**20.95%**). Uniform chance ≈ 10%; shuffle nulls ≈ 9–13%. **Within-row lags 1,2,3 = 0%.** |
-| **Why valuable** | Only statistically elevated structure in the digits. Mechanism still unknown — but it is a *positive* signal, not a failed guess. |
-| **Unique?** | Public Kryo/sajowl notes do not publish these rates, the within-row 0% result, or shuffle nulls. |
-| **Where** | [`research/results/lag_stats.json`](results/lag_stats.json), [`research/scripts/compute_lag_stats.py`](scripts/compute_lag_stats.py), [`research/geometric_lag_relation.svg`](geometric_lag_relation.svg) |
-| **Look next** | What generator produces lag-28/29 without spelling `9vw04` on face-value reads? |
-
-**Geometric identity (index math, not a cipher proof):** for 25-wide flatten, `i+28 = 25(r+1)+(c+3)` and `i+29 = 25(r+1)+(c+4)` when those columns stay in-row; otherwise the lag crosses an extra row boundary (57 sources for 28; 76 for 29). Counts match `lag_stats.json`.
-
----
-
-### 2. Face-value streams never emit natural `9vw04` — **N** (meta-result)
+### 1. Face-value streams never emit natural `9vw04` — **N** (meta-result)
 | | |
 |---|---|
 | **What** | Across legend/select/transpose/recase (936 procs), stride 22–26 (864 streams), pair→symbol solves (855 maps × 10 orders), grey/Brian/mirror/drop suites through **HYP-105**: **`natural_token = 0`**. A later +6 mod 10 on one grey’s digits spells `9VW04` once; HYP-105 showed that is a coincidence, not a face-value emission (best score 1 = shuffle max). |
 | **Why valuable** | Kills the whole “just select the right cells and read letters” class. Either cell→symbol is not the printed glyph, or `9vw04` exists only after a transform we have not named. |
 | **Unique?** | Kryo tried Caesar/Vigenère/digit isolation and stopped; he did not publish a systematic natural-token = 0 wall. sajowl’s 572 work assumes token presence on a tape — the HYP-085 scan found **0** natural pairs at +572 on 360 tapes. |
 | **Where** | [`research/STATE_2026-12-11.md`](STATE_2026-12-11.md) §2; [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md); HYP-036/037 logs in [`research/legend_2026-12-11/`](legend_2026-12-11/) |
-| **Look next** | Non-face-value cell→symbol maps; media worked examples — not more face-value selectors. |
+| **Look next** | The cell→symbol / selection map first; author media as a worked procedure second. Not more face-value selectors, and not a lag-28/29 cipher. |
 
 ---
 
-### 3. Colour is a pure function of the letter (no extra channel) — **P**
+### 6. Colour is a pure function of the letter (no extra channel) — **P**
 | | |
 |---|---|
 | **What** | O→grey; M,G→blue; N→lavender/purple; else white letter + pink digit. Image audit: **0 mismatches**. Stale OCR colour files disagreed in **43** slots (all explained as N-pair / row-20 mislabels). |
@@ -63,7 +50,7 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 4. Closed forms: ORDER lattice + OMITTED = rev(ORDER[5:]) + grey helix gap at row 18 — **P**
+### 4. Closed forms: ORDER lattice + OMITTED = rev(ORDER[5:]) + grey helix gap at row 18 — **P** (foundation; letters are 525/525 at k=1)
 | | |
 |---|---|
 | **What** | `letter(r,c) = ORDER[(c−r) mod 26]`, ORDER=`TUVWYZROBMJKHLXQNPACDEFGIS`, **0 mismatches**. Missing per-row letter stream **OMITTED = `SIGFEDCAPNQXLHKJMBORZ` = rev(ORDER[5:])**. Grey-O digits `M=10219675314392290314`; **row 18 is the only grey-free row** (omitted letter O). ΣM = **72**. |
@@ -83,7 +70,27 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 5. UTXO algebra: 92404 = 304² − 12 and −304 ≡ 221 (mod 525) — **P** (+ author **A** on intentional 92404)
+### Killed — lag 28/29 as a payload channel — **N** (HYP-106)
+| | |
+|---|---|
+| **Rates** | Lag 28 = 104/497 (**20.93%**), lag 29 = 105/496 (**21.17%**). 2D (1,+3) = 94/440 (**21.4%**), (1,+4) = 88/420 (**21.0%**). Within-row lags 1–3 = **0%** (0/504, 0/483, 0/462): a hard no-repeat-within-3 rule. |
+| **Model** | Best fit is `digit(r,c) ≈ g(c−3r)`. Consistency **0.379** vs control **0.323±0.010** (z = **+5.4**). k=4 is a weaker echo (z = **+2.7**). Letters, by contrast, are a perfect k=1 diagonal (**525/525**). **326/525 cells (62%)** deviate, so the digit diagonal is a tendency, not a tape. |
+| **Payload** | The tape, its mirror, and the deviation string contain none of `9vw04`, `92404`, `304`, `525`, `221`, `16604356`. No 64-hex, 51–52-character, or BSGS shape. |
+| **Oracle** | Plant self-test passed. 12 intermediates and a 2,000,000-check EC stretch: **0 hits**. |
+| **Verdict** | Artifact of the weak k=3 bias, the row-25 flattening, and the no-repeat-within-3 rule. Keep those as constraints (rank 5). Do not chase lag 28/29 as a cipher. |
+| **Where** | [`research/results/hyp106_lag_generator_REPORT.md`](results/hyp106_lag_generator_REPORT.md); row 106 in [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md) |
+
+---
+
+### 5. Digit facts kept as constraints — **P** + **N**
+| | |
+|---|---|
+| **Keep** | No-repeat-within-3 (within-row lags 1–3 = 0%). Weak k=3 diagonal bias, z = +5.4, with 62% of cells off the tape. |
+| **Drop** | Any plan that treats lag 28/29 as the message, a BSGS stride, or a tape to decode. That reading is the killed section above. |
+
+---
+
+### 2. UTXO algebra: 92404 = 304² − 12 and −304 ≡ 221 (mod 525) — **P** (+ author **A** on intentional 92404)
 | | |
 |---|---|
 | **What** | Author confirmed intentional sats. Factor **92404 = 304² − 12**. Grid has 525 pairs; **−304 ≡ 221 (mod 525)**. INT36(`9vw04`)=**16604356**. Announcement token offset **P=291** / len **341**. |
@@ -93,7 +100,7 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 6. Mask separation 25 = pair-row width (dual `9vw04`) — **P**
+### 3. Mask separation 25 = pair-row width (dual `9vw04`) — **P**
 | | |
 |---|---|
 | **What** | Mask `******9vw04********************9vw04`: starts 6 and 31; gap **25** = LD pairs per row. Length 36. Token ∉ Base58 → control/intermediate, not literal WIF text. |
@@ -112,10 +119,10 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 8. Exhaustive negative wall on announcement-as-data, control-plane, and grey digit nudges — **N**
+### 8. Exhaustive negative wall through HYP-106 — **N**
 | | |
 |---|---|
-| **What** | INDEX into announcement (099), INTERLEAVE/zip (100), word/token/checksum ints (101), pure INT36×UTXO arithmetic (102), grey-phase×anchors (103), MITM/collision (104) — **all Expert-exact recipes miss**. Also grid-only control 091–096. Roughly **>2×10⁶** unique offline pubkey checks on 084–104; planted-key self-tests PASS. **HYP-105** adds the grey nudge family: 835 variants, 144 oracle checks, 0 hits. |
+| **What** | INDEX into announcement (099), INTERLEAVE/zip (100), word/token/checksum ints (101), pure INT36×UTXO arithmetic (102), grey-phase×anchors (103), MITM/collision (104) — **all Expert-exact recipes miss**. Also grid-only control 091–096. Roughly **>2×10⁶** unique offline pubkey checks on 084–104; planted-key self-tests PASS. **HYP-105** grey nudges: 835 variants, 144 checks, 0 hits. **HYP-106** lag-as-payload: 12 intermediates plus 2,000,000 EC checks, 0 hits. |
 | **Why valuable** | Maps the closest wrong paths so the next search can start from the positive finds above. |
 | **Unique?** | No other public solver published this Expert-driven wall. |
 | **Where** | [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md), [`EXPERT_CONSULT_PACK.md`](archive/2026-12-12-pre-renew/EXPERT_CONSULT_PACK.md) |
@@ -145,10 +152,11 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ## How to use this ranking
 
-1. **Build on #1–#4** (lag 28/29, the natural-token wall, colour = letter, ORDER/OMITTED).  
-2. **Use #5–#7** as constraints only — do not re-run pure arithmetic or global face maps.  
-3. **Read #8 before any new grind** — if the idea is already in that wall, including HYP-105’s grey digit nudge, stop.  
-4. **Keep the canonical 21×50 grid** unless new image evidence beats #9.
+1. **Start at #1:** the cell→symbol / selection map. Face-value reads do not spell `9vw04`.  
+2. **Then author media as a procedure** (not another character index).  
+3. **Use #2–#5 and colour (#6)** as constraints. Do not re-run pure arithmetic, global face maps, grey +6 nudges, or a lag-28/29 cipher.  
+4. **Read #8 before any new grind** — the corridor now runs through HYP-106.  
+5. **Keep the canonical 21×50 grid** unless new image evidence beats #9.
 
 Companion files:
 

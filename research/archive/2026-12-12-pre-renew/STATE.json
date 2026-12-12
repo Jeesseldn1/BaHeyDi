@@ -97,7 +97,7 @@
     "research/hypothesis_registry.md",
     "research/intermediate_zero_2026-12-11/hypothesis_registry.md"
   ],
-  "next_step_guidance": "Do not repeat kill wall; paste full kill wall to Expert; prefer genuinely new lead types (author media worked example, lag-28/29 mechanism) over char-stream/constant recipes.",
+  "next_step_guidance": "Do not repeat the kill wall through HYP-106. Do not chase lag 28/29 as a cipher (artifact; see research/results/hyp106_lag_generator_REPORT.md) or the grey +6 nudge (HYP-105). Next lead types: cell-to-symbol/selection map, then author media as a worked procedure.",
   "hyp105_correction": {
     "date": "2026-12-12",
     "note": "The anchors GREY5_FLAT=111 and grey5_raw=3VW48 are two different greys. 3VW48 is pair-flat 137, row 5 col 12, m=6 (0-based index 5). Flat 111 is row 4 col 11, m=9, windows 9VW24/9VW28/9VW20. 3VW48 to 9VW04 is +6 mod 10 on all three digits. HYP-105 killed generalizing that nudge (835 variants, best score 1 = shuffle max, 144 oracle checks, 0 hits). See research/results/hyp105_grey_nudge_REPORT.md.",

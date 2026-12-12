@@ -1,4 +1,4 @@
-# KILLS LIST — HYP-084 … HYP-105 (all MISS, 0 oracle hits)
+# KILLS LIST — HYP-084 … HYP-106 (all MISS, 0 oracle hits)
 Total: every hypothesis below was tested offline against the oracle and rejected. SOLUTION.txt never existed.
 Full registries: registry/. Full per-hyp reports: reports/<dir>/REPORT.md.
 
@@ -26,9 +26,10 @@ Full registries: registry/. Full per-hyp reports: reports/<dir>/REPORT.md.
 | 103 | Expert 12k grid-phase × anchors (rotate by ΣM=72, row18 XOR pack, OMITTED ORDER limb-select) | 7,396 | grey_phase_anchor_hyp103/REPORT.md |
 | 104 | Expert 12l MITM/dual-path (BSGS-Anchor-Collision-Mod525 exact collision i=j=11 diff 16511996; Anchor-Grey-XOR; pad-21) | 3,901 | mitm_anchor_hyp104/REPORT.md |
 | 105 | Grey digit-nudge family across all 20 greys (835 variants). `3VW48` is the m=6 grey at (row 5, col 12), pair-flat 137, not flat 111. `3VW48`→`9VW04` is +6 mod 10 on all three digits. Best motif count 1 = shuffle max; gap-25 never | 144 | research/results/hyp105_grey_nudge_REPORT.md |
+| 106 | Lag 28/29 generator. Rates reconfirmed (104/497, 105/496; (1,+3) 94/440, (1,+4) 88/420; within-row 1–3 = 0%). Best model digit(r,c)≈g(c−3r): consistency 0.379 vs 0.323±0.010 (z=+5.4); 326/525 cells deviate. Tape/mirror/deviations hold no anchor and no 64-hex or 51–52-char shape. 12 intermediates + 2,000,000 EC checks miss. Artifact, not a payload | 2,000,012 | research/results/hyp106_lag_generator_REPORT.md |
 
 ## Earlier wall (HYP-001 … HYP-083) — summary
 - See earlier_wall/STATE_2026-12-11.md (what is proven / ruled out / open), earlier_wall/HYP-001_083_headings.md (one line per HYP), earlier_wall/GROK_EXPERT_STEP.md (do-not-repeat list), registry/*.
 - Families: colour filters, de-rainbow/skip-N, rainbow chains (fwd/reverse/mixed), Cayley/digit-lag (28/29) walks, case rules R1–R4, legend procedures (select/transpose/recase), pair→symbol constraint solves, compaction/stride 22–26, grey pointer/VW-diagonal/cross-row window maps (HYP-049…067), mask-fill (079/080), non-mask Expert/Claude (081/082), fragment walk (083), 092+ consult families above.
-- The only statistically real structure found in the digits: lag 28/29 ≈ 21% vs 10% chance (HYP-001), mechanism unknown.
+- Digit lag 28/29 ≈ 21% vs 10% chance was real (HYP-001). HYP-106 (row above) explains it as a weak k=3 diagonal artifact plus the row-25 flatten and a no-repeat-within-3 rule. Do not chase it as a cipher.
 - Key negative insight: with face-value letters/digits, no selection/stride/case/mirror/grey procedure naturally emits 9vw04.
