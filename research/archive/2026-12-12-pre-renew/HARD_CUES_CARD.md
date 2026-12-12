@@ -1,6 +1,8 @@
 # HARD CUES CARD — Gem Finder 9vw04 (one page)
 Archived 2026-12-12 (Asia/Singapore). No keys, no WIFs, no solution here.
 
+**Correction (HYP-105):** the grid line that joins “grey #5”, flat **111**, and raw `3VW48` mixes two greys. `3VW48` is (row 5, col 12), m=6, 0-based index 5, pair-flat **137**. Pair-flat **111** is (row 4, col 11), m=9, windows `9VW24`/`9VW28`/`9VW20`. `3VW48`→`9VW04` is +6 mod 10 on all three digits, and generalizing it is killed (835 variants, best score 1 = shuffle max, 144 oracle checks, 0 hits). See `research/results/hyp105_grey_nudge_REPORT.md`.
+
 ## Author-confirmed / hard cues
 - BSGS is real (Shanks/baby-giant is an intended mechanism).
 - Rainbow = hit-signal (a confirmation cue, not an emission tape).

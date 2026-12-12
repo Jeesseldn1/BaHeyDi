@@ -18,18 +18,16 @@ Most valuable first. Grades: **P** proven from artifacts/scripts · **N** strong
 
 | Rank | Find | Grade |
 |---:|---|---|
-| 1 | Digit lag **28/29 ≈ 21%** vs ~10% chance; within-row lags 1–3 = **0%**. Only durable positive digit statistic. | **P** |
-| 2 | Face-value / grey / Brian / mirror / drop-N streams: **`natural_token = 0`** through HYP-104. Letters-as-printed do not spell `9vw04`. | **N** |
-| 3 | **Colour = letter class** (O grey; M,G blue; N lavender; else white+pink). Audit: 0 mismatches. Colour is not a second channel. | **P** |
-| 4 | Closed form: `letter(r,c) = ORDER[(c−r) mod 26]`; **OMITTED = rev(ORDER[5:])** = `SIGFEDCAPNQXLHKJMBORZ`; grey helix gap **only at row 18**; ΣM = 72. | **P** |
-| 5 | Grey **#5** at flat **111**: raw `3VW48` **+6 → `9VW04`**. Only natural VW origin on the raw grid. | **P** |
-| 6 | UTXO algebra: **92404 = 304² − 12**; **−304 ≡ 221 (mod 525)**; INT36(`9vw04`) = 16604356. Author confirmed the sats are intentional. Constraints, not a key (HYP-102–104 miss). | **P** + **A** |
-| 7 | Mask gap **25** = pair-row width. Dual `9vw04` is control/intermediate (token ∉ Base58). | **P** |
-| 8 | **92404 ↔ 9vw04** only as a position-aware hybrid (mid `4→w`, last `4→4`). Global face maps do not produce the token (HYP-077 class). | **N/P** |
-| 9 | Expert 12g–12l (HYP-099–104) plus grid-only control 091–096: announcement-as-data, pure arithmetic, phase×anchors, and MITM all miss. **>2×10⁶** offline checks, plants PASS. A map of the closest wrong paths. | **N** |
-| 10 | Kryo **42×21** (“42 COLUNAS DE TUDO”) is a cropped/digit-isolation working view. Canonical grid remains **21×50 / 21×25**. Spoken “53 digits” stays inconsistent. | **P/B** |
+| 1 | Face-value streams: **`natural_token = 0`** through HYP-106. The open step is the cell→symbol / selection map. | **N** |
+| 2 | UTXO algebra: **92404 = 304² − 12**; **−304 ≡ 221 (mod 525)**. Constraints, not a scalar (HYP-102–104 miss). | **P** + **A** |
+| 3 | Mask gap **25** = pair-row width. Token ∉ Base58 (control/intermediate). | **P** |
+| 4 | Closed form: `letter(r,c) = ORDER[(c−r) mod 26]` (525/525); **OMITTED = rev(ORDER[5:])**; grey gap **only at row 18**. | **P** |
+| 5 | Digit constraints only: no-repeat-within-3, and a weak k=3 diagonal (z = +5.4, 62% of cells off the tape). Not a payload. | **P** + **N** |
+| 6 | **Colour = letter class**. Audit: 0 mismatches. Not a second channel. | **P** |
+| 7 | Cleared corridor HYP-099–106, including grey digit nudges and lag-as-payload. | **N** |
+| 8 | Kryo **42×21** is a working crop. Canonical grid remains **21×50 / 21×25**. | **P/B** |
 
-Build on 1–5. Treat 6–8 as constraints. Read 9 before any new grind. Do not fork geometry past 10 without new image evidence.
+Closeness order is [`CLOSEST_TO_ANSWER.md`](CLOSEST_TO_ANSWER.md). Grey#5+6 is killed (HYP-105). Lag 28/29 as a cipher is killed (HYP-106): [`results/hyp106_lag_generator_REPORT.md`](results/hyp106_lag_generator_REPORT.md).
 
 ---
 
@@ -57,7 +55,7 @@ Build on 1–5. Treat 6–8 as constraints. Read 9 before any new grind. Do not 
 | Grey letter glyph | stored/printed as **`0`** (20 grey pairs) | audit |
 | Grey digits M | `10219675314392290314` (ΣM = **72**) | helix |
 | Only grey-free row | **row 18** | digit helix gap |
-| Grey #5 flat index | **111**; raw `3VW48`; +6 → `9VW04` | only natural VW origin on raw grid |
+| Grey windows (HYP-105) | `3VW48` is (row 5, col 12), m=6, pair-flat **137**. Pair-flat **111** is (row 4, col 11), m=9, windows `9VW24`/`9VW28`/`9VW20`. `3VW48`→`9VW04` is +6 mod 10 on all three digits and does **not** generalize | [`results/hyp105_grey_nudge_REPORT.md`](results/hyp105_grey_nudge_REPORT.md) |
 | Announcement (2024-12-21) | **341** chars; author-planted `9vw04` at offset **P = 291** | `clues/post_2024-12-21.txt` |
 
 ### 1.3 Author HARD cues (locked 2026-12-12)
@@ -75,12 +73,12 @@ One-page copy: [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD
 ### 1.4 Statistical signal that survived (find #1)
 | Signal | Observation | Status |
 |---|---|---|
-| Digit lag **28 / 29** | ≈ 21% equality vs ~10% chance (row-major digit stream); within-row lags 1–3 = 0% | **Real structure; mechanism unknown** (HYP-001 era). Only durable positive statistic from the whole wall. Recount: [`research/results/lag_stats.json`](results/lag_stats.json). |
+| Digit lag **28 / 29** | 104/497 (20.93%) and 105/496 (21.17%); (1,+3) 94/440 (21.4%); (1,+4) 88/420 (21.0%); within-row lags 1–3 = 0% | **Artifact, not a payload** (HYP-106). Weak k=3 diagonal, z = +5.4, 326/525 cells off the tape. Do not decode it. [`results/hyp106_lag_generator_REPORT.md`](results/hyp106_lag_generator_REPORT.md). |
 
 ### 1.5 Negative facts that every Dec 11–12 suite reconfirmed (find #2 and #9)
 | Negative fact | Evidence |
 |---|---|
-| **Natural `9vw04` / `9VW04` never emerges** from grey / Brian / mirror / drop-N streams | `natural_token = 0` across essentially all suites (084–104). The only natural-ish form is grey#5 +6 → `9VW04` on the raw grid. |
+| **Natural `9vw04` / `9VW04` never emerges** from grey / Brian / mirror / drop-N streams | `natural_token = 0` across suites 084–105. The `3VW48`+6 spelling is a one-grey coincidence (HYP-105), not a face-value emission. |
 | Digit run **`92404` almost never appears** in emitted strings | `contains_92404 = 0` in 099–101, 104; `b36 % 92404 == 0` survivors = 0 in 099–100. |
 | Accidental `b36 % 525 ∈ {111,221}` hits are **noise** | 13 / 9 / 87 / 4 accidental gates; none led to the target pubkey. |
 | Forced mask-fill (hand-paste `9vw04`×2) proves nothing | HYP-079/080/084/088 rejected. |
@@ -103,10 +101,12 @@ This is find **#9** in one table: the closest wrong paths, already measured. Ful
 | Expert 12j pure arithmetic | **102** | Exact `(16604356×304+92404)`, `×25` swaps, mod-525 concat 181‖4 — all miss |
 | Expert 12k phase×anchors | **103** | Rotate-by-ΣM=72; row18 XOR pack; OMITTED ORDER limb-select |
 | Expert 12l MITM | **104** | BSGS collision `(baby−giant)≡221 mod 525` (exact i=j=11, diff 16511996); XOR meet; pad-21 |
+| Grey digit nudge | **105** | 835 variants; best score 1 = shuffle max; `3VW48`→`9VW04` is +6 mod 10 on all three digits of the m=6 grey at pair-flat 137; 144 oracle checks, 0 hits |
+| Lag generator | **106** | k=3 diagonal consistency 0.379 vs 0.323±0.010 (z=+5.4); 62% of cells deviate; no anchor on the tape; 12 intermediates + 2,000,000 EC checks, 0 hits |
 
-**Rough EC this stretch alone:** well over **2×10⁶** unique offline pubkey checks across 084–104, **0 hits**.
+**Rough EC this stretch alone:** well over **2×10⁶** unique offline pubkey checks across 084–104, plus 144 on HYP-105 and 2,000,012 on HYP-106, **0 hits**.
 
-Do **not** re-parameterise these families. The positive structure to build on is lag 28/29, the colour=letter law, the OMITTED closed form, and grey#5 — not another variant of the rows above.
+Do **not** re-parameterise these families, do **not** generalize the grey +6 nudge, and do **not** treat lag 28/29 as a cipher. The open step is the cell→symbol / selection map. Colour = letter and the OMITTED closed form stay as constraints.
 
 Earlier wall (HYP-001…083) in this repo: [`research/STATE_2026-12-11.md`](STATE_2026-12-11.md), [`GROK_EXPERT_STEP.md`](../GROK_EXPERT_STEP.md), [`research/hypothesis_registry.md`](hypothesis_registry.md).
 
@@ -116,42 +116,37 @@ Earlier wall (HYP-001…083) in this repo: [`research/STATE_2026-12-11.md`](STAT
 
 No claim of probability of solving. These are the under-tested questions the ranking leaves open. They are not a second kill list.
 
-### From find #1 — Digit lag 28/29 mechanism
-- **Why:** Only statistically real, reproducible signal in the digit stream (~21% vs ~10%).  
-- **Where to look:** [`research/results/lag_stats.json`](results/lag_stats.json), [`research/scripts/compute_lag_stats.py`](scripts/compute_lag_stats.py), [`research/geometric_lag_relation.svg`](geometric_lag_relation.svg), HYP-001 notes in [`research/STATE_2026-12-11.md`](STATE_2026-12-11.md).  
-- **Ask:** what *process* produces lag-28/29 equality without emitting natural `9vw04`?  
-- **Do not:** treat lag as a free BSGS stride without a falsifiable map to the HARD cues.
+### From find #1 — The missing cell→symbol / selection map
+- **Why:** Face-value letters+digits never naturally emit `9vw04`. HYP-105 removed the grey +6 window. HYP-106 removed lag 28/29 as the missing generator.  
+- **Where to look:** colour legend + intentional-mistake semantics (Brian / missing-n) as *selection rules*, not post-filters on an already-chosen tape. Prior transcription audit: 0 mismatches — prefer interpretation over re-OCR ([`clues/pass_grid_audit.json`](../clues/pass_grid_audit.json)).  
+- **Do not:** invent R1/R2/R3 case rules already killed in the earlier wall, and do not hand-paste `9vw04`×2.
 
-### From find #2 — Author media as a worked example (not as another text tape)
+### Author media as a worked example (not as another text tape)
 - **Why:** Text-stream readings of announcement/grid are exhausted (find #9, HYP-099–104). Author media may show *how* BSGS/rainbow/mirror are meant to be applied.  
 - **Where to look:** `clues/table.jpg`, `clues/shanks.jpg`, `clues/rainbow.mp4`, frames under `clues/media_forensics/`, posts under `clues/sources/` and `clues/newclue/`.  
 - **Do not:** OCR the media back into another 099-style character index.
 
-### From finds #2 and #5 — The missing cell→symbol / selection map
-- **Why:** Face-value letters+digits never naturally emit `9vw04`. Grey#5+6 is the only raw-grid VW origin, and it is a single window, not a selection rule for the whole mask.  
-- **Where to look:** colour legend + intentional-mistake semantics (Brian / missing-n) as *selection rules*, not post-filters on an already-chosen tape. Prior transcription audit: 0 mismatches — prefer *interpretation* over re-OCR ([`clues/pass_grid_audit.json`](../clues/pass_grid_audit.json)).  
-- **Do not:** invent R1/R2/R3 case rules already killed in the earlier wall.
 
 ### Untested artifact hold-list (low prior, cheap)
 - HYP-011 (“21,000,001” post), HYP-012 (curve art secp256k1 vs P-256), HYP-013, HYP-014 (block 138,725).  
 - **Where:** [`research/STATE_2026-12-11.md`](STATE_2026-12-11.md) §3; [`research/hypothesis_registry.md`](hypothesis_registry.md).
 
 ### Explicitly closed by find #9
-Announcement-as-data (index / zip / word-ints), pure INT36×UTXO arithmetic, grey-phase×anchor byte games, MITM on anchors+steps 21/25 — **all Expert-exact recipes missed** (099–104). Keep the anchors (find #6) as constraints.
+Announcement-as-data (index / zip / word-ints), pure INT36×UTXO arithmetic, grey-phase×anchor byte games, MITM on anchors+steps 21/25, the grey digit-nudge family, and lag 28/29 as a payload — **missed** (099–106). Keep the UTXO anchors (find #2) as constraints.
 
 ---
 
 ## 4. Where to look (checklist)
 
-1. Read [`RANKED_UNIQUE_FINDS.md`](RANKED_UNIQUE_FINDS.md) (the table above is the short form).  
+1. Read [`CLOSEST_TO_ANSWER.md`](CLOSEST_TO_ANSWER.md) first (cell→symbol map is ★1), then [`RANKED_UNIQUE_FINDS.md`](RANKED_UNIQUE_FINDS.md).  
 2. Read [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md) before any new suite.  
 3. Skim [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md); if the idea matches a row, **stop**.  
 4. Read [`OPEN_LEADS_AND_DO_NOT_REDO.md`](archive/2026-12-12-pre-renew/OPEN_LEADS_AND_DO_NOT_REDO.md).  
 5. Load the oracle locally: `tools/common_gf.py` / `tools/check.py` — planted-key self-test first; never paste keys into git.  
-6. For find #1: open `research/results/lag_stats.json` and design one falsifiable mechanism test.  
+6. For the open step: design one falsifiable cell→symbol rule. Do not open lag 28/29 as that test; HYP-106 already closed it.  
 7. For author media: open `clues/table.jpg`, `clues/shanks.jpg`, `clues/rainbow.mp4`; write a *procedure* the media demonstrates, then one offline FAIL-observable.  
 8. Before any external consult: paste the kill wall + HARD cues (template in [`EXPERT_CONSULT_PACK.md`](archive/2026-12-12-pre-renew/EXPERT_CONSULT_PACK.md)).  
-9. Machine state: [`STATE.json`](archive/2026-12-12-pre-renew/STATE.json) (`last_hyp=104`, `solution=false`).
+9. Machine state at archive cut: [`STATE.json`](archive/2026-12-12-pre-renew/STATE.json) (`solution=false`). Later reports: [`results/hyp105_grey_nudge_REPORT.md`](results/hyp105_grey_nudge_REPORT.md), [`results/hyp106_lag_generator_REPORT.md`](results/hyp106_lag_generator_REPORT.md).
 
 ---
 
