@@ -1,5 +1,7 @@
 # BaHeyDi / 9vw04 — Research findings and clue map
 
+**Update 2026-12-12 — start here:** [`CLOSEST_TO_ANSWER.md`](CLOSEST_TO_ANSWER.md) re-scores the rush by closeness (★1 grey#5+6→`9VW04`, ★2 second token not from face-value reads, ★3 lag 28/29, ★4 UTXO algebra as constraints, ★5 mask gap 25 / token not in Base58, then the ORDER/OMITTED foundation and the cleared Expert corridor). Unique-finds ranking: [`RANKED_UNIQUE_FINDS.md`](RANKED_UNIQUE_FINDS.md). Facts then wall: [`RUSH_FINDINGS_2026-12-11_12.md`](RUSH_FINDINGS_2026-12-11_12.md). Kills: [`archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md). Unsolved. The historical clue map below is unchanged.
+
 **Status:** Working research note. Hypotheses are not a proposed solution.  
 **Repository:** `Jeesseldn1/BaHeyDi`  
 **Last audit:** 2026-12-11 (Asia/Singapore)  
