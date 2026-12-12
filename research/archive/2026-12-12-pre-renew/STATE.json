@@ -1,0 +1,101 @@
+{
+  "puzzle": "Gem Finder 9vw04 (public, @GemfinderOfX)",
+  "last_hyp": 104,
+  "last_hyp_result": "MISS (3,901 EC)",
+  "usage_at_archive": "~94.8%",
+  "solution": false,
+  "solution_file_present": false,
+  "date": "2026-12-12",
+  "timezone": "Asia/Singapore",
+  "archive_reason": "usage_cut_pre_renew",
+  "archive_path": "/workspace/gemfinder/archive/2026-12-12-pre-renew/",
+  "hard_cues": [
+    "BSGS real",
+    "rainbow=hit-signal",
+    "Brian A<->I + drop-N",
+    "greys=INDICES not shifts",
+    "mirror in scope",
+    "WIF final",
+    "zero glyph as printed '0'",
+    "92404 sats intentional (author confirmed)",
+    "9vw04 not in Base58 -> control/intermediate"
+  ],
+  "anchors": {
+    "grid": "21x50 = 21x25 LD pairs",
+    "letter_rule": "ORDER[(c-r)%26]",
+    "ORDER": "TUVWYZROBMJKHLXQNPACDEFGIS",
+    "OMITTED": "SIGFEDCAPNQXLHKJMBORZ",
+    "M": "10219675314392290314",
+    "sumM": 72,
+    "row18_only_grey_free": true,
+    "GREY5_FLAT": 111,
+    "grey5_raw": "3VW48",
+    "grey5_plus6": "9VW04",
+    "INT36_9vw04": 16604356,
+    "UTXO_sats": 92404,
+    "UTXO_identity": "304^2-12",
+    "neg304_mod525": 221,
+    "mask": "******9vw04********************9vw04",
+    "mask_gap": 25,
+    "announcement_len": 341,
+    "token_offset_P": 291
+  },
+  "target": {
+    "address": "bc1qr5mssp6snmduqp9enx4dzmcxvk7qw83lceyy2v",
+    "hash160": "1d370807509edbc004b999aad16f0665bc071e3f",
+    "pubkey_compressed": "039d7ce87733444acfde33960964344d8201d2d92ccdad0f5045e40fdcf963475b"
+  },
+  "oracle": {
+    "module": "/workspace/gemfinder/tools/common_gf.py",
+    "venv": "/workspace/gemfinder-venv"
+  },
+  "killed": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "killed_note": "HYP-084..104 inclusive (093b is a remainder run of 093); earlier wall HYP-001..083 also all rejected",
+  "killed_families_by_round": {
+    "12g": "099 index-into-announcement",
+    "12h": "100 interleave/zip",
+    "12i": "101 word/token control ints",
+    "12j": "102 pure arithmetic",
+    "12k": "103 grid-phase x anchors",
+    "12l": "104 MITM/dual-path"
+  },
+  "consult_rounds_archived": [
+    "12c",
+    "12d",
+    "12e",
+    "12f",
+    "12g",
+    "12h",
+    "12i",
+    "12j",
+    "12k",
+    "12l"
+  ],
+  "registries": [
+    "research/hypothesis_registry.md",
+    "research/intermediate_zero_2026-12-11/hypothesis_registry.md"
+  ],
+  "next_step_guidance": "Do not repeat kill wall; paste full kill wall to Expert; prefer genuinely new lead types (author media worked example, lag-28/29 mechanism) over char-stream/constant recipes."
+}

@@ -1,0 +1,161 @@
+# Ranked unique finds — evidence other public solvers have not published
+
+**Puzzle:** Gem Finder `9vw04` · **Repo:** Jeesseldn1/BaHeyDi · **Date:** 2026-12-12 (Asia/Singapore)  
+**Status:** Unsolved. Offline oracle only. **No keys / WIFs / SOLUTION here.**
+
+These are **reproducible discoveries** from the Dec 8–12 work (especially the Dec 11–12 rush), ranked by **research value** (how much they constrain the remaining search).  
+“Unique vs other solvers” means: not present in Kryo’s public walkthrough, sajowl’s 572-spacing notes, or other X solver chatter logged in this repo — or stated here with stronger measurement than those sources.
+
+Evidence grades: **A** author-verbatim · **P** proven from our artifacts/scripts · **N** strong negative from oracle+nulls · **B** third-party we rechecked.
+
+Start with the table. The sections under it are the evidence for each row.
+
+| Rank | Find | Grade |
+|---:|---|---|
+| 1 | Digit lag 28/29 ≈ 21% vs ~10% chance; within-row lags 1–3 = 0% | **P** |
+| 2 | Face-value streams never emit natural `9vw04` (`natural_token = 0` through HYP-104) | **N** |
+| 3 | Colour is a pure function of the letter (image audit: 0 mismatches) | **P** |
+| 4 | ORDER lattice; OMITTED = rev(ORDER[5:]); grey-helix gap only at row 18 | **P** |
+| 5 | Grey #5 at flat 111: raw `3VW48` +6 → `9VW04` (only natural VW origin) | **P** |
+| 6 | UTXO algebra: 92404 = 304² − 12; −304 ≡ 221 (mod 525) | **P** + author **A** |
+| 7 | Mask gap 25 equals the pair-row width (dual `9vw04`) | **P** |
+| 8 | 92404 ↔ `9vw04` only as a position-aware hybrid, not a global face map | **N/P** |
+| 9 | Expert 12g–12l announcement/control recipes all miss (a negative find) | **N** |
+| 10 | Kryo 42×21 is a working crop; canonical grid stays 21×50 | **P/B** |
+
+Paths below are in this repository. Per-hypothesis `REPORT.md` files from the private continuity archive are not committed here; HYP-084–104 are summarized in the kill list.
+
+---
+
+## Ranked finds (most valuable first)
+
+### 1. Digit lag 28/29 ≈ 21% (only real digit statistic) — **P**
+| | |
+|---|---|
+| **What** | On the 21×25 digit matrix flattened row-major, equality rate at linear lag **28** = 104/497 (**20.93%**), lag **29** = 105/496 (**21.17%**). Matching 2D offsets: **(1,+3)** = 94/440 (**21.36%**), **(1,+4)** = 88/420 (**20.95%**). Uniform chance ≈ 10%; shuffle nulls ≈ 9–13%. **Within-row lags 1,2,3 = 0%.** |
+| **Why valuable** | Only statistically elevated structure in the digits. Mechanism still unknown — but it is a *positive* signal, not a failed guess. |
+| **Unique?** | Public Kryo/sajowl notes do not publish these rates, the within-row 0% result, or shuffle nulls. |
+| **Where** | [`research/results/lag_stats.json`](results/lag_stats.json), [`research/scripts/compute_lag_stats.py`](scripts/compute_lag_stats.py), [`research/geometric_lag_relation.svg`](geometric_lag_relation.svg) |
+| **Look next** | What generator produces lag-28/29 without spelling `9vw04` on face-value reads? |
+
+**Geometric identity (index math, not a cipher proof):** for 25-wide flatten, `i+28 = 25(r+1)+(c+3)` and `i+29 = 25(r+1)+(c+4)` when those columns stay in-row; otherwise the lag crosses an extra row boundary (57 sources for 28; 76 for 29). Counts match `lag_stats.json`.
+
+---
+
+### 2. Face-value streams never emit natural `9vw04` — **N** (meta-result)
+| | |
+|---|---|
+| **What** | Across legend/select/transpose/recase (936 procs), stride 22–26 (864 streams), pair→symbol solves (855 maps × 10 orders), grey/Brian/mirror/drop suites through **HYP-104**: **`natural_token = 0`**. The only natural-ish form on the *raw* grid is grey#5 raw `3VW48` **+6 → `9VW04`**. |
+| **Why valuable** | Kills the whole “just select the right cells and read letters” class. Either cell→symbol is not the printed glyph, or `9vw04` exists only after a transform we have not named. |
+| **Unique?** | Kryo tried Caesar/Vigenère/digit isolation and stopped; he did not publish a systematic natural-token = 0 wall. sajowl’s 572 work assumes token presence on a tape — the HYP-085 scan found **0** natural pairs at +572 on 360 tapes. |
+| **Where** | [`research/STATE_2026-12-11.md`](STATE_2026-12-11.md) §2; [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md); HYP-036/037 logs in [`research/legend_2026-12-11/`](legend_2026-12-11/) |
+| **Look next** | Non-face-value cell→symbol maps; media worked examples — not more face-value selectors. |
+
+---
+
+### 3. Colour is a pure function of the letter (no extra channel) — **P**
+| | |
+|---|---|
+| **What** | O→grey; M,G→blue; N→lavender/purple; else white letter + pink digit. Image audit: **0 mismatches**. Stale OCR colour files disagreed in **43** slots (all explained as N-pair / row-20 mislabels). |
+| **Why valuable** | Colour cannot carry independent per-cell information. Any “colour filter = second tape” theory is constrained: colour only restates the letter class. |
+| **Unique?** | Kryo treated violet/purple as a separate observation; the audit closed it to a letter function. |
+| **Where** | [`clues/grid_meta.json`](../clues/grid_meta.json) `colours`, [`clues/pass_grid_audit.json`](../clues/pass_grid_audit.json), [`research/scripts/validate_colours.py`](scripts/validate_colours.py) |
+
+---
+
+### 4. Closed forms: ORDER lattice + OMITTED = rev(ORDER[5:]) + grey helix gap at row 18 — **P**
+| | |
+|---|---|
+| **What** | `letter(r,c) = ORDER[(c−r) mod 26]`, ORDER=`TUVWYZROBMJKHLXQNPACDEFGIS`, **0 mismatches**. Missing per-row letter stream **OMITTED = `SIGFEDCAPNQXLHKJMBORZ` = rev(ORDER[5:])**. Grey-O digits `M=10219675314392290314`; **row 18 is the only grey-free row** (omitted letter O). ΣM = **72**. |
+| **Why valuable** | Turns “missing letters / grey gaps” from folklore into exact algebra. Intentional-mistake reading (author Dec 11) fits: omission is designed, not OCR error. |
+| **Unique?** | Kryo saw “missing letter” columns qualitatively; this note has the closed form and the row-18 uniqueness. |
+| **Where** | [`clues/grid_meta.json`](../clues/grid_meta.json), [`research/scripts/validate_grid.py`](scripts/validate_grid.py), [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md) |
+
+---
+
+### 5. Grey#5 @ flat 111 is the only natural VW origin (`3VW48`+6→`9VW04`) — **P**
+| | |
+|---|---|
+| **What** | GREY5_FLAT = **111**. Raw grey#5 window `3VW48`; apply +6 on the leading digit → **`9VW04`**. No other grey-indexed raw window yields a VW/`9vw04`-shaped token without hand-paste. |
+| **Why valuable** | Pins the single geometric bridge from greys-as-indices to the mask token on the raw grid. |
+| **Unique?** | Not in the Kryo/sajowl writeups archived here. |
+| **Where** | [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md) |
+
+---
+
+### 6. UTXO algebra: 92404 = 304² − 12 and −304 ≡ 221 (mod 525) — **P** (+ author **A** on intentional 92404)
+| | |
+|---|---|
+| **What** | Author confirmed intentional sats. Factor **92404 = 304² − 12**. Grid has 525 pairs; **−304 ≡ 221 (mod 525)**. INT36(`9vw04`)=**16604356**. Announcement token offset **P=291** / len **341**. |
+| **Why valuable** | Gives the only clean numeric anchors tying UTXO ↔ grid modulus ↔ mask token. |
+| **Unique?** | Author’s “for a reason” is public; the **304²−12** and **221 mod 525** packaging is this measurement. Pure arithmetic on these anchors alone still **missed** (HYP-102–104) — so they are constraints, not a key. |
+| **Where** | [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md); HYP-102/103/104 rows in [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md) |
+
+---
+
+### 7. Mask separation 25 = pair-row width (dual `9vw04`) — **P**
+| | |
+|---|---|
+| **What** | Mask `******9vw04********************9vw04`: starts 6 and 31; gap **25** = LD pairs per row. Length 36. Token ∉ Base58 → control/intermediate, not literal WIF text. |
+| **Why valuable** | Ties mask geometry to grid geometry without assuming a WIF template. |
+| **Unique?** | Dual token is public; equality to pair-row width is called out and checked by [`research/scripts/validate_mask.py`](scripts/validate_mask.py). |
+| **Where** | [`BaHeyDi_research_findings_and_clue_map.md`](BaHeyDi_research_findings_and_clue_map.md) Part A4; HYP-006 in [`hypothesis_registry.md`](hypothesis_registry.md) |
+
+---
+
+### 8. Position-aware face map 92404 ↔ 9vw04 is hybrid-only — **N/P**
+| | |
+|---|---|
+| **What** | Global digit→letter face maps fail; only a **position-aware hybrid** (mid `4→w`, last `4→4`, etc.) even *looks* like the token, and suites using it still miss the oracle (HYP-077/078 class). |
+| **Why valuable** | Stops solvers from treating 92404→9vw04 as a uniform substitution cipher. |
+| **Where** | Note on [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md). Full HYP-077/078 reports are not in this repo. |
+
+---
+
+### 9. Exhaustive negative wall on announcement-as-data & control-plane (Expert 12g–12l) — **N**
+| | |
+|---|---|
+| **What** | INDEX into announcement (099), INTERLEAVE/zip (100), word/token/checksum ints (101), pure INT36×UTXO arithmetic (102), grey-phase×anchors (103), MITM/collision (104) — **all Expert-exact recipes miss**. Also grid-only control 091–096. Roughly **>2×10⁶** unique offline pubkey checks this stretch; planted-key self-tests PASS. |
+| **Why valuable** | Maps the closest wrong paths so the next search can start from the positive finds above. |
+| **Unique?** | No other public solver published this Expert-driven wall. |
+| **Where** | [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md), [`EXPERT_CONSULT_PACK.md`](archive/2026-12-12-pre-renew/EXPERT_CONSULT_PACK.md) |
+
+---
+
+### 10. Kryo 42×21 vs canonical 21×50 resolved — **P/B**
+| | |
+|---|---|
+| **What** | Kryo’s video/notes use **42 columns** (“42 COLUNAS DE TUDO”); spoken “53 digits” is inconsistent. The audit keeps **21×50 glyphs / 21×25 pairs**. Frames are archived; his width is a cropped/digit-isolation working view, not a second canonical grid. |
+| **Why valuable** | Keeps the community on one geometry. |
+| **Where** | [`BaHeyDi_research_findings_and_clue_map.md`](BaHeyDi_research_findings_and_clue_map.md) §B2 discrepancy table; [`clues/kryo_frames/`](../clues/kryo_frames/) |
+
+---
+
+## Also valuable (supporting)
+
+| Find | Grade | Note |
+|---|---|---|
+| TARGET_PUB + hash160 fixed; planted-key oracle self-tests | P | Negatives are not tooling bugs. Public target only; see `tools/common_gf.py`. |
+| Author Dec 11: grid exact; “mistakes” intentional | A | Stop “fixing” omission |
+| Greys = indices (HARD cue), not VW shifts | A+N | Shift families systematically missed |
+| Rainbow = hit-signal, not emission tape | A+N | De-rainbow/skip-N families = 0 |
+| sajowl +572 natural pairs = 0 on 360 tapes | N | Their spacing observation ≠ an emission of the token |
+
+---
+
+## How to use this ranking
+
+1. **Build on #1–#5** (positive structure, plus the hard negative that redefines the search).  
+2. **Use #6–#8** as constraints only — do not re-run pure arithmetic or global face maps.  
+3. **Read #9 before any new grind** — if the idea is already in that wall, stop.  
+4. **Keep the canonical 21×50 grid** unless new image evidence beats #10.
+
+Companion files:
+
+- [`RUSH_FINDINGS_2026-12-11_12.md`](RUSH_FINDINGS_2026-12-11_12.md) — this ranking, then verified facts, then the ruled-out wall
+- [`archive/2026-12-12-pre-renew/HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md)
+- [`archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md)
+- [`archive/2026-12-12-pre-renew/OPEN_LEADS_AND_DO_NOT_REDO.md`](archive/2026-12-12-pre-renew/OPEN_LEADS_AND_DO_NOT_REDO.md)
+- [`archive/2026-12-12-pre-renew/EXPERT_CONSULT_PACK.md`](archive/2026-12-12-pre-renew/EXPERT_CONSULT_PACK.md)
+- [`archive/2026-12-12-pre-renew/STATE.json`](archive/2026-12-12-pre-renew/STATE.json) (`solution: false`)
+- [`archive/2026-12-12-pre-renew/README.md`](archive/2026-12-12-pre-renew/README.md) — private-workspace paths inside the companions, mapped onto this repo
