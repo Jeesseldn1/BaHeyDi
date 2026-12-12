@@ -18,13 +18,14 @@ Research documentation contains the current clue map, hypotheses, reproducibilit
 historical experiment results. Hypotheses are not established solutions; consult the experiment
 history before repeating a test.
 
-Start here: [`research/CLOSEST_TO_ANSWER.md`](research/CLOSEST_TO_ANSWER.md) — closeness re-score of the Dec 11–12 rush (★1 grey#5+6→`9VW04`, ★2 `natural_token = 0`, ★3 lag 28/29, ★4 UTXO algebra as constraints, ★5 mask gap 25). Then [`research/RANKED_UNIQUE_FINDS.md`](research/RANKED_UNIQUE_FINDS.md). Unsolved.
+Start here: [`research/CLOSEST_TO_ANSWER.md`](research/CLOSEST_TO_ANSWER.md) — closeness re-score after HYP-105 (★1 lag 28/29, ★2 `natural_token = 0`, ★3 UTXO algebra as constraints, ★4 mask gap 25 / token not Base58, ★5 ORDER/OMITTED/row 18). Grey#5+6 is killed. Then [`research/RANKED_UNIQUE_FINDS.md`](research/RANKED_UNIQUE_FINDS.md). Unsolved.
 
 | Document | Contents |
 | --- | --- |
-| [`research/CLOSEST_TO_ANSWER.md`](research/CLOSEST_TO_ANSWER.md) | **Start here.** Closest-to-answer re-score (2026-12-12). Unsolved. |
+| [`research/CLOSEST_TO_ANSWER.md`](research/CLOSEST_TO_ANSWER.md) | **Start here.** Closest-to-answer re-score after HYP-105. Lag 28/29 first. Unsolved. |
+| [`research/results/hyp105_grey_nudge_REPORT.md`](research/results/hyp105_grey_nudge_REPORT.md) | HYP-105: grey digit-nudge family killed (835 variants, 144 oracle checks, 0 hits). |
 | [`research/RANKED_UNIQUE_FINDS.md`](research/RANKED_UNIQUE_FINDS.md) | Unique-vs-other-solvers ranking of the same evidence. |
-| [`research/RUSH_FINDINGS_2026-12-11_12.md`](research/RUSH_FINDINGS_2026-12-11_12.md) | Same ranking, then verified facts, then the HYP-084–104 ruled-out wall. |
+| [`research/RUSH_FINDINGS_2026-12-11_12.md`](research/RUSH_FINDINGS_2026-12-11_12.md) | Verified facts, then the HYP-084–105 ruled-out wall. |
 | [`NOTES.md`](NOTES.md) | Chronological working log: every pass, its inputs, and its result. |
 | [`GROK_EXPERT_STEP.md`](GROK_EXPERT_STEP.md) | Exhausted-hypothesis list and status summary (do-not-repeat). |
 | [`research/BaHeyDi_research_findings_and_clue_map.md`](research/BaHeyDi_research_findings_and_clue_map.md) | Verified facts · source observations · hypotheses · rejected approaches · reproducibility. |

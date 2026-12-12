@@ -14,17 +14,16 @@ Start with the table. The sections under it are the evidence for each row.
 | Rank | Find | Grade |
 |---:|---|---|
 | 1 | Digit lag 28/29 ≈ 21% vs ~10% chance; within-row lags 1–3 = 0% | **P** |
-| 2 | Face-value streams never emit natural `9vw04` (`natural_token = 0` through HYP-104) | **N** |
+| 2 | Face-value streams never emit natural `9vw04` (`natural_token = 0` through HYP-105) | **N** |
 | 3 | Colour is a pure function of the letter (image audit: 0 mismatches) | **P** |
 | 4 | ORDER lattice; OMITTED = rev(ORDER[5:]); grey-helix gap only at row 18 | **P** |
-| 5 | Grey #5 at flat 111: raw `3VW48` +6 → `9VW04` (only natural VW origin) | **P** |
-| 6 | UTXO algebra: 92404 = 304² − 12; −304 ≡ 221 (mod 525) | **P** + author **A** |
-| 7 | Mask gap 25 equals the pair-row width (dual `9vw04`) | **P** |
-| 8 | 92404 ↔ `9vw04` only as a position-aware hybrid, not a global face map | **N/P** |
-| 9 | Expert 12g–12l announcement/control recipes all miss (a negative find) | **N** |
-| 10 | Kryo 42×21 is a working crop; canonical grid stays 21×50 | **P/B** |
+| 5 | UTXO algebra: 92404 = 304² − 12; −304 ≡ 221 (mod 525) | **P** + author **A** |
+| 6 | Mask gap 25 equals the pair-row width (dual `9vw04`) | **P** |
+| 7 | 92404 ↔ `9vw04` only as a position-aware hybrid, not a global face map | **N/P** |
+| 8 | Expert corridor HYP-099–104 plus grey digit-nudge HYP-105 all miss | **N** |
+| 9 | Kryo 42×21 is a working crop; canonical grid stays 21×50 | **P/B** |
 
-Paths below are in this repository. Per-hypothesis `REPORT.md` files from the private continuity archive are not committed here; HYP-084–104 are summarized in the kill list.
+Paths below are in this repository. Per-hypothesis `REPORT.md` files from the private continuity archive are not committed here; HYP-084–105 are summarized in the kill list. HYP-105 itself is [`research/results/hyp105_grey_nudge_REPORT.md`](results/hyp105_grey_nudge_REPORT.md). The old “grey #5 at flat 111 → `3VW48`” row is **removed from this ranking** (killed; see below).
 
 ---
 
@@ -46,7 +45,7 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 ### 2. Face-value streams never emit natural `9vw04` — **N** (meta-result)
 | | |
 |---|---|
-| **What** | Across legend/select/transpose/recase (936 procs), stride 22–26 (864 streams), pair→symbol solves (855 maps × 10 orders), grey/Brian/mirror/drop suites through **HYP-104**: **`natural_token = 0`**. The only natural-ish form on the *raw* grid is grey#5 raw `3VW48` **+6 → `9VW04`**. |
+| **What** | Across legend/select/transpose/recase (936 procs), stride 22–26 (864 streams), pair→symbol solves (855 maps × 10 orders), grey/Brian/mirror/drop suites through **HYP-105**: **`natural_token = 0`**. A later +6 mod 10 on one grey’s digits spells `9VW04` once; HYP-105 showed that is a coincidence, not a face-value emission (best score 1 = shuffle max). |
 | **Why valuable** | Kills the whole “just select the right cells and read letters” class. Either cell→symbol is not the printed glyph, or `9vw04` exists only after a transform we have not named. |
 | **Unique?** | Kryo tried Caesar/Vigenère/digit isolation and stopped; he did not publish a systematic natural-token = 0 wall. sajowl’s 572 work assumes token presence on a tape — the HYP-085 scan found **0** natural pairs at +572 on 360 tapes. |
 | **Where** | [`research/STATE_2026-12-11.md`](STATE_2026-12-11.md) §2; [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md); HYP-036/037 logs in [`research/legend_2026-12-11/`](legend_2026-12-11/) |
@@ -74,17 +73,17 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 5. Grey#5 @ flat 111 is the only natural VW origin (`3VW48`+6→`9VW04`) — **P**
+### Killed — grey digit nudge (`3VW48` +6 → `9VW04`) — **N** (HYP-105)
 | | |
 |---|---|
-| **What** | GREY5_FLAT = **111**. Raw grey#5 window `3VW48`; apply +6 on the leading digit → **`9VW04`**. No other grey-indexed raw window yields a VW/`9vw04`-shaped token without hand-paste. |
-| **Why valuable** | Pins the single geometric bridge from greys-as-indices to the mask token on the raw grid. |
-| **Unique?** | Not in the Kryo/sajowl writeups archived here. |
-| **Where** | [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md) |
+| **Correction** | `3VW48` is the window of the grey at **(row 5, col 12), value m = 6**. That is **0-based index 5** (the 6th grey), at **pair-flat 137**. Pair-flat **111** is a different grey: **(row 4, col 11), m = 9**, windows `9VW24` / `9VW28` / `9VW20`. The old line joined those two greys. |
+| **Nudge** | `3VW48` → `9VW04` is **+6 mod 10 on all three digits** (3,4,8 → 9,0,4). Leading-digit-only gives `9VW48`. |
+| **Test** | 835 nudge-family variants across all 20 greys. Best motif count **1** (this grey only), equal to the shuffled-control maximum. Gap-25 pair: never. Oracle: **144 checks, 0 hits**. Verdict: coincidence, because that grey’s digits are 3,4,8. |
+| **Where** | [`research/results/hyp105_grey_nudge_REPORT.md`](results/hyp105_grey_nudge_REPORT.md); row 105 in [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md) |
 
 ---
 
-### 6. UTXO algebra: 92404 = 304² − 12 and −304 ≡ 221 (mod 525) — **P** (+ author **A** on intentional 92404)
+### 5. UTXO algebra: 92404 = 304² − 12 and −304 ≡ 221 (mod 525) — **P** (+ author **A** on intentional 92404)
 | | |
 |---|---|
 | **What** | Author confirmed intentional sats. Factor **92404 = 304² − 12**. Grid has 525 pairs; **−304 ≡ 221 (mod 525)**. INT36(`9vw04`)=**16604356**. Announcement token offset **P=291** / len **341**. |
@@ -94,7 +93,7 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 7. Mask separation 25 = pair-row width (dual `9vw04`) — **P**
+### 6. Mask separation 25 = pair-row width (dual `9vw04`) — **P**
 | | |
 |---|---|
 | **What** | Mask `******9vw04********************9vw04`: starts 6 and 31; gap **25** = LD pairs per row. Length 36. Token ∉ Base58 → control/intermediate, not literal WIF text. |
@@ -104,7 +103,7 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 8. Position-aware face map 92404 ↔ 9vw04 is hybrid-only — **N/P**
+### 7. Position-aware face map 92404 ↔ 9vw04 is hybrid-only — **N/P**
 | | |
 |---|---|
 | **What** | Global digit→letter face maps fail; only a **position-aware hybrid** (mid `4→w`, last `4→4`, etc.) even *looks* like the token, and suites using it still miss the oracle (HYP-077/078 class). |
@@ -113,17 +112,17 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ---
 
-### 9. Exhaustive negative wall on announcement-as-data & control-plane (Expert 12g–12l) — **N**
+### 8. Exhaustive negative wall on announcement-as-data, control-plane, and grey digit nudges — **N**
 | | |
 |---|---|
-| **What** | INDEX into announcement (099), INTERLEAVE/zip (100), word/token/checksum ints (101), pure INT36×UTXO arithmetic (102), grey-phase×anchors (103), MITM/collision (104) — **all Expert-exact recipes miss**. Also grid-only control 091–096. Roughly **>2×10⁶** unique offline pubkey checks this stretch; planted-key self-tests PASS. |
+| **What** | INDEX into announcement (099), INTERLEAVE/zip (100), word/token/checksum ints (101), pure INT36×UTXO arithmetic (102), grey-phase×anchors (103), MITM/collision (104) — **all Expert-exact recipes miss**. Also grid-only control 091–096. Roughly **>2×10⁶** unique offline pubkey checks on 084–104; planted-key self-tests PASS. **HYP-105** adds the grey nudge family: 835 variants, 144 oracle checks, 0 hits. |
 | **Why valuable** | Maps the closest wrong paths so the next search can start from the positive finds above. |
 | **Unique?** | No other public solver published this Expert-driven wall. |
 | **Where** | [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md), [`EXPERT_CONSULT_PACK.md`](archive/2026-12-12-pre-renew/EXPERT_CONSULT_PACK.md) |
 
 ---
 
-### 10. Kryo 42×21 vs canonical 21×50 resolved — **P/B**
+### 9. Kryo 42×21 vs canonical 21×50 resolved — **P/B**
 | | |
 |---|---|
 | **What** | Kryo’s video/notes use **42 columns** (“42 COLUNAS DE TUDO”); spoken “53 digits” is inconsistent. The audit keeps **21×50 glyphs / 21×25 pairs**. Frames are archived; his width is a cropped/digit-isolation working view, not a second canonical grid. |
@@ -146,10 +145,10 @@ Paths below are in this repository. Per-hypothesis `REPORT.md` files from the pr
 
 ## How to use this ranking
 
-1. **Build on #1–#5** (positive structure, plus the hard negative that redefines the search).  
-2. **Use #6–#8** as constraints only — do not re-run pure arithmetic or global face maps.  
-3. **Read #9 before any new grind** — if the idea is already in that wall, stop.  
-4. **Keep the canonical 21×50 grid** unless new image evidence beats #10.
+1. **Build on #1–#4** (lag 28/29, the natural-token wall, colour = letter, ORDER/OMITTED).  
+2. **Use #5–#7** as constraints only — do not re-run pure arithmetic or global face maps.  
+3. **Read #8 before any new grind** — if the idea is already in that wall, including HYP-105’s grey digit nudge, stop.  
+4. **Keep the canonical 21×50 grid** unless new image evidence beats #9.
 
 Companion files:
 

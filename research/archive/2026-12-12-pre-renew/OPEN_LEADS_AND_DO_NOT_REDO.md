@@ -1,8 +1,9 @@
 # OPEN LEADS / WHAT NOT TO REDO
 
 ## Do NOT redo
-- Do not redo any HYP-084…104 family (see KILLS_LIST_084-104.md) or the earlier wall (HYP-001…083). Re-parameterising them has negative expected value.
-- Natural 9vw04 NEVER emerges from grey / Brian / mirror / drop-N streams (natural_token = 0 in essentially every suite; the only ones are planted/injected or grey #5 +6 = the single 9VW04).
+- Do not redo any HYP-084…105 family (see KILLS_LIST_084-104.md, which now includes 105) or the earlier wall (HYP-001…083). Re-parameterising them has negative expected value.
+- Do not generalize grey `3VW48` +6. HYP-105: that window is the m=6 grey at pair-flat 137, not flat 111; +6 mod 10 on all three digits; 835 variants, best score 1 = shuffle max; 144 oracle checks, 0 hits. Report: `research/results/hyp105_grey_nudge_REPORT.md`.
+- Natural 9vw04 NEVER emerges from grey / Brian / mirror / drop-N streams (natural_token = 0). The old “grey #5 +6 = the single 9VW04” line joined two greys and is not a lead.
 - "contains_92404" (decimal digit run 92404 in an emitted string) almost never fires; b36 % 92404 == 0 never fired.
 - Accidental b36 % 525 == 111 / == 221 collisions (13, 9, 87, 4 …) are chance noise — do not chase them.
 - Do NOT hand-paste 9vw04 ×2 into a mask (mask-fill HYP-079/080/084/088) — forced anchors proved nothing.

@@ -1,4 +1,4 @@
-# KILLS LIST — HYP-084 … HYP-104 (all MISS, 0 oracle hits)
+# KILLS LIST — HYP-084 … HYP-105 (all MISS, 0 oracle hits)
 Total: every hypothesis below was tested offline against the oracle and rejected. SOLUTION.txt never existed.
 Full registries: registry/. Full per-hyp reports: reports/<dir>/REPORT.md.
 
@@ -25,6 +25,7 @@ Full registries: registry/. Full per-hyp reports: reports/<dir>/REPORT.md.
 | 102 | Expert 12j pure numeric-anchor arithmetic on 16604356 & 92404 (×304, ×25, mod-525 concat…); s4==s2 algebraically | 1,468 | const_bsgs_hyp102/REPORT.md |
 | 103 | Expert 12k grid-phase × anchors (rotate by ΣM=72, row18 XOR pack, OMITTED ORDER limb-select) | 7,396 | grey_phase_anchor_hyp103/REPORT.md |
 | 104 | Expert 12l MITM/dual-path (BSGS-Anchor-Collision-Mod525 exact collision i=j=11 diff 16511996; Anchor-Grey-XOR; pad-21) | 3,901 | mitm_anchor_hyp104/REPORT.md |
+| 105 | Grey digit-nudge family across all 20 greys (835 variants). `3VW48` is the m=6 grey at (row 5, col 12), pair-flat 137, not flat 111. `3VW48`→`9VW04` is +6 mod 10 on all three digits. Best motif count 1 = shuffle max; gap-25 never | 144 | research/results/hyp105_grey_nudge_REPORT.md |
 
 ## Earlier wall (HYP-001 … HYP-083) — summary
 - See earlier_wall/STATE_2026-12-11.md (what is proven / ruled out / open), earlier_wall/HYP-001_083_headings.md (one line per HYP), earlier_wall/GROK_EXPERT_STEP.md (do-not-repeat list), registry/*.
