@@ -1,7 +1,8 @@
 # Ranked unique finds — evidence other public solvers have not published
 
 **Puzzle:** Gem Finder `9vw04` · **Repo:** Jeesseldn1/BaHeyDi · **Date:** 2026-12-12 (Asia/Singapore)  
-**Status:** Unsolved. Offline oracle only. **No keys / WIFs / SOLUTION here.**
+**Status:** Unsolved. Offline oracle only. **No keys / WIFs / SOLUTION here.**  
+**Entry doc:** closeness re-score is [`CLOSEST_TO_ANSWER.md`](CLOSEST_TO_ANSWER.md). This file ranks the same evidence by how unpublished it is.
 
 These are **reproducible discoveries** from the Dec 8–12 work (especially the Dec 11–12 rush), ranked by **research value** (how much they constrain the remaining search).  
 “Unique vs other solvers” means: not present in Kryo’s public walkthrough, sajowl’s 572-spacing notes, or other X solver chatter logged in this repo — or stated here with stronger measurement than those sources.

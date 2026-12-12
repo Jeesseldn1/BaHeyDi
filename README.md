@@ -18,11 +18,12 @@ Research documentation contains the current clue map, hypotheses, reproducibilit
 historical experiment results. Hypotheses are not established solutions; consult the experiment
 history before repeating a test.
 
-Start here: [`research/RANKED_UNIQUE_FINDS.md`](research/RANKED_UNIQUE_FINDS.md) — ranked unique finds from the Dec 8–12 work (lag 28/29, natural-token wall, colour = letter, OMITTED closed form, grey#5+6→`9VW04`, UTXO algebra, mask gap 25, hybrid face-map limit, Expert wall, Kryo 42-col resolution). Unsolved.
+Start here: [`research/CLOSEST_TO_ANSWER.md`](research/CLOSEST_TO_ANSWER.md) — closeness re-score of the Dec 11–12 rush (★1 grey#5+6→`9VW04`, ★2 `natural_token = 0`, ★3 lag 28/29, ★4 UTXO algebra as constraints, ★5 mask gap 25). Then [`research/RANKED_UNIQUE_FINDS.md`](research/RANKED_UNIQUE_FINDS.md). Unsolved.
 
 | Document | Contents |
 | --- | --- |
-| [`research/RANKED_UNIQUE_FINDS.md`](research/RANKED_UNIQUE_FINDS.md) | **Start here.** Ranked unique finds (2026-12-12). Evidence other public notes did not publish. |
+| [`research/CLOSEST_TO_ANSWER.md`](research/CLOSEST_TO_ANSWER.md) | **Start here.** Closest-to-answer re-score (2026-12-12). Unsolved. |
+| [`research/RANKED_UNIQUE_FINDS.md`](research/RANKED_UNIQUE_FINDS.md) | Unique-vs-other-solvers ranking of the same evidence. |
 | [`research/RUSH_FINDINGS_2026-12-11_12.md`](research/RUSH_FINDINGS_2026-12-11_12.md) | Same ranking, then verified facts, then the HYP-084–104 ruled-out wall. |
 | [`NOTES.md`](NOTES.md) | Chronological working log: every pass, its inputs, and its result. |
 | [`GROK_EXPERT_STEP.md`](GROK_EXPERT_STEP.md) | Exhausted-hypothesis list and status summary (do-not-repeat). |
@@ -57,7 +58,7 @@ Canonical clue data:
 | `clues/human_eye_crops/`, `crops/` | Enlarged crops of grid rows, O-pairs and diagonals. |
 | `clues/media_forensics/` | Frames and contrast/high-pass treatments of the published images and animations. |
 | `tools/` | Python scripts for each search pass plus `check.py`, the offline candidate verifier. |
-| `research/` | Ranked unique finds first, then the clue map, hypothesis registry, lag schematic, validation scripts and results. |
+| `research/` | Closest-to-answer note first, then ranked unique finds, clue map, hypothesis registry, lag schematic, validation scripts and results. |
 | `npmpkg/` | Copy of the public `agntn-puzzles` npm package (source + tarball). |
 
 ## Transcription audit

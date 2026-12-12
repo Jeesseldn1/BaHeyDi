@@ -1,6 +1,6 @@
 # Pre-renew companions — 2026-12-12
 
-Snapshots that sit beside [`../../RANKED_UNIQUE_FINDS.md`](../../RANKED_UNIQUE_FINDS.md). Read the ranked finds first. These files are the one-page cues, the HYP-084–104 lines, the open-lead list, the consult-pack template, and the machine state (`solution: false`).
+Snapshots that sit beside [`../../CLOSEST_TO_ANSWER.md`](../../CLOSEST_TO_ANSWER.md) and [`../../RANKED_UNIQUE_FINDS.md`](../../RANKED_UNIQUE_FINDS.md). Read the closeness re-score first. These files are the one-page cues, the HYP-084–104 lines, the open-lead list, the consult-pack template, and the machine state (`solution: false`).
 
 The snapshots still mention paths from the private continuity workspace. In **this** repository use:
 

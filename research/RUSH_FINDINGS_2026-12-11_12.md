@@ -4,7 +4,7 @@
 **Status:** Unsolved. Offline oracle only. **No private keys / WIFs / SOLUTION in this note.**  
 **Scope:** Evidence from the Dec 11–12 grind (HYP-084 … HYP-104) plus the durable facts those runs rest on.
 
-**Read first:** [`RANKED_UNIQUE_FINDS.md`](RANKED_UNIQUE_FINDS.md). This note opens with that ranking, then the fact sheet, then the ruled-out wall.
+**Read first:** [`CLOSEST_TO_ANSWER.md`](CLOSEST_TO_ANSWER.md) (closeness re-score), then [`RANKED_UNIQUE_FINDS.md`](RANKED_UNIQUE_FINDS.md). This note opens with the unique-finds table, then the fact sheet, then the ruled-out wall.
 
 Companions (archive): [`HARD_CUES_CARD.md`](archive/2026-12-12-pre-renew/HARD_CUES_CARD.md), [`KILLS_LIST_084-104.md`](archive/2026-12-12-pre-renew/KILLS_LIST_084-104.md), [`OPEN_LEADS_AND_DO_NOT_REDO.md`](archive/2026-12-12-pre-renew/OPEN_LEADS_AND_DO_NOT_REDO.md), [`STATE.json`](archive/2026-12-12-pre-renew/STATE.json), [`EXPERT_CONSULT_PACK.md`](archive/2026-12-12-pre-renew/EXPERT_CONSULT_PACK.md). Path map: [`archive/2026-12-12-pre-renew/README.md`](archive/2026-12-12-pre-renew/README.md).
 
